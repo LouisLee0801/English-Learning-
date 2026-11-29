@@ -43,17 +43,19 @@
    "version": 1
   },
   "news": {
-   "ok": true,
+   "ok": false,
    "count": 267,
    "updatedAt": "2026-11-29T13:46:56.563Z",
    "seconds": 11,
    "note": "Google 新聞近 7 天優惠報導（依分類關鍵字搜尋）",
-   "version": 1
+   "version": 1,
+   "error": "所有新聞查詢都失敗",
+   "failedAt": "2026-11-29T22:54:11.746Z"
   },
   "ptt": {
    "ok": true,
-   "count": 39,
-   "updatedAt": "2026-11-29T13:46:56.563Z",
+   "count": 36,
+   "updatedAt": "2026-11-29T22:54:11.746Z",
    "seconds": 1,
    "note": "PTT Lifeismoney 板近 7 天情報（Atom 訂閱源，每 6 小時累積）",
    "version": 1
@@ -75,7 +77,7 @@
    "version": 1
   }
  },
- "generatedAt": "2026-11-29T13:46:56.563Z",
+ "generatedAt": "2026-11-29T22:54:11.746Z",
  "fx": {
   "USD": 32.9772,
   "HKD": 4.2108,
