@@ -870,7 +870,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 14",
+    "推 15",
     "期限見原文"
    ],
    "startAt": null,
@@ -878,7 +878,7 @@
    "publishedAt": "2026-11-27T04:59:56.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795755596.A.135.html",
    "category": "綜合電商",
-   "updatedAt": "2026-11-29T03:03:53.830Z"
+   "updatedAt": "2026-11-29T13:46:56.563Z"
   },
   {
    "id": "ptt:1795755779.A.E29",
@@ -959,14 +959,14 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 34"
+    "推 37"
    ],
    "startAt": null,
    "endAt": "2028-09-30",
    "publishedAt": "2026-11-27T14:30:37.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795789837.A.D14.html",
    "category": "旅遊住宿",
-   "updatedAt": "2026-11-29T03:03:53.830Z"
+   "updatedAt": "2026-11-29T13:46:56.563Z"
   },
   {
    "id": "ptt:1795803960.A.51F",
@@ -1018,7 +1018,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 22",
+    "推 31",
     "期限見原文"
    ],
    "startAt": null,
@@ -1026,7 +1026,7 @@
    "publishedAt": "2026-11-28T13:10:26.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795871426.A.219.html",
    "category": "綜合電商",
-   "updatedAt": "2026-11-29T03:03:53.830Z"
+   "updatedAt": "2026-11-29T13:46:56.563Z"
   },
   {
    "id": "ptt:1795879158.A.3D1",
@@ -1047,7 +1047,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 27",
+    "推 53",
     "期限見原文"
    ],
    "startAt": null,
@@ -1055,7 +1055,7 @@
    "publishedAt": "2026-11-28T15:19:18.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795879158.A.3D1.html",
    "category": "其他",
-   "updatedAt": "2026-11-29T03:03:53.830Z"
+   "updatedAt": "2026-11-29T13:46:56.563Z"
   },
   {
    "id": "ptt:1795879277.A.292",
@@ -1075,13 +1075,75 @@
     "11/30-12/6汽、柴油價格維持不調整",
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
-   "tags": [],
+   "tags": [
+    "推 11"
+   ],
    "startAt": "2026-11-30",
    "endAt": "2026-12-06",
    "publishedAt": "2026-11-28T15:21:17.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795879277.A.292.html",
    "category": "交通出行",
-   "updatedAt": "2026-11-29T03:03:53.830Z"
+   "updatedAt": "2026-11-29T13:46:56.563Z"
+  },
+  {
+   "id": "ptt:1795931568.A.B85",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "優惠情報",
+   "title": "Humble Bundle Choice 年包 82.99鎂",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "返利網站",
+    "新註冊拿10鎂 (直接google登入最方便)",
+    "HB年包返利32鎂",
+    "HB年包 黑五折扣碼 HOLIDAY26 折後 114.99鎂",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-06",
+   "publishedAt": "2026-11-29T05:52:48.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795931568.A.B85.html",
+   "category": "其他",
+   "updatedAt": "2026-11-29T13:46:56.563Z"
+  },
+  {
+   "id": "ptt:1795955635.A.B3E",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "全家",
+   "title": "全家 週日50元購物金",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "群組發的",
+    "週一～週四消費滿500元",
+    "在今日發送50元購物金",
+    "只要消費滿50元即可使用",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-06",
+   "publishedAt": "2026-11-29T12:33:55.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1795955635.A.B3E.html",
+   "category": "超商量販",
+   "updatedAt": "2026-11-29T13:46:56.563Z"
   }
  ]
 }
