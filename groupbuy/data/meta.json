@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 133,
-   "fresh": 3,
-   "updatedAt": "2026-11-30T15:56:36.835Z",
-   "seconds": 14,
+   "count": 123,
+   "fresh": 5,
+   "updatedAt": "2026-12-01T07:09:22.533Z",
+   "seconds": 6,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "收單",
-      "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
       "keyword": "開團",
       "status": 200,
-      "posts": 20,
+      "posts": 26,
       "limited": false
      }
     ],
@@ -27,42 +21,40 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 3
+    "items": 5
    }
   },
   "search": {
-   "ok": false,
-   "count": 12,
-   "fresh": 6,
-   "updatedAt": "2026-11-29T13:39:36.225Z",
+   "ok": true,
+   "count": 17,
+   "fresh": 7,
+   "updatedAt": "2026-12-01T07:09:22.533Z",
    "seconds": 13,
    "note": "DuckDuckGo 近一週索引：IG／FB／Threads 公開開團貼文（每次輪替 2 組關鍵字，累積 10 天）",
    "version": 1,
    "stats": {
     "queries": [
      {
-      "q": "site:facebook.com 開團 結單",
+      "q": "site:instagram.com 開團 童裝",
       "status": 200,
       "results": 10,
-      "posts": 1
+      "posts": 10
      },
      {
-      "q": "site:instagram.com 開團 保養",
+      "q": "site:instagram.com 團購 開團期間",
       "status": 200,
       "results": 10,
       "posts": 10
      }
     ],
-    "items": 6
-   },
-   "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-11-30T15:56:36.835Z"
+    "items": 11
+   }
   },
   "pages": {
    "ok": true,
-   "count": 177,
-   "fresh": 177,
-   "updatedAt": "2026-11-30T15:56:36.835Z",
+   "count": 162,
+   "fresh": 165,
+   "updatedAt": "2026-12-01T07:09:22.533Z",
    "seconds": 25,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -70,18 +62,18 @@
     "pages": [
      {
       "name": "餅皮媽團團Buy",
-      "items": 25
+      "items": 22
      },
      {
       "name": "主夫尼克團購",
-      "items": 114
+      "items": 108
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
-      "items": 39
+      "items": 36
      }
     ],
-    "items": 178
+    "items": 166
    }
   },
   "instagram": {
@@ -95,7 +87,7 @@
    "ok": true,
    "count": 3,
    "fresh": 3,
-   "updatedAt": "2026-11-30T15:56:36.835Z",
+   "updatedAt": "2026-12-01T07:09:22.533Z",
    "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
@@ -115,23 +107,23 @@
    "ok": true,
    "count": 239,
    "fresh": 20,
-   "updatedAt": "2026-11-30T15:58:54.453Z",
+   "updatedAt": "2026-12-01T07:11:47.315Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 12,
+    "matched": 5,
     "errors": {
      "momo": 1
     },
-    "pending": 14,
+    "pending": 15,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 151,
- "generatedAt": "2026-11-30T15:56:36.835Z",
+ "runs": 152,
+ "generatedAt": "2026-12-01T07:09:22.533Z",
  "files": [
   "threads.json",
   "search.json",
