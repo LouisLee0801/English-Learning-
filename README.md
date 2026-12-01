@@ -74,6 +74,20 @@ tests/                  單元測試
 
 由排程任務每週自動研究、撰寫並開 PR，合併後就會自動排進課表。撰寫規範與格式見 [`docs/HOT_TOPICS.md`](docs/HOT_TOPICS.md)。
 
+## Polyglot Society：法文・西班牙文・日文（polyglot/）
+
+同一套 Toko 學習法與引擎，延伸到三個語言，網址是 `https://<你的帳號>.github.io/English-Learning-/polyglot/`（英文站右上角 🌐 也能進入）。
+
+| 語言 | 第 1–2 週（旅行） | 第 3–4 週（商務） | 特色 |
+|---|---|---|---|
+| 🇫🇷 法文 | 巴黎咖啡館、麵包店、地鐵、小酒館、作客、波爾多品酒 | 巴黎辦公室：tu／vous、約會議、VivaTech、商務午餐、談判 | 陰陽性依你的性別自動變化 |
+| 🇪🇸 西班牙文 | 馬德里、巴塞隆納、塞維亞（西班牙腔 es-ES） | 墨西哥蒙特雷工廠近岸外包（墨西哥腔 es-MX） | 語音、辨識依課程自動切換腔調；筆記比較兩地用語 |
+| 🇯🇵 日文 | 東京、京都、大阪 | 名刺交換、アポ取り、熊本工廠參訪、接待、交涉 | 漢字全部標讀音（可隱藏），漢字、假名作答都算對 |
+
+- 每個語言 4 週 20 堂課，另有「發音入門」（日文含可點播的五十音表）
+- 進度、單字本、設定**每個語言各自獨立**，可以同時學
+- 課程內容規範與檢查工具：[`polyglot/docs/CONTENT.md`](polyglot/docs/CONTENT.md)、`node polyglot/tools/validate.mjs <fr|es|ja> <檔案>`
+
 ## 優惠雷達（deals/）
 
 同一個 repo 另有一個獨立小站：掃描全網現行優惠券與優惠活動（新聞、PTT 省錢板、食尚玩家券、品牌官網），依藥妝、運動、餐飲等分類；結帳前比較 LINE購物、長榮 Mileage Mall、國泰 Milesback 的回饋。資料由 GitHub Actions 自動抓取。說明見 [`docs/DEALS.md`](docs/DEALS.md)。
