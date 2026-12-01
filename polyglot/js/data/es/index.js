@@ -1,0 +1,20 @@
+// 西班牙文課程：第 1–2 週西班牙旅行（es-ES），第 3–4 週墨西哥商務（es-MX）
+import week1 from './week1.js';
+import week2 from './week2.js';
+import week3 from './week3.js';
+import week4 from './week4.js';
+import sounds from './sounds.js';
+
+export default {
+  locale: 'es-ES',
+  weeks: [
+    { week: 1, track: 'travel', title: 'Madrid a la española', titleZh: '旅行 I：西班牙吃喝與移動', desc: '咖啡館早餐、Tapas 酒吧、飯店入住、巴塞隆納地鐵、menú del día。', region: '🇪🇸 西班牙腔' },
+    { week: 2, track: 'travel', title: 'La vida social', titleZh: '旅行 II：社交與週末', desc: '認識新朋友、Boqueria 市場、購物退稅、塞維亞家庭晚餐、佛朗明哥之夜。', region: '🇪🇸 西班牙腔' },
+    { week: 3, track: 'business', title: 'Rumbo a Monterrey', titleZh: '商務 I：墨西哥會議前', desc: '機場接機、工廠初次見面、會前閒聊、約會議（ahorita 的真意）、商務午餐。', region: '🇲🇽 墨西哥腔' },
+    { week: 4, track: 'business', title: 'En la junta', titleZh: '商務 II：會議中與會後', desc: '會議開場、報告交期與成本、談判、收尾追蹤、carne asada 道別。', region: '🇲🇽 墨西哥腔' },
+  ],
+  lessons: [...week1, ...week2, ...week3, ...week4],
+  trending: [],
+  topics: {},
+  sounds,
+};

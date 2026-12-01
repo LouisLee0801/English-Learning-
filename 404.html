@@ -11,6 +11,7 @@
         var base = (p.match(/^\/[^/]+\//) || ['/'])[0];
         if (/\/deals/i.test(p) && p !== base + 'deals/') location.replace(base + 'deals/' + location.hash);
         else if (/\/groupbuy/i.test(p) && p !== base + 'groupbuy/') location.replace(base + 'groupbuy/' + location.hash);
+        else if (/\/polyglot/i.test(p) && p !== base + 'polyglot/') location.replace(base + 'polyglot/' + location.hash);
       })();
     </script>
     <style>
@@ -22,7 +23,7 @@
   <body>
     <main>
       <h1>找不到這個頁面</h1>
-      <p><a href="/English-Learning-/">Small Talk Society</a>　·　<a href="/English-Learning-/deals/">優惠雷達</a>　·　<a href="/English-Learning-/groupbuy/">團購雷達</a></p>
+      <p><a href="/English-Learning-/">Small Talk Society</a>　·　<a href="/English-Learning-/polyglot/">法・西・日 Polyglot Society</a>　·　<a href="/English-Learning-/deals/">優惠雷達</a>　·　<a href="/English-Learning-/groupbuy/">團購雷達</a></p>
     </main>
   </body>
 </html>

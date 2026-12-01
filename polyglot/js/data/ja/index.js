@@ -1,0 +1,20 @@
+// 日文課程：4 週 20 堂（第 1–2 週東京・京都・大阪旅行、第 3–4 週日商會議與熊本工廠）
+import week1 from './week1.js';
+import week2 from './week2.js';
+import week3 from './week3.js';
+import week4 from './week4.js';
+import sounds from './sounds.js';
+
+export default {
+  locale: 'ja-JP',
+  weeks: [
+    { week: 1, track: 'travel', title: '東京デビュー', titleZh: '旅行 I：東京吃喝與移動', desc: '咖啡店、拉麵券売機、飯店入住、車站轉乘、居酒屋。' },
+    { week: 2, track: 'travel', title: '京都・大阪', titleZh: '旅行 II：社交與週末', desc: '自我介紹、京都旅館與溫泉、藥妝店免稅、到朋友家作客、大阪的夜。' },
+    { week: 3, track: 'business', title: '会議の前に', titleZh: '商務 I：會議前', desc: '櫃台與名片交換、電梯寒暄、電話約時間、熊本工廠參訪、接待晚宴。' },
+    { week: 4, track: 'business', title: '会議にて', titleZh: '商務 II：會議中與會後', desc: '會議開場、表達意見、交涉的潛台詞、總結與下一步、飲み会與道別。' },
+  ],
+  lessons: [...week1, ...week2, ...week3, ...week4],
+  trending: [],
+  topics: {},
+  sounds,
+};

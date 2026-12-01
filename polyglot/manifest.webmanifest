@@ -1,0 +1,14 @@
+{
+  "name": "Polyglot Society",
+  "short_name": "Polyglot",
+  "description": "每天 30 分鐘，用 Toko 模式練法文、西班牙文、日文",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4f0",
+  "theme_color": "#1f3a68",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
