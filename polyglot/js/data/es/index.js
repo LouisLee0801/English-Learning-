@@ -9,6 +9,8 @@ import week7 from './week7.js';
 import week8 from './week8.js';
 import week9 from './week9.js';
 import week10 from './week10.js';
+import week11 from './week11.js';
+import week12 from './week12.js';
 import sounds from './sounds.js';
 import extras from './extras.js';
 import industry from './industry.js';
@@ -29,8 +31,10 @@ export default {
     { week: 8, track: 'social', title: "Cultura y actualidad", titleZh: '文化與時事', desc: '節慶、台西職場差異、永續、介紹台灣、讀新聞聊時事。', region: '🇪🇸 西班牙腔' },
     { week: 9, track: 'industry', title: "Semiconductores", titleZh: '產業 I：半導體', desc: '晶圓代工、製程與良率、封測與 AI 晶片、哈利斯科參訪、人才與供應鏈。', region: '🇲🇽 墨西哥腔' },
     { week: 10, track: 'industry', title: "Servidores e IA", titleZh: '產業 II：AI 伺服器與近岸外包', desc: 'AI 需求、伺服器組裝、缺料與交期、物流關稅與 T-MEC、近岸外包。', region: '🇲🇽 墨西哥腔' },
+    { week: 11, track: 'industry', title: "Finanzas", titleZh: '產業 III：財經與投資', desc: '財報、股市、匯率與利率、評估公司、投資理念與風險。', region: '🇲🇽 墨西哥腔' },
+    { week: 12, track: 'industry', title: "Convencer", titleZh: '商務 IV：簡報、談判、辯論', desc: '簡報開場、Q&A、辯論與讓步、危機溝通、年度回顧。', region: '🇲🇽 墨西哥腔' },
   ],
-  lessons: [...week1, ...week2, ...week3, ...week4, ...week5, ...week6, ...week7, ...week8, ...week9, ...week10],
+  lessons: [...week1, ...week2, ...week3, ...week4, ...week5, ...week6, ...week7, ...week8, ...week9, ...week10, ...week11, ...week12],
   trending: TRENDING_WEEKS,
   topics: { sports: { label: '運動', emoji: '⚽' }, food: { label: '美食', emoji: '🍽️' }, culture: { label: '影視', emoji: '🎬' }, music: { label: '音樂', emoji: '🎧' }, tech: { label: '科技', emoji: '📱' }, economy: { label: '經濟與職場', emoji: '📈' }, travel: { label: '旅行', emoji: '✈️' }, pop: { label: '流行話題', emoji: '🔥' } },
   sounds,
