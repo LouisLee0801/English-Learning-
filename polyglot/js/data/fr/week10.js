@@ -147,7 +147,7 @@ export default [
     title: 'Tout est en allocation',
     titleZh: '零組件短缺與交期',
     location: 'Paris · 視訊會議',
-    scene: '週一早上，你一進辦公室就收到壞消息：感測器裡的一顆記憶體晶片被原廠限量配貨（allocation），交期大幅拉長。M. Bertrand 和 Sophie 的新家電九月要上市，你得在視訊會議上說明狀況、提出方案——偏偏網路還不太穩。（劇情中的交期與時程皆為虛構）',
+    scene: '週一早上，你一進辦公室就收到壞消息：感測器裡的一顆記憶體晶片被原廠限量配貨（allocation），交期大幅拉長。M. Bertrand 和 Sophie 的新家電九月要上市，你得在視訊會議上說明狀況、提出方案——偏偏網路還不太穩。',
     goal: '說明缺料與交期延長的原因，用 si + 未完成過去式 + 條件式提出假設與方案',
     cast: { Sophie: 'f', 'M. Bertrand': 'm' },
     lines: [

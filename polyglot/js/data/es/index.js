@@ -5,6 +5,7 @@ import week3 from './week3.js';
 import week4 from './week4.js';
 import sounds from './sounds.js';
 import extras from './extras.js';
+import vocab from './vocab.js';
 import toolkit from './toolkit.js';
 import { TRENDING_WEEKS } from './trending/index.js';
 
@@ -21,5 +22,6 @@ export default {
   topics: { sports: { label: '運動', emoji: '⚽' }, food: { label: '美食', emoji: '🍽️' }, culture: { label: '影視', emoji: '🎬' }, music: { label: '音樂', emoji: '🎧' }, tech: { label: '科技', emoji: '📱' }, economy: { label: '經濟與職場', emoji: '📈' }, travel: { label: '旅行', emoji: '✈️' }, pop: { label: '流行話題', emoji: '🔥' } },
   sounds,
   extras,
+  vocab,
   toolkit,
 };
