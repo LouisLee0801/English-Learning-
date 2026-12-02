@@ -7,6 +7,8 @@ import week5 from './week5.js';
 import week6 from './week6.js';
 import week9 from './week9.js';
 import week10 from './week10.js';
+import week11 from './week11.js';
+import week12 from './week12.js';
 import sounds from './sounds.js';
 import extras from './extras.js';
 import industry from './industry.js';
@@ -25,8 +27,10 @@ export default {
     { week: 6, track: 'social', title: "Donner son avis", titleZh: '生活 II：喜好與意見', desc: '影集電影、美食評價、運動、巴黎 vs. 台北、工作與生活平衡。' },
     { week: 9, track: 'industry', title: "Semi-conducteurs", titleZh: '產業 I：半導體', desc: '晶圓代工、製程與良率、先進封裝、格勒諾布爾參訪、供應鏈安全。' },
     { week: 10, track: 'industry', title: "Serveurs IA", titleZh: '產業 II：AI 伺服器與供應鏈', desc: 'AI 需求與資料中心、伺服器 ODM、缺料與交期、物流關稅、供應鏈分散。' },
+    { week: 11, track: 'industry', title: "Finance", titleZh: '產業 III：財經與投資', desc: '財報、股市、匯率與利率、評估公司、投資理念與風險。' },
+    { week: 12, track: 'industry', title: "Convaincre", titleZh: '商務 IV：簡報、談判、辯論', desc: '簡報開場、Q&A、辯論與讓步、危機溝通、年度回顧。' },
   ],
-  lessons: [...week1, ...week2, ...week3, ...week4, ...week5, ...week6, ...week9, ...week10],
+  lessons: [...week1, ...week2, ...week3, ...week4, ...week5, ...week6, ...week9, ...week10, ...week11, ...week12],
   trending: TRENDING_WEEKS,
   topics: { sports: { label: '運動', emoji: '⚽' }, food: { label: '美食', emoji: '🍽️' }, wine: { label: '葡萄酒', emoji: '🍷' }, culture: { label: '影視與音樂', emoji: '🎬' }, tech: { label: '科技', emoji: '📱' }, economy: { label: '經濟與職場', emoji: '📈' }, travel: { label: '旅行', emoji: '✈️' }, fashion: { label: '時尚與設計', emoji: '👗' }, pop: { label: '流行話題', emoji: '🔥' } },
   sounds,
