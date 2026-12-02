@@ -474,6 +474,9 @@ input[type='range'] { width: 100%; accent-color: var(--jade); }
 :root { --hero-1: #1f3a68; --hero-2: #2f5592; --hero-3: #3b66a8; --hero-b1: #2a2440; --hero-b2: #3d3460; --hero-b3: #4d4377; --hero-accent: #f2c6cf; --hero-ink: #f7f3ee; }
 
 :lang(ja) { font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', var(--sans); }
+/* 法文、西文先用拉丁字型：中文字型會把 ’ « » … 排成全形 */
+:lang(fr), :lang(es) { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, var(--sans); }
+.lesson-header h1 .tl:lang(fr), .lesson-header h1 .tl:lang(es), .focus h2 .tl:lang(fr), .focus h2 .tl:lang(es), .lesson-title :lang(fr), .lesson-title :lang(es), .week-head h2:lang(fr), .week-head h2:lang(es) { font-family: var(--serif); }
 ruby { ruby-position: over; ruby-align: center; }
 rt { font-size: 0.55em; color: var(--muted); font-weight: 400; letter-spacing: 0; }
 .lesson-hero rt, .lesson-header rt { color: inherit; opacity: 0.75; }
@@ -686,3 +689,12 @@ label.inline { display: inline-flex; gap: 6px; align-items: center; }
 .cando .switch { align-items: flex-start; line-height: 1.5; }
 .m-detail td { background: var(--surface-2); }
 .nowrap { white-space: nowrap; }
+
+/* 6 個導覽項目：中等寬度時收起品牌文字與語言縮寫，避免換行 */
+.topnav a { white-space: nowrap; }
+@media (min-width: 820px) and (max-width: 1120px) {
+  .brand-text { display: none; }
+  .topnav a { padding: 6px 9px; }
+  .lang-switch a b { display: none; }
+  .lang-switch a span { font-size: 1.1rem; }
+}
