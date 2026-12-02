@@ -26,7 +26,7 @@ async function use(lang, settings = {}) {
 }
 
 for (const lang of LANG_CODES) {
-  test(`${lang}: 20 lessons with complete content`, async () => {
+  test(`${lang}: every lesson has complete content`, async () => {
     await use(lang);
     assert.ok(WEEKS.length >= 4 && WEEKS.length <= 12);
     assert.equal(LESSONS.length, WEEKS.length * 5);
@@ -35,7 +35,7 @@ for (const lang of LANG_CODES) {
     for (const l of LESSONS) {
       assert.ok(!ids.has(l.id), `duplicate id ${l.id}`);
       ids.add(l.id);
-      assert.equal(l.track, l.week <= 2 ? 'travel' : 'business', `${l.id} track`);
+      assert.equal(l.track, l.week <= 2 ? 'travel' : l.week <= 4 ? 'business' : l.week <= 8 ? 'social' : 'industry', `${l.id} track`);
       assert.ok(l.lines.filter((x) => x.you).length >= 5, `${l.id} needs >= 5 You lines`);
       assert.ok(l.lines.every((x) => x.you || l.cast[x.speaker]), `${l.id} has a speaker missing from cast`);
       assert.ok(l.phrases.length >= 7, `${l.id} phrases`);
@@ -57,9 +57,9 @@ for (const lang of LANG_CODES) {
   });
 }
 
-test('es: Spain for travel weeks, Mexico for business weeks', async () => {
+test('es: Spain for weeks 1–2 and 5–8, Mexico for weeks 3–4 and 9–12', async () => {
   await use('es');
-  for (const l of LESSONS) assert.equal(l.locale, l.week <= 2 ? 'es-ES' : 'es-MX', l.id);
+  for (const l of LESSONS) assert.equal(l.locale, l.week <= 2 || (l.week >= 5 && l.week <= 8) ? 'es-ES' : 'es-MX', l.id);
   const item = tokoItems(getLesson('w3d1'))[0];
   assert.equal(item.locale, 'es-MX');
 });

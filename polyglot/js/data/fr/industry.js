@@ -197,7 +197,7 @@ export default {
         ['les charges d’exploitation', '營業費用（opex）', '例句：Nous devons maîtriser nos charges d’exploitation. 我們必須控制營業費用。也說 l’opex。'],
         ['l’amortissement', '折舊、攤銷（m.）', '例句：Les machines sont amorties sur cinq ans. 機台分五年折舊。'],
         ['le bénéfice par action (BPA)', '每股盈餘（EPS）', '例句：Le BPA dépasse les attentes des analystes. 每股盈餘超出分析師預期。念 bé-pé-a。'],
-        ['l’EBE (excédent brut d’exploitation)', '稅息折舊攤銷前利潤（EBITDA）（m.）', '例句：L’EBE progresse plus vite que le chiffre d’affaires. EBITDA 成長得比營收快。法國財報也常直接寫 EBITDA。'],
+        ['l’EBE (excédent brut d’exploitation)', '稅息折舊攤銷前利潤（EBITDA）（m.）', '例句：L’EBE progresse plus vite que le chiffre d’affaires. EBITDA 成長得比營收快。EBE 是法國會計的說法，大致相當於 EBITDA；上市公司財報也常直接寫 EBITDA。'],
         ['les perspectives', '財測、展望（guidance）', '例句：Le groupe a relevé ses perspectives annuelles. 集團上調了全年財測。財經媒體也直接說 la guidance。'],
         ['en glissement annuel', '年增（YoY）', '例句：Les ventes progressent de 8 % en glissement annuel. 銷售年增 8%。口語說 sur un an；季增說 par rapport au trimestre précédent。'],
         ['le prix de vente moyen', '平均售價（ASP）', '例句：Le prix de vente moyen augmente avec le mix serveurs IA. AI 伺服器占比提高，拉高了平均售價。'],
