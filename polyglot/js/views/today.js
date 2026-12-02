@@ -50,6 +50,27 @@ function hotCards(date, excludeId) {
     </section>`;
 }
 
+// 每天輪替一個「加練」建議（選做，不算進課表）
+const EXTRA = [
+  { href: '#/coach', icon: '🤖', title: 'AI 對話夥伴 10 分鐘', desc: '用今天的情境自由對話，AI 幫你抓錯' },
+  { href: '#/pack/survival', icon: '🛟', title: '對話續航包', desc: '練 15 句卡住時的救命句' },
+  { href: '#/numbers', icon: '🔢', title: '數字反射', desc: '價格、百分比、日期，聽到就寫' },
+  { href: '#/my20', icon: '🙋', title: '我的 20 題', desc: '寫好一題、練熟一題' },
+  { href: '#/listen', icon: '🎧', title: '真人語速聽力', desc: '聽 10 分鐘真實內容，收 3 句' },
+  { href: '#/pack/casual', icon: '🗣️', title: '真人口語', desc: '認識課本不教的縮略與口頭禪' },
+  { href: '#/pack/industry', icon: '🏭', title: '產業詞彙', desc: '業界聊天最常用的詞' },
+];
+
+function extraCard(date) {
+  const day = Math.floor(new Date(date).getTime() / 86400000);
+  const e = EXTRA[day % EXTRA.length];
+  return `
+    <section>
+      <h2 class="section-title">今日加練 <small>選做 · 讓你聊得下去</small></h2>
+      <a class="card gym-card" href="${e.href}"><div class="gym-icon">${e.icon}</div><div class="gym-body"><div class="gym-title">${esc(e.title)}</div><div class="muted small">${esc(e.desc)}</div></div></a>
+    </section>`;
+}
+
 function renderPending(root, plan, s) {
   const days = diffDays(todayStr(), plan.startDate);
   const first = LESSONS[0];
@@ -119,7 +140,7 @@ export function renderToday(root) {
       : plan.mode === 'hot'
         ? `今天是熱門話題日：${TOPICS[getLesson(plan.lessonId).topic]?.label || ''}。用當地人這週正在聊的話題練閒聊。`
         : plan.mode === 'cycle'
-        ? '20 堂課全部完成！現在進入複習循環，今天重練最久沒碰的一課。'
+        ? `${LESSONS.length} 堂課全部完成！現在進入複習循環，今天重練最久沒碰的一課。`
         : `今天 ${plan.steps.length} 個步驟，約 ${plan.totalMin} 分鐘。先聽懂、再跟讀、最後看中文說${L.zh}。`;
 
   const next = nextLesson();
@@ -176,6 +197,7 @@ export function renderToday(root) {
           .join('')}
       </ol>
     </section>
+    ${extraCard(date)}
     ${plan.mode === 'weekend' ? '' : hotCards(date, plan.lessonId)}
   `;
 }

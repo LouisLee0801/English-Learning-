@@ -1,5 +1,5 @@
 // 每日課表、課程完成判定、單字本與連續天數
-import { ALL_LESSONS, HOT_LESSONS, LESSONS, getLesson, tokoItems } from './course.js';
+import { ALL_LESSONS, HOT_LESSONS, LESSONS, VOCAB, getLesson, tokoItems } from './course.js';
 import { L } from './langs.js';
 import { getState, dayLog, lessonLog, save, settings } from './store.js';
 import { addDays, diffDays, isWeekend, mondayOf, todayStr, weekday } from './util.js';
@@ -66,10 +66,29 @@ export function weekCards(date = todayStr()) {
   return Object.values(getState().notebook).filter((c) => ids.has(c.source));
 }
 
+/** 每天自動把幾個核心新詞加進單字本（當天到期），由暖身複習一起練 */
+export function seedDailyVocab(date = todayStr()) {
+  const n = Number(settings().dailyNew) || 0;
+  const d = dayLog(date);
+  if (!n || !VOCAB.length || d.vocabSeeded != null) return 0;
+  const nb = getState().notebook;
+  let added = 0;
+  for (const v of VOCAB) {
+    if (added >= n) break;
+    if (nb[v.id]) continue;
+    addToNotebook({ id: v.id, text: v.text, zh: v.zh, note: `核心詞彙 · ${v.level}`, lessonId: 'vocab' }, { auto: true, due: date });
+    added += 1;
+  }
+  d.vocabSeeded = added;
+  save();
+  return added;
+}
+
 export function getPlan(date = todayStr()) {
   if (isBeforeStart(date)) {
     return { date, mode: 'pending', startDate: settings().startDate, steps: [], doneCount: 0, totalMin: 0 };
   }
+  seedDailyVocab(date);
   const d = dayLog(date);
   const weekIds = isWeekend(date) ? reviewLessonIds(date) : [];
   const due = dueCards(date).length;

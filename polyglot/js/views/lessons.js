@@ -43,7 +43,7 @@ export function renderLessons(root) {
   const st = getState();
   const next = nextLesson();
   root.innerHTML = `
-    <h1 class="page-title">${L.flag} 課程地圖 <small>${L.zh} · 4 週 ${LESSONS.length} 堂情境課</small></h1>
+    <h1 class="page-title">${L.flag} 課程地圖 <small>${L.zh} · ${WEEKS.length} 週 ${LESSONS.length} 堂情境課</small></h1>
     <p class="lede">平日每天一堂課，週末總複習。課程會自動接續你上次的進度，漏掉一天也不會跳課。${esc(L.trackNote)}</p>
     ${SOUNDS ? `<a class="card sounds-cta" href="#/sounds"><div class="eyebrow">Start here · 零基礎先看</div><div class="lesson-title">${esc(SOUNDS.title)}</div><div class="muted small">${esc(SOUNDS.desc)}</div></a>` : ''}
     ${hotSection(st)}

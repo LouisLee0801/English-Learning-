@@ -1,7 +1,8 @@
 // 「聽懂對話」：逐句播放、中外對照、收藏、片語、發音重點
 import { esc, toast } from '../util.js';
 import { speak, speakSequence, stopSpeaking } from '../speech.js';
-import { getState, settings, update } from '../store.js';
+import { getState, settings } from '../store.js';
+import { bindToggles, displayToggles } from '../display.js';
 import { speakerGender, tokoItems } from '../course.js';
 import { toggleNotebook } from '../plan.js';
 import { fill, show } from '../script.js';
@@ -11,31 +12,7 @@ import { icon } from '../icons.js';
 /** 外文顯示用的 span：帶 lang 屬性，日文字型與讀音才會正確 */
 export const tl = (text, cls = 'tl', opts) => `<span class="${cls}" lang="${L.code}">${show(text, opts)}</span>`;
 
-/** 中文與外文的顯示切換（中文、日文讀音） */
-export function displayToggles({ zh = true } = {}) {
-  const s = settings();
-  return `
-    ${zh ? `<label class="switch"><input type="checkbox" data-toggle="showZh" ${s.showZh ? 'checked' : ''}><span>顯示中文</span></label>` : ''}
-    ${L.script === 'ja' ? `<label class="switch"><input type="checkbox" data-toggle="furigana" ${s.furigana ? 'checked' : ''}><span>顯示讀音（ふりがな）</span></label>` : ''}`;
-}
-
-export function bindToggles(root) {
-  root.querySelectorAll('[data-toggle]').forEach((el) =>
-    el.addEventListener('change', () => {
-      const key = el.dataset.toggle;
-      update((s) => (s.settings[key] = el.checked));
-      applyDisplay(document.body);
-    }),
-  );
-  applyDisplay(document.body);
-}
-
-/** 依設定隱藏中文／讀音（掛在 body 上，所有頁面一致） */
-export function applyDisplay(el) {
-  const s = settings();
-  el.classList.toggle('hide-zh', !s.showZh);
-  el.classList.toggle('hide-rt', L.script === 'ja' && !s.furigana);
-}
+export { displayToggles, bindToggles, applyDisplay } from '../display.js';
 
 export function mountDialogue(root, lesson, { onComplete, done }) {
   const name = settings().name;
@@ -51,6 +28,7 @@ export function mountDialogue(root, lesson, { onComplete, done }) {
     <div class="toolbar">
       <button class="btn primary" data-act="all">${icon.headphones}<span>播放整段</span></button>
       <button class="btn" data-act="all-slow">${icon.slow}<span>慢速整段</span></button>
+      <button class="btn" data-act="all-fast" title="接近母語者的日常語速">⚡<span>真人語速</span></button>
       ${displayToggles()}
     </div>
     <div class="chat">
@@ -145,6 +123,7 @@ export function mountDialogue(root, lesson, { onComplete, done }) {
     const d = btn.dataset;
     if (d.act === 'all') playAll(1);
     else if (d.act === 'all-slow') playAll(0.75);
+    else if (d.act === 'all-fast') playAll(1.25);
     else if (d.act === 'complete') {
       stopSpeaking();
       onComplete();

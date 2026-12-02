@@ -70,6 +70,7 @@ export function renderProgress(root) {
 
   root.innerHTML = `
     <h1 class="page-title">${L.flag} 學習進度 <small>${L.zh}</small></h1>
+    <a class="card sounds-cta" href="#/milestones"><div class="eyebrow">口說里程碑 · 能力清單</div><div class="lesson-title">${(st.milestones || []).length} 段錄音 · 能力清單已達成 ${Object.keys(st.cando || {}).length} 項</div><div class="muted small">每月錄一段 2 分鐘自我介紹，對照 A1–B2 能力清單看進步。</div></a>
     <section class="stat-row wide">
       <div class="stat"><div class="stat-num">${icon.flame}${streak(today)}</div><div class="stat-label">連續天數</div></div>
       <div class="stat"><div class="stat-num">${weekMin}<small> 分</small></div><div class="stat-label">本週學習</div></div>

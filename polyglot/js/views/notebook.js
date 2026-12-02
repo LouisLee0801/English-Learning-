@@ -15,6 +15,8 @@ const PLACEHOLDER = {
   ja: '例：よろしくお願いします',
 };
 
+const SOURCE = { custom: '自訂', vocab: '核心詞彙', my20: '我的 20 題', ai: 'AI 對話夥伴', survival: '對話續航包', casual: '真人口語', industry: '產業詞彙' };
+
 const FILTERS = [
   ['all', '全部'],
   ['due', '到期'],
@@ -57,7 +59,7 @@ export function renderNotebook(root) {
     return list
       .map((c) => {
         const st = cardStatus(c.srs);
-        const src = c.source === 'custom' ? '自訂' : getLesson(c.source)?.titleZh || '';
+        const src = SOURCE[c.source] || (c.source?.startsWith('pack:') ? SOURCE[c.source.slice(5)] : '') || getLesson(c.source)?.titleZh || '';
         return `
         <div class="nb-item card">
           <div class="nb-main">
