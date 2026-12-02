@@ -70,7 +70,7 @@ export default [
       ['Qu’est-ce que {name} compte faire en février ?', ['Passer le DELF B1', 'Rentrer à Taipei', 'Partir skier dans les Alpes'], 2],
       ['Pourquoi est-ce que Camille a envie de retourner à Taipei ?', ['Pour manger des dan bing', 'Pour revoir ses amis de l’université', 'Pour apprendre le chinois'], 0],
     ],
-    tip: '法國人聊計畫時很少說得斬釘截鐵，常用 j’ai envie de、j’aimerais bien、on verra 保留彈性。DELF 是法國教育部頒發的法語證書，分 A1 到 B2（更高級的是 DALF），證書終身有效，是證明法語程度最常見的方式。朋友宣布「總有一天要創業」時，法國人通常先熱情支持，再追問細節：Tu as déjà un local ? Un business plan ? 這時多問幾句，就是最好的聊天續航。',
+    tip: '法國人聊計畫時很少說得斬釘截鐵，常用 j’ai envie de、j’aimerais bien、on verra 保留彈性。DELF 是法國教育部頒發的法語證書，分 A1 到 B2，終身有效，是證明法語程度最常見的方式。朋友宣布「總有一天要創業」時，法國人通常先熱情支持，再追問細節：Tu as déjà un local ? Un business plan ? 多問幾句就是最好的聊天續航。',
     homework: '用今天的句型寫 5 句你明年的計畫：一件「很想做」的事（J’ai envie de…）、一件「打算做」的事（J’ai l’intention de…）、一件有日期的計畫（Je compte… en…）、一個夢想（Je rêve de…）。最後反問一句 Et toi, tu as des projets pour l’année prochaine ?，大聲念 3 遍。',
   },
   {
@@ -338,7 +338,7 @@ export default [
       ['Nathalie ne fait jamais confiance à une IA pour quoi ?', ['Pour les recettes', 'Pour les chiffres', 'Pour les messages d’anniversaire'], 1],
       ['Est-ce que {name} utilise encore souvent le traducteur de son téléphone ?', ['Non, presque plus', 'Oui, tout le temps', 'Seulement au bureau'], 0],
     ],
-    tip: '在法國，AI 一般叫 l’IA（念 li-a），英文的 AI 反而少用；聊天機器人叫 un chatbot 或 un assistant IA。用 AI 修改法文信件很普遍，但寄給客戶前一定要自己再讀一遍：AI 有時會把 tu 和 vous 混用，語氣也可能太正式或太隨便。法國人很重視個人資料保護（歐盟的 GDPR，法文叫 RGPD），聊科技時常會提到 les données personnelles。',
+    tip: '在法國，AI 一般叫 l’IA（念 li-a），英文的 AI 反而少用；聊天機器人叫 un chatbot。用 AI 修改法文信件很普遍，但寄給客戶前一定要自己再讀一遍：AI 有時會把 tu 和 vous 混用，語氣也可能太正式或太隨便。法國人很重視個人資料保護（歐盟的 GDPR，法文叫 RGPD），聊科技時常會提到 les données personnelles。',
     homework: '用 ne… plus、ne… jamais、ne… que 寫 5 句「科技怎麼改變了我的生活」：以前做、現在不做的事（Je ne… plus…）、從來不做的事（Je ne… jamais…）、只用某個 App 做的事（Je ne l’utilise que pour…）。最後問一句 Et toi, tu t’en sers comment ?，大聲念 3 遍。',
   },
 ];
