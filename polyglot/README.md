@@ -15,8 +15,12 @@ js/speech.js            依課程語系挑選語音、語音辨識、錄音
 js/plan.js / srs.js     每日課表、間隔重複（與英文站相同邏輯）
 js/components/          對話、跟讀、Toko 練習、角色扮演
 js/views/               各頁面（hub = 語言選單、sounds = 發音入門）
-js/data/<lang>/         week1–4.js 課程、sounds.js 發音入門、index.js 週次設定
-docs/CONTENT.md         課程撰寫規範
+js/display.js           中文翻譯與日文讀音的自動淡出（鷹架）
+js/ai.js                AI 對話夥伴（瀏覽器直接呼叫 Claude API，使用者自己的 key）
+js/idb.js               口說里程碑的錄音檔（IndexedDB）
+js/data/<lang>/         week1–12.js 課程、extras.js（第 1–4 週文法與理解題）、toolkit.js（續航包／口語／我的 20 題／聽力資源）、vocab.js（核心詞彙）、industry.js（產業詞彙）、sounds.js、trending/（每週熱門話題）
+docs/CONTENT.md         課程撰寫規範（含第二階段 v2 的所有格式）
+docs/HOT_TOPICS.md      每週熱門話題撰寫規範
 tools/validate.mjs      課程內容檢查
 ```
 
