@@ -14,13 +14,29 @@ import { renderNotebook } from './views/notebook.js';
 import { renderHomework } from './views/homework.js';
 import { renderProgress } from './views/progress.js';
 import { renderSettings } from './views/settings.js';
-import { applyDisplay } from './components/dialogue.js';
+import { renderGym } from './views/gym.js';
+import { renderPack } from './views/pack.js';
+import { renderMy20 } from './views/my20.js';
+import { renderNumbers } from './views/numbers.js';
+import { renderVocab } from './views/vocab.js';
+import { renderCoach } from './views/coach.js';
+import { renderListen } from './views/listen.js';
+import { renderMilestones } from './views/milestones.js';
+import { applyDisplay, setDisplayContext } from './display.js';
 
 const ROUTES = {
   '': [renderToday, 'today'],
   lessons: [renderLessons, 'lessons'],
   lesson: [renderLesson, 'lessons'],
-  sounds: [renderSounds, 'lessons'],
+  sounds: [renderSounds, 'gym'],
+  gym: [renderGym, 'gym'],
+  pack: [renderPack, 'gym'],
+  my20: [renderMy20, 'gym'],
+  numbers: [renderNumbers, 'gym'],
+  vocab: [renderVocab, 'gym'],
+  coach: [renderCoach, 'gym'],
+  listen: [renderListen, 'gym'],
+  milestones: [renderMilestones, 'gym'],
   review: [renderReview, 'review'],
   challenge: [renderChallenge, 'review'],
   roleplay: [renderRoleplayHub, 'review'],
@@ -72,6 +88,7 @@ async function route() {
       else name = 'hub';
     }
     if (token !== routeToken) return;
+    setDisplayContext(null);
     if (active) applyDisplay(document.body);
     onHub = name === 'hub';
     const params = parts.slice(1).map(decodeURIComponent);

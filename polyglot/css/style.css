@@ -118,7 +118,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .bottomnav {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(6, 1fr);
   background: var(--surface); border-top: 1px solid var(--line);
   padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
 }
@@ -592,3 +592,97 @@ html[data-lang='ja'] {
 @media (prefers-color-scheme: dark) {
   .chip.active, .step.done .step-num, .tab.active, .dot.done { color: var(--bg); }
 }
+
+/* ======================================================================
+   v2：練功房、文法、盲聽測驗、AI 對話、數字反射、核心詞彙、里程碑
+   ====================================================================== */
+.bottomnav a { font-size: 0.68rem; }
+
+/* 新的課程軌道 */
+.lesson-hero.social, .lesson-header.social { background: linear-gradient(135deg, #3d5a3f 0%, #4f7552 60%, #5d8a60 100%); }
+.lesson-hero.industry, .lesson-header.industry { background: linear-gradient(135deg, #24303f 0%, #34465c 55%, #3f5873 100%); }
+.week-head.social { border-color: #5d8a60; }
+.week-head.industry { border-color: #3f5873; }
+
+/* 日文讀音自動淡出：熟悉的詞隱藏讀音，滑過或點一下顯示 */
+.rt-auto ruby.k rt { visibility: hidden; }
+.rt-auto ruby.k:hover rt, .rt-auto ruby.k:active rt { visibility: visible; }
+
+/* 盲聽測驗 */
+.quiz-intro { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-left: 4px solid var(--gold); }
+.quiz-mode .chat .en, .quiz-mode .chat .zh, .quiz-mode .phrase-grid, .quiz-mode .accent-list, .quiz-mode .insider, .quiz-mode .section-title, .quiz-mode .complete-bar { filter: blur(6px); pointer-events: none; user-select: none; }
+.quiz-q { margin-top: 14px; }
+.quiz-question { font-weight: 700; margin-bottom: 6px; }
+.quiz-options { display: grid; gap: 6px; }
+.quiz-opt { text-align: left; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; color: var(--ink); line-height: 1.8; }
+.quiz-opt:hover:not(:disabled) { border-color: var(--jade-2); }
+.quiz-opt.picked { border-color: var(--jade); background: var(--jade-soft); }
+.quiz-opt.right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, var(--surface)); }
+.quiz-opt.wrong { border-color: var(--rose); background: var(--rose-soft); }
+.quiz-opt:disabled { cursor: default; }
+
+/* 文法 */
+.grammar-card { border-left: 4px solid var(--jade-2); }
+.grammar-title { font-family: var(--serif); font-size: 1.25rem; margin-top: 4px; }
+.pattern { display: inline-block; font-weight: 700; background: var(--jade-soft); color: var(--jade); padding: 4px 12px; border-radius: 10px; margin: 4px 0 8px; }
+
+/* 練功房 */
+.gym-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.gym-card { display: flex; gap: 12px; text-decoration: none; color: inherit; transition: transform 0.12s, border-color 0.12s; }
+.gym-card:hover { transform: translateY(-2px); border-color: var(--gold-2); }
+.gym-card.disabled { opacity: 0.55; pointer-events: none; }
+.gym-icon { font-size: 1.8rem; line-height: 1; }
+.gym-body { min-width: 0; display: grid; gap: 4px; }
+.gym-title { font-weight: 700; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.gym-meta { font-size: 0.8rem; color: var(--jade-2); font-weight: 700; }
+.badge.level { background: var(--surface-2); color: var(--ink-2); }
+
+/* AI 對話夥伴 */
+.scenario-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; margin-top: 8px; }
+.scenario { text-align: left; display: grid; gap: 2px; padding: 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; color: var(--ink); }
+.scenario.active { border-color: var(--jade); background: var(--jade-soft); }
+.coach-chat .bubble .en { line-height: 2; }
+.feedback { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--gold-soft); font-size: 0.92rem; }
+.feedback.ok { background: color-mix(in srgb, var(--ok) 12%, var(--surface)); }
+.feedback .label { font-size: 0.72rem; color: var(--muted); font-weight: 700; }
+.suggest { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.suggest .chip { display: inline-flex; flex-direction: column; align-items: flex-start; text-align: left; line-height: 1.6; }
+.suggest .chip small { color: var(--muted); font-size: 0.75rem; }
+label.inline { display: inline-flex; gap: 6px; align-items: center; }
+.ai-box { border-left: 3px solid var(--jade-2); padding-left: 12px; margin-top: 10px; }
+
+/* 我的 20 題 */
+.my20-list { display: grid; gap: 8px; }
+.my20 { padding: 12px 14px; }
+.my20.answered:not(.open) { background: var(--jade-soft); }
+.my20-head { display: flex; gap: 10px; align-items: center; width: 100%; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; color: inherit; }
+.my20-q { flex: 1; display: grid; gap: 2px; font-weight: 600; line-height: 1.8; }
+.my20 .drill-input { margin-top: 10px; }
+
+/* 數字反射 */
+.numbers-card { text-align: center; display: grid; gap: 14px; }
+.num-prompt { display: flex; gap: 8px; justify-content: center; }
+.num-show { font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 700; font-family: var(--serif); color: var(--jade); }
+.num-input { font-size: 1.6rem; text-align: center; padding: 10px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); width: min(100%, 320px); margin: 0 auto; }
+.num-input:focus { outline: none; border-color: var(--jade-2); }
+.center { text-align: center; justify-content: center; }
+
+/* 核心詞彙 */
+.bar.big { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.bar.big i { display: block; height: 100%; background: var(--jade-2); border-radius: 999px; }
+.vocab-list { padding: 6px 10px; }
+.vocab-row { display: grid; grid-template-columns: 2.6em minmax(0, 1.2fr) minmax(0, 1.4fr) auto auto auto; gap: 8px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.vocab-row:last-of-type { border-bottom: 0; }
+.vocab-word { font-weight: 700; line-height: 1.9; }
+.vocab-zh { color: var(--ink-2); font-size: 0.92rem; }
+@media (max-width: 560px) {
+  .vocab-row { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .vocab-rank, .vocab-row .level { display: none; }
+  .vocab-zh { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* 里程碑 */
+.cando { display: grid; gap: 8px; }
+.cando .switch { align-items: flex-start; line-height: 1.5; }
+.m-detail td { background: var(--surface-2); }
+.nowrap { white-space: nowrap; }

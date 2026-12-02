@@ -3,10 +3,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setLang, LANG_CODES } from '../polyglot/js/langs.js';
 import { _setState, defaults, getState } from '../polyglot/js/store.js';
-import { loadCourse, LESSONS, WEEKS, SOUNDS, tokoItems, getLesson } from '../polyglot/js/course.js';
+import { loadCourse, setCourse, LESSONS, WEEKS, SOUNDS, VOCAB, tokoItems, getLesson } from '../polyglot/js/course.js';
 import { compare, hint, tokenizeLatin, matchCount } from '../polyglot/js/text.js';
 import { fill, plain, reading, rubyHtml, say } from '../polyglot/js/script.js';
-import { getPlan, completeLessonStep, nextLesson, dueCards } from '../polyglot/js/plan.js';
+import { getPlan, completeLessonStep, nextLesson, dueCards, seedDailyVocab } from '../polyglot/js/plan.js';
+import { setDisplayContext, zhVisible } from '../polyglot/js/display.js';
+import { _normalize } from '../polyglot/js/views/numbers.js';
+import { _setState as setRaw, getState as raw, defaults as defs } from '../polyglot/js/store.js';
 import { addDays, todayStr } from '../polyglot/js/util.js';
 
 const KANJI = /[㐀-䶿一-鿿豈-﫿々〆]/;
@@ -16,6 +19,7 @@ async function use(lang, settings = {}) {
   setLang(lang);
   const s = defaults(lang);
   s.settings.startDate = '';
+  s.settings.dailyNew = 0;
   Object.assign(s.settings, settings);
   _setState(s);
   await loadCourse(lang);
@@ -24,8 +28,8 @@ async function use(lang, settings = {}) {
 for (const lang of LANG_CODES) {
   test(`${lang}: 20 lessons with complete content`, async () => {
     await use(lang);
-    assert.equal(WEEKS.length, 4);
-    assert.equal(LESSONS.length, 20);
+    assert.ok(WEEKS.length >= 4 && WEEKS.length <= 12);
+    assert.equal(LESSONS.length, WEEKS.length * 5);
     assert.ok(SOUNDS?.groups?.length >= 4, 'pronunciation intro');
     const ids = new Set();
     for (const l of LESSONS) {
@@ -134,4 +138,64 @@ test('plan works per language: weekday lesson, completion seeds the notebook', a
     assert.ok(nb.every((c) => c.text && c.zh && c.locale));
     assert.equal(dueCards(addDays(todayStr(), 1)).length, nb.length);
   }
+});
+
+test('weeks 1–4 get grammar + quiz from extras; every lesson from week 5 has its own', async () => {
+  for (const lang of LANG_CODES) {
+    await use(lang);
+    for (const l of LESSONS) {
+      assert.ok(l.grammar?.drills?.length >= 5, `${lang} ${l.id} grammar`);
+      assert.equal(l.quiz?.length, 3, `${lang} ${l.id} quiz`);
+      l.quiz.forEach((q) => assert.ok(q[2] >= 0 && q[2] < q[1].length, `${lang} ${l.id} quiz answer index`));
+    }
+  }
+});
+
+test('scaffolding: Chinese shown in weeks 1–2, hidden from week 3 in auto mode; settings override', async () => {
+  await use('fr');
+  setDisplayContext(1);
+  assert.equal(zhVisible(), true);
+  setDisplayContext(3);
+  assert.equal(zhVisible(), false);
+  setDisplayContext(null);
+  assert.equal(zhVisible(), true);
+  await use('fr', { showZh: 'on' });
+  setDisplayContext(9);
+  assert.equal(zhVisible(), true);
+});
+
+test('v1 boolean display settings migrate to the new modes', () => {
+  setLang('ja');
+  const s = defs('ja');
+  s.settings.showZh = true;
+  s.settings.furigana = false;
+  setRaw(s);
+  assert.equal(raw().settings.showZh, 'auto');
+  assert.equal(raw().settings.furigana, 'none');
+});
+
+test('numbers drill normalizes recognized and typed answers', () => {
+  assert.equal(_normalize('12 345', 'big'), '12345');
+  assert.equal(_normalize('12.345', 'big'), '12345');
+  assert.equal(_normalize('1,280円', 'price'), '1280');
+  assert.equal(_normalize('12,50 €', 'price'), '12.5');
+  assert.equal(_normalize('12.50', 'price'), '12.5');
+  assert.equal(_normalize('3,5 %', 'pct'), '3.5');
+  assert.equal(_normalize('14h30', 'time'), '14:30');
+  assert.equal(_normalize('14:30', 'time'), '14:30');
+  assert.equal(_normalize('3/14', 'date'), '3/14');
+});
+
+test('daily core vocabulary is seeded once per day', async () => {
+  setLang('es');
+  const s = defs('es');
+  s.settings.startDate = '';
+  s.settings.dailyNew = 3;
+  _setState(s);
+  setCourse({ weeks: [], lessons: [], vocab: [['ser', '是', 'A1'], ['estar', '在', 'A1'], ['tener', '有', 'A1'], ['hacer', '做', 'A1']] }, 'es');
+  assert.equal(seedDailyVocab('2026-12-07'), 3);
+  assert.equal(seedDailyVocab('2026-12-07'), 0);
+  assert.equal(seedDailyVocab('2026-12-08'), 1);
+  assert.equal(dueCards('2026-12-08').length, 4);
+  await loadCourse('fr');
 });

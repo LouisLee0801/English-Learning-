@@ -287,7 +287,8 @@ export async function startRecording() {
       new Promise((resolve) => {
         mr.onstop = () => {
           stream.getTracks().forEach((t) => t.stop());
-          resolve(chunks.length ? URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' })) : null);
+          const blob = chunks.length ? new Blob(chunks, { type: mr.mimeType || 'audio/webm' }) : null;
+          resolve(blob ? { url: URL.createObjectURL(blob), blob } : null);
         };
         if (mr.state !== 'inactive') mr.stop();
         else mr.onstop();
@@ -313,8 +314,8 @@ export async function captureSpeech({ onInterim, record = false, hint = '', loca
       session?.stop();
       return (result ||= (async () => {
         const text = session ? await session.promise.catch(() => '') : '';
-        const audioUrl = recorder ? await recorder.stop() : null;
-        return { text, audioUrl };
+        const rec = recorder ? await recorder.stop() : null;
+        return { text, audioUrl: rec?.url || null, audioBlob: rec?.blob || null };
       })());
     },
     failed: session ? session.promise.then(() => false, () => true) : Promise.resolve(false),

@@ -4,6 +4,7 @@ import week2 from './week2.js';
 import week3 from './week3.js';
 import week4 from './week4.js';
 import sounds from './sounds.js';
+import extras from './extras.js';
 
 export default {
   locale: 'es-ES',
@@ -17,4 +18,5 @@ export default {
   trending: [],
   topics: {},
   sounds,
+  extras,
 };

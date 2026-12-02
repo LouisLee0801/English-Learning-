@@ -17,8 +17,9 @@ export const defaults = (lang = L.code) => ({
     voiceF: '',
     voiceM: '',
     youGender: 'f', // 「你」的性別：決定語音與法文、西文的陰陽性變化
-    showZh: true,
-    furigana: true, // 日文：顯示漢字讀音
+    showZh: 'auto', // 中文翻譯：auto（第 1–2 週顯示、之後預設隱藏）／on／off
+    furigana: 'auto', // 日文讀音：auto（熟悉的詞自動隱藏）／all／none
+    dailyNew: 10, // 每天自動加入幾個核心新詞到複習（0 = 關閉）
     startDate: todayStr(), // 課表開始日；之前只能預覽
     recordVoice: 'auto', // 跟讀時是否同時錄音：auto / on / off
   },
@@ -26,6 +27,9 @@ export const defaults = (lang = L.code) => ({
   days: {}, // 'YYYY-MM-DD' -> { seconds, plan, lessonId, toko, shadow, reviewed, roleplays }
   notebook: {}, // id -> { id, text, zh, note, source, auto, createdAt, srs, locale }
   homework: {}, // 'YYYY-MM-DD' -> { prompt, lessonId, text, done }
+  my20: {}, // 題號 -> { text, corrected, updatedAt }
+  milestones: [], // { id, date, seconds, transcript, words, uniq }
+  cando: {}, // can-do 清單勾選：key -> 'YYYY-MM-DD'
 });
 
 let state = defaults();
@@ -45,12 +49,11 @@ function read(lang) {
 
 function merge(saved, lang) {
   const base = defaults(lang);
-  return {
-    ...base,
-    ...saved,
-    lang,
-    settings: { ...base.settings, ...(saved.settings || {}) },
-  };
+  const settings = { ...base.settings, ...(saved.settings || {}) };
+  // v1 用布林值存顯示設定，轉成新的三段式
+  if (typeof settings.showZh === 'boolean') settings.showZh = 'auto';
+  if (typeof settings.furigana === 'boolean') settings.furigana = settings.furigana ? 'auto' : 'none';
+  return { ...base, ...saved, lang, settings };
 }
 
 /** 切換到某個語言的學習紀錄 */

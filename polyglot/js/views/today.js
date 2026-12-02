@@ -119,7 +119,7 @@ export function renderToday(root) {
       : plan.mode === 'hot'
         ? `今天是熱門話題日：${TOPICS[getLesson(plan.lessonId).topic]?.label || ''}。用當地人這週正在聊的話題練閒聊。`
         : plan.mode === 'cycle'
-        ? '20 堂課全部完成！現在進入複習循環，今天重練最久沒碰的一課。'
+        ? `${LESSONS.length} 堂課全部完成！現在進入複習循環，今天重練最久沒碰的一課。`
         : `今天 ${plan.steps.length} 個步驟，約 ${plan.totalMin} 分鐘。先聽懂、再跟讀、最後看中文說${L.zh}。`;
 
   const next = nextLesson();

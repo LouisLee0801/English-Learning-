@@ -3,6 +3,7 @@ import { exportData, importData, resetAll, settings, update } from '../store.js'
 import { genderOf, onVoices, speak, langVoices, canSpeak, canRecognize } from '../speech.js';
 import { L } from '../langs.js';
 import { rerender } from '../router.js';
+import { aiConfig, saveAiConfig, MODELS } from '../ai.js';
 
 export function renderSettings(root) {
   const s = settings();
@@ -32,7 +33,40 @@ export function renderSettings(root) {
       <label>每日學習目標
         <select name="dailyGoal">${[10, 15, 20, 30, 45, 60].map((m) => `<option value="${m}" ${m === s.dailyGoal ? 'selected' : ''}>${m} 分鐘</option>`).join('')}</select>
       </label>
-      ${L.script === 'ja' ? `<label class="switch"><input type="checkbox" name="furigana" ${s.furigana ? 'checked' : ''}><span>漢字上方顯示讀音（ふりがな）</span></label>` : ''}
+    </section>
+
+    <section class="card form">
+      <h2 class="chart-title">學習輔助（逐步拿掉）</h2>
+      <label>中文翻譯
+        <select name="showZh">
+          <option value="auto" ${s.showZh === 'auto' ? 'selected' : ''}>自動（第 1–2 週顯示，第 3 週起預設隱藏）</option>
+          <option value="on" ${s.showZh === 'on' ? 'selected' : ''}>一律顯示</option>
+          <option value="off" ${s.showZh === 'off' ? 'selected' : ''}>一律隱藏</option>
+        </select>
+      </label>
+      ${
+        L.script === 'ja'
+          ? `<label>漢字讀音（ふりがな）
+        <select name="furigana">
+          <option value="auto" ${s.furigana === 'auto' ? 'selected' : ''}>自動（已熟悉的詞隱藏讀音，滑過顯示）</option>
+          <option value="all" ${s.furigana === 'all' ? 'selected' : ''}>全部顯示</option>
+          <option value="none" ${s.furigana === 'none' ? 'selected' : ''}>全部隱藏</option>
+        </select>
+      </label>`
+          : ''
+      }
+      <label>每天自動加入核心新詞（在暖身複習練）
+        <select name="dailyNew">${[0, 5, 10, 15, 20, 30].map((n) => `<option value="${n}" ${n === Number(s.dailyNew) ? 'selected' : ''}>${n ? `${n} 個` : '關閉'}</option>`).join('')}</select>
+      </label>
+      <p class="muted small">課堂上的「顯示中文／顯示讀音」開關只影響當下那一頁。</p>
+    </section>
+
+    <section class="card form" data-ai-section>
+      <h2 class="chart-title">AI 對話夥伴（三個語言共用）</h2>
+      <p class="muted small">使用你自己的 Anthropic API key（<a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer">在這裡建立</a>）。key 只存在這台裝置的瀏覽器，不會出現在備份檔；對話費用由這把 key 的帳戶支付。</p>
+      <label>API key<input type="password" data-aikey autocomplete="off" placeholder="${aiConfig().apiKey ? '已設定（輸入新的 key 可更換）' : 'sk-ant-…'}"></label>
+      <label>模型<select data-aimodel>${MODELS.map((m) => `<option value="${m.id}" ${m.id === aiConfig().model ? 'selected' : ''}>${m.label}</option>`).join('')}</select></label>
+      <div class="btn-row"><button class="btn" data-act="aisave">儲存</button>${aiConfig().apiKey ? '<button class="btn danger" data-act="aidel">刪除 API key</button>' : ''}</div>
     </section>
 
     <section class="card form">
@@ -93,12 +127,17 @@ export function renderSettings(root) {
       });
       return;
     }
+    if (el.dataset.aimodel != null) {
+      saveAiConfig({ model: el.value });
+      toast('已儲存');
+      return;
+    }
     if (!el.name) return;
     update((st) => {
       const v = el.value;
       if (el.name === 'dailyGoal') st.settings.dailyGoal = Number(v);
       else if (el.name === 'rate') st.settings.rate = Number(v);
-      else if (el.name === 'furigana') st.settings.furigana = el.checked;
+      else if (el.name === 'dailyNew') st.settings.dailyNew = Number(v);
       else if (el.name === 'name') st.settings.name = v.trim() || L.defaultName;
       else st.settings[el.name] = v;
     });
@@ -113,6 +152,17 @@ export function renderSettings(root) {
     const btn = e.target.closest('button');
     if (!btn) return;
     if (btn.dataset.test) speak(L.sample, { gender: btn.dataset.test });
+    else if (btn.dataset.act === 'aisave') {
+      const key = root.querySelector('[data-aikey]').value.trim();
+      if (key && !/^sk-ant-/.test(key)) return toast('API key 應該以 sk-ant- 開頭');
+      saveAiConfig({ ...(key ? { apiKey: key } : {}), model: root.querySelector('[data-aimodel]').value });
+      toast('已儲存在這台裝置');
+      rerender();
+    } else if (btn.dataset.act === 'aidel') {
+      saveAiConfig({ apiKey: '' });
+      toast('已刪除 API key');
+      rerender();
+    }
     else if (btn.dataset.act === 'export') {
       const blob = new Blob([exportData()], { type: 'application/json' });
       const a = document.createElement('a');

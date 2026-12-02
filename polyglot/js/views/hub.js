@@ -5,7 +5,6 @@ import { peek } from '../store.js';
 import { isActiveDay } from '../plan.js';
 import { icon } from '../icons.js';
 
-const CORE = 20;
 
 function stats(lang) {
   const st = peek(lang);
@@ -35,7 +34,7 @@ export function renderHub(root) {
       <div class="hero-text">
         <div class="eyebrow">Polyglot Society · 法・西・日</div>
         <h1>今天想練哪一種語言？</h1>
-        <p class="lede">和英文站 Small Talk Society 同一套方法：每天 30 分鐘，先聽懂整段對話、跟讀模仿，再「看中文直接說外語」，答得越輕鬆、下次複習間隔越長。每個語言 4 週 20 堂情境課：前 2 週旅行、後 2 週商務。</p>
+        <p class="lede">和英文站 Small Talk Society 同一套方法：每天 30 分鐘，先聽懂整段對話、跟讀模仿，再「看中文直接說外語」，答得越輕鬆、下次複習間隔越長。每個語言 12 週情境課：旅行 → 商務 → 生活與觀點 → 產業深聊，另有練功房（對話續航包、數字反射、AI 對話夥伴…）。</p>
       </div>
     </section>
 
@@ -55,7 +54,7 @@ export function renderHub(root) {
             s
               ? `<div class="lang-stats">
                   <span>${icon.flame}${s.streak} 天</span>
-                  <span>課程 ${s.done}/${CORE}</span>
+                  <span>完成 ${s.done} 堂</span>
                   <span>今日 ${s.todayMin}/${s.goal} 分</span>
                   <span>單字本 ${s.cards}</span>
                 </div>

@@ -10,11 +10,15 @@ import { mountShadow } from '../components/shadow.js';
 import { mountDrill } from '../components/drill.js';
 import { mountRoleplay } from '../components/roleplay.js';
 import { tl } from '../components/dialogue.js';
+import { mountGrammar } from '../components/grammar.js';
+import { mountQuiz } from '../components/quiz.js';
+import { setDisplayContext } from '../display.js';
 
-const tabs = () => [
+const tabs = (lesson) => [
   { key: 'listen', label: '聽懂對話', n: '1' },
   { key: 'shadow', label: '跟讀模仿', n: '2' },
   { key: 'toko', label: `Toko 中翻${L.zh.slice(0, 1)}`, n: '3' },
+  ...(lesson.grammar ? [{ key: 'grammar', label: '文法換字', n: '+' }] : []),
   { key: 'roleplay', label: '角色扮演', n: '★' },
 ];
 
@@ -26,6 +30,7 @@ export function renderLesson(root, [id, tab = 'listen']) {
   }
   const log = lessonLog(id);
   const isToday = getPlan().lessonId === id;
+  setDisplayContext(typeof lesson.week === 'number' ? lesson.week : 5);
 
   root.innerHTML = `
     <nav class="crumbs"><a href="#/lessons">課程地圖</a> / ${esc(lessonLabel(lesson))}${isToday ? ' · <span class="gold">今日課程</span>' : ''}</nav>
@@ -36,7 +41,7 @@ export function renderLesson(root, [id, tab = 'listen']) {
       <div class="goal">🎯 ${esc(lesson.goal)}</div>
     </header>
     <div class="tabs" role="tablist">
-      ${tabs().map(
+      ${tabs(lesson).map(
         (t) => `<a role="tab" class="tab ${t.key === tab ? 'active' : ''} ${log.steps[t.key] ? 'done' : ''}" href="#/lesson/${id}/${t.key}">
           <span class="tab-n">${log.steps[t.key] ? icon.check : t.n}</span>${t.label}</a>`,
       ).join('')}
@@ -47,7 +52,10 @@ export function renderLesson(root, [id, tab = 'listen']) {
   const go = (t) => (location.hash = `#/lesson/${id}/${t}`);
 
   if (tab === 'listen') {
-    mountDialogue(panel, lesson, {
+    panel.innerHTML = '<div class="quiz-host"></div><div class="dlg-host"></div>';
+    const dlg = panel.querySelector('.dlg-host');
+    mountQuiz(panel.querySelector('.quiz-host'), lesson, dlg);
+    mountDialogue(dlg, lesson, {
       done: !!log.steps.listen,
       onComplete: () => {
         completeLessonStep(id, 'listen');
@@ -93,6 +101,29 @@ export function renderLesson(root, [id, tab = 'listen']) {
         panel.querySelector('[data-again]').addEventListener('click', (e) => {
           e.preventDefault();
           renderLesson(root, [id, 'toko']);
+        });
+      },
+    });
+  } else if (tab === 'grammar' && lesson.grammar) {
+    mountGrammar(panel, lesson, {
+      onDone: (sum) => {
+        log.steps.grammar = true;
+        log.best.grammar = Math.max(log.best.grammar || 0, sum.avg);
+        save();
+        panel.querySelector('.drill-host').innerHTML = `
+          <div class="card celebrate">
+            <div class="big-emoji">🧩</div>
+            <h2>文法換字完成</h2>
+            <p>一次答對 <b>${sum.good}</b> / ${sum.total} 題，平均相似度 <b>${Math.round(sum.avg * 100)}%</b></p>
+            <div class="btn-row center">
+              <a class="btn primary" href="#/lesson/${id}/roleplay">挑戰角色扮演</a>
+              <a class="btn" href="#/lesson/${id}/grammar" data-again>再練一次</a>
+              <a class="btn ghost" href="#/">回今日課表</a>
+            </div>
+          </div>`;
+        panel.querySelector('[data-again]').addEventListener('click', (e) => {
+          e.preventDefault();
+          renderLesson(root, [id, 'grammar']);
         });
       },
     });

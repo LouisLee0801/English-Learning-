@@ -4,6 +4,8 @@ import { L } from './langs.js';
 export const TRACKS = {
   travel: { label: '旅行', en: 'Travel' },
   business: { label: '商務', en: 'Business' },
+  social: { label: '生活與觀點', en: 'Life & Opinions' },
+  industry: { label: '產業深聊', en: 'Industry Talk' },
   trending: { label: '熱門話題', en: 'Hot Topics' },
 };
 
@@ -14,11 +16,16 @@ export let HOT_LESSONS = [];
 export let ALL_LESSONS = [];
 export let TOPICS = {};
 export let SOUNDS = null;
+/** 工具箱（對話續航包、真人口語、我的 20 題、聽力資源）、核心詞彙、產業詞彙 */
+export let TOOLKIT = null;
+export let VOCAB = [];
+export let INDUSTRY = null;
 let byId = new Map();
 let loadedLang = null;
 
-function normalize(raw, locale) {
+function normalize(raw, locale, extra = {}) {
   return {
+    ...extra,
     ...raw,
     locale: raw.locale || locale,
     lines: raw.lines.map(([speaker, text, zh], i) => ({ id: `${raw.id}-L${i}`, speaker, text, zh, you: speaker === 'You' })),
@@ -34,7 +41,11 @@ export function setCourse(data, lang = L.code) {
   WEEKS = data.weeks;
   TOPICS = data.topics || {};
   SOUNDS = data.sounds || null;
-  LESSONS = data.lessons.map((l) => normalize(l, locale));
+  TOOLKIT = data.toolkit || null;
+  INDUSTRY = data.industry || null;
+  VOCAB = (data.vocab || []).map(([text, zh, level], i) => ({ id: `v:${text}`, text, zh, level, rank: i }));
+  const extras = data.extras || {};
+  LESSONS = data.lessons.map((l) => normalize(l, locale, extras[l.id]));
   HOT_WEEKS = [...(data.trending || [])].sort((a, b) => a.publishedAt.localeCompare(b.publishedAt));
   HOT_LESSONS = HOT_WEEKS.flatMap((w) =>
     w.lessons.map((l, i) =>
