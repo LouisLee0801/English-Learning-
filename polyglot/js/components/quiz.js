@@ -1,5 +1,5 @@
 // 先盲聽再答題：隱藏對話文字、播放整段，答完 3 題才顯示原文
-import { esc } from '../util.js';
+import { esc, shuffle } from '../util.js';
 import { speakSequence, stopSpeaking } from '../speech.js';
 import { lessonLog, save, settings } from '../store.js';
 import { speakerGender } from '../course.js';
@@ -14,6 +14,7 @@ export function mountQuiz(root, lesson, dialogueHost) {
   const best = log.best.quiz;
   const opt = (line) => ({ gender: line.you ? settings().youGender : speakerGender(lesson, line.speaker), locale: lesson.locale });
   const answers = new Map();
+  let order = []; // 每題選項的顯示順序（打散，避免答案位置有規律）
 
   function intro() {
     dialogueHost.classList.remove('quiz-mode');
@@ -28,6 +29,7 @@ export function mountQuiz(root, lesson, dialogueHost) {
 
   function start() {
     answers.clear();
+    order = quiz.map((q) => shuffle(q[1].map((_, k) => k)));
     dialogueHost.classList.add('quiz-mode');
     render(false);
     play();
@@ -50,8 +52,9 @@ export function mountQuiz(root, lesson, dialogueHost) {
           <div class="quiz-q">
             <div class="quiz-question" lang="${L.code}">${i + 1}. ${show(q)}</div>
             <div class="quiz-options">
-              ${options
-                .map((o, k) => {
+              ${order[i]
+                .map((k) => {
+                  const o = options[k];
                   const picked = answers.get(i) === k;
                   const cls = checked ? (k === ans ? 'right' : picked ? 'wrong' : '') : picked ? 'picked' : '';
                   return `<button class="quiz-opt ${cls}" data-q="${i}" data-o="${k}" ${checked ? 'disabled' : ''} lang="${L.code}">${show(o)}</button>`;

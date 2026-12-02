@@ -5,6 +5,8 @@ import week3 from './week3.js';
 import week4 from './week4.js';
 import sounds from './sounds.js';
 import extras from './extras.js';
+import toolkit from './toolkit.js';
+import { TRENDING_WEEKS } from './trending/index.js';
 
 export default {
   locale: 'fr-FR',
@@ -15,8 +17,9 @@ export default {
     { week: 4, track: 'business', title: 'En réunion', titleZh: '商務 II：會議中與會後', desc: '會議開場、報告數據、談判、收尾與追蹤、Afterwork。' },
   ],
   lessons: [...week1, ...week2, ...week3, ...week4],
-  trending: [],
-  topics: {},
+  trending: TRENDING_WEEKS,
+  topics: { sports: { label: '運動', emoji: '⚽' }, food: { label: '美食', emoji: '🍽️' }, wine: { label: '葡萄酒', emoji: '🍷' }, culture: { label: '影視與音樂', emoji: '🎬' }, tech: { label: '科技', emoji: '📱' }, economy: { label: '經濟與職場', emoji: '📈' }, travel: { label: '旅行', emoji: '✈️' }, fashion: { label: '時尚與設計', emoji: '👗' }, pop: { label: '流行話題', emoji: '🔥' } },
   sounds,
   extras,
+  toolkit,
 };

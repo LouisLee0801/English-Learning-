@@ -4,7 +4,7 @@ import { TOOLKIT } from '../course.js';
 import { getState, save, settings } from '../store.js';
 import { addToNotebook } from '../plan.js';
 import { speak, canRecognize } from '../speech.js';
-import { show } from '../script.js';
+import { fill, show } from '../script.js';
 import { L } from '../langs.js';
 import { icon } from '../icons.js';
 import { bindMic } from '../components/mic.js';
@@ -52,8 +52,8 @@ export function renderMy20(root) {
             <div class="reveal">
               <div class="label">範例（台灣供應鏈／科技業人設）</div>
               <div class="target">${tl(q.sample)}</div>
-              <div class="muted">${esc(q.sampleZh)}</div>
-              <p class="note">💡 ${esc(q.tip)}</p>
+              <div class="muted">${esc(fill(q.sampleZh))}</div>
+              <p class="note">💡 ${esc(fill(q.tip))}</p>
               <button class="btn small" data-splay="${i}">${icon.play}<span>播放範例</span></button>
             </div>
           </div>
@@ -83,6 +83,18 @@ export function renderMy20(root) {
     bind();
   }
 
+  /** 不重畫整頁（避免打字時失去焦點），只更新完成數與練習按鈕 */
+  function refreshCount() {
+    const done = qs.filter((_, i) => ans(i).text?.trim()).length;
+    const btn = root.querySelector('[data-practice]');
+    if (btn) {
+      btn.disabled = !done;
+      btn.textContent = `練習我寫好的答案（${done} 題）`;
+    }
+    const small = root.querySelector('.page-title small');
+    if (small) small.textContent = `已寫 ${done} / 20`;
+  }
+
   function addCard(i) {
     const a = ans(i);
     if (!a.text?.trim()) return toast('先寫下你的回答');
@@ -108,6 +120,7 @@ export function renderMy20(root) {
         a.updatedAt = todayStr();
         clearTimeout(t);
         t = setTimeout(save, 500);
+        refreshCount();
       });
     });
     root.querySelectorAll('[data-mic]').forEach((b) => {
