@@ -7,6 +7,7 @@ import week9 from './week9.js';
 import week10 from './week10.js';
 import sounds from './sounds.js';
 import extras from './extras.js';
+import vocab from './vocab.js';
 import industry from './industry.js';
 import toolkit from './toolkit.js';
 import { TRENDING_WEEKS } from './trending/index.js';
@@ -26,6 +27,7 @@ export default {
   topics: { sports: { label: '運動', emoji: '⚾' }, food: { label: '美食', emoji: '🍜' }, culture: { label: '動畫與日劇', emoji: '🎬' }, music: { label: '音樂', emoji: '🎧' }, tech: { label: '科技', emoji: '📱' }, economy: { label: '經濟與職場', emoji: '📈' }, travel: { label: '旅行', emoji: '✈️' }, seasons: { label: '季節與生活', emoji: '🌸' }, pop: { label: '流行話題', emoji: '🔥' } },
   sounds,
   extras,
+  vocab,
   industry,
   toolkit,
 };
