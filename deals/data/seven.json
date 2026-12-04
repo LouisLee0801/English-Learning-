@@ -122,12 +122,36 @@
    "updatedAt": "2026-12-03T21:34:00.024Z"
   },
   {
+   "id": "seven:cjfpsg",
+   "kind": "promo",
+   "source": "seven",
+   "merchant": "7-ELEVEN",
+   "title": "uniopun活動-chat",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-18",
+   "publishedAt": null,
+   "url": "https://uniopen.tw/2x3R2VEqWTS",
+   "category": "超商量販",
+   "updatedAt": "2026-12-04T11:04:26.993Z"
+  },
+  {
    "id": "seven:collect",
    "kind": "promo",
    "source": "seven",
    "merchant": "7-ELEVEN",
    "category": "超商量販",
-   "title": "精品集點 32 檔進行中",
+   "title": "精品集點 43 檔進行中",
    "reward": {
     "type": "gift",
     "value": null,
@@ -136,7 +160,10 @@
    "minSpend": null,
    "code": null,
    "conditions": [
-    "Miffy漫遊歐洲生活",
+    "STORY LEATHER X 鎮瀾宮羊年開運小物",
+    "哈利波特聖誕獻禮門市快閃購",
+    "荷蘭Just dutch米飛編織娃娃",
+    "Hearts2Hearts Lemon Tang周邊門市快閃購",
     "Monchhichi",
     "比奇堡居民門市快閃購",
     "三麗鷗綜合肖像發熱衣大學T門市快閃購活動",
@@ -148,10 +175,7 @@
     "LEGO樂高潮流",
     "Les Nez香鼻子聖誕送禮",
     "Pokemon皮卡丘潮黑系列精品快閃活動",
-    "原廠授權遙控車",
-    "史努比系列門市快閃購",
-    "Sunbeam｜medisana暖冬",
-    "…等 32 檔，詳見官網"
+    "…等 43 檔，詳見官網"
    ],
    "tags": [
     "集點"
@@ -160,7 +184,7 @@
    "endAt": null,
    "publishedAt": null,
    "url": "https://www.7-11.com.tw/special/collection.aspx",
-   "updatedAt": "2026-11-25T04:54:47.329Z"
+   "updatedAt": "2026-12-04T11:04:26.993Z"
   },
   {
    "id": "seven:vikazf",

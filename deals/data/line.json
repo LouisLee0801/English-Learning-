@@ -5437,7 +5437,7 @@
    "merchant": "Booking.com (住宿) - LINE旅遊",
    "merchantId": "880044220676",
    "category": "旅遊住宿",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 12% 回饋",
    "reward": {
     "type": "percent",
     "value": 5,
@@ -5445,13 +5445,13 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
+    "value": 12,
+    "text": "12%",
     "startAt": "2026-12-04",
     "endAt": "2026-12-04"
    },
    "conditions": [
-    "單一商品最高回饋 1000 點",
+    "單一商品最高回饋 1200 點",
     "點數發放：出貨日30天後"
    ],
    "tags": [],
@@ -5459,7 +5459,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880044220676",
    "logo": "https://buy-obs.line-scdn.net/0h9xBZn3UlZld_I3gFJV4ZACJ3ajcADX1VFh15Lwh4OSIuWHRZEEZ8cwpFYTo5SHxHPB1CejtFeSEtS0oAIiNJbQ9GOS4CZnRBEyxKazJFMWYCdXNHOBlzOSZT",
-   "updatedAt": "2026-12-03T21:34:00.024Z"
+   "updatedAt": "2026-12-04T11:04:26.993Z"
   },
   {
    "id": "line:880044225097",
@@ -49150,31 +49150,6 @@
    "endAt": "2026-12-15",
    "url": "https://buy.line.me/u/partner/4747529",
    "logo": "https://buy-obs.line-scdn.net/0hLfyYylFNE0lEIDugrQdsHmR0Hyk7DghLLR4MMT94GBdpFF0YfUVfJmknTX1sFFIfeEZfLmEoGX1vFlYXPUcPfTIhHn5o",
-   "updatedAt": "2026-12-01T10:56:10.394Z"
-  },
-  {
-   "id": "line:mission:12259",
-   "kind": "promo",
-   "source": "line",
-   "merchant": "Pay it-LINE購物賺點助手",
-   "merchantId": null,
-   "category": "其他",
-   "title": "Leonard測試登記活動",
-   "reward": {
-    "type": "percent",
-    "value": 99,
-    "text": "99%"
-   },
-   "minSpend": 10,
-   "conditions": [
-    "Leonard測試登記活動",
-    "預計 2027-01-18 前發放點數"
-   ],
-   "tags": [],
-   "startAt": null,
-   "endAt": "2026-12-04",
-   "url": "https://buy.line.me/specialoffer?filter=rewardMission",
-   "logo": "https://paynow.91app.com/",
    "updatedAt": "2026-12-01T10:56:10.394Z"
   }
  ]
