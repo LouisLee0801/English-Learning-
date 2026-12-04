@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 104,
-   "fresh": 8,
-   "updatedAt": "2026-12-04T06:53:34.971Z",
-   "seconds": 14,
+   "count": 103,
+   "fresh": 12,
+   "updatedAt": "2026-12-04T17:13:47.812Z",
+   "seconds": 9,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "收單",
-      "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
       "keyword": "開團",
       "status": 200,
-      "posts": 20,
+      "posts": 24,
       "limited": false
      }
     ],
@@ -27,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 8
+    "items": 12
    }
   },
   "search": {
@@ -56,32 +50,32 @@
     "items": 11
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-04T06:53:34.971Z"
+   "failedAt": "2026-12-04T17:13:47.812Z"
   },
   "pages": {
    "ok": true,
-   "count": 169,
-   "fresh": 170,
-   "updatedAt": "2026-12-04T06:53:34.971Z",
-   "seconds": 6,
+   "count": 179,
+   "fresh": 179,
+   "updatedAt": "2026-12-04T17:13:47.812Z",
+   "seconds": 7,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
     "pages": [
      {
       "name": "餅皮媽團團Buy",
-      "items": 22
+      "items": 25
      },
      {
       "name": "主夫尼克團購",
-      "items": 116
+      "items": 119
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
-      "items": 34
+      "items": 36
      }
     ],
-    "items": 172
+    "items": 180
    }
   },
   "instagram": {
@@ -93,10 +87,10 @@
   },
   "rss": {
    "ok": true,
-   "count": 3,
+   "count": 6,
    "fresh": 3,
-   "updatedAt": "2026-12-04T06:53:34.971Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-04T17:13:47.812Z",
+   "seconds": 2,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -105,7 +99,7 @@
       "name": "七先生與艾小姐",
       "posts": 5,
       "items": 3,
-      "latest": "2026-11-28T12:59:27.000Z"
+      "latest": "2026-12-04T13:24:53.000Z"
      }
     ],
     "items": 3
@@ -113,25 +107,25 @@
   },
   "compare": {
    "ok": true,
-   "count": 215,
+   "count": 221,
    "fresh": 20,
-   "updatedAt": "2026-12-04T06:55:31.109Z",
+   "updatedAt": "2026-12-04T17:15:41.931Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 12,
+    "matched": 4,
     "errors": {
      "momo": 1
     },
-    "pending": 22,
+    "pending": 29,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 155,
- "generatedAt": "2026-12-04T06:53:34.971Z",
+ "runs": 156,
+ "generatedAt": "2026-12-04T17:13:47.812Z",
  "files": [
   "threads.json",
   "search.json",
