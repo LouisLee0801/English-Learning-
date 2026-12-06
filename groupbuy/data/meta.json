@@ -2,18 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 117,
-   "fresh": 12,
-   "updatedAt": "2026-12-06T03:22:44.651Z",
-   "seconds": 7,
+   "count": 118,
+   "fresh": 3,
+   "updatedAt": "2026-12-06T13:48:53.949Z",
+   "seconds": 6,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團",
+      "keyword": "限時開團",
       "status": 200,
-      "posts": 28,
+      "posts": 5,
       "limited": false
      }
     ],
@@ -21,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 12
+    "items": 3
    }
   },
   "search": {
@@ -50,13 +50,13 @@
     "items": 11
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-06T03:22:44.651Z"
+   "failedAt": "2026-12-06T13:48:53.949Z"
   },
   "pages": {
    "ok": true,
-   "count": 178,
-   "fresh": 178,
-   "updatedAt": "2026-12-06T03:22:44.651Z",
+   "count": 177,
+   "fresh": 177,
+   "updatedAt": "2026-12-06T13:48:53.949Z",
    "seconds": 7,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -68,14 +68,14 @@
      },
      {
       "name": "主夫尼克團購",
-      "items": 118
+      "items": 117
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
       "items": 36
      }
     ],
-    "items": 179
+    "items": 178
    }
   },
   "instagram": {
@@ -89,7 +89,7 @@
    "ok": true,
    "count": 6,
    "fresh": 3,
-   "updatedAt": "2026-12-06T03:22:44.651Z",
+   "updatedAt": "2026-12-06T13:48:53.949Z",
    "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
@@ -107,13 +107,13 @@
   },
   "compare": {
    "ok": true,
-   "count": 216,
+   "count": 210,
    "fresh": 20,
-   "updatedAt": "2026-12-06T03:24:34.734Z",
+   "updatedAt": "2026-12-06T13:50:43.470Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 1,
+    "matched": 13,
     "errors": {
      "momo": 1
     },
@@ -124,8 +124,8 @@
    }
   }
  },
- "runs": 160,
- "generatedAt": "2026-12-06T03:22:44.651Z",
+ "runs": 161,
+ "generatedAt": "2026-12-06T13:48:53.949Z",
  "files": [
   "threads.json",
   "search.json",
