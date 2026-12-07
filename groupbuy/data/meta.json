@@ -2,16 +2,16 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 104,
-   "fresh": 9,
-   "updatedAt": "2026-12-06T22:00:14.303Z",
+   "count": 108,
+   "fresh": 6,
+   "updatedAt": "2026-12-07T03:42:08.049Z",
    "seconds": 13,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團啦",
+      "keyword": "收單",
       "status": 200,
       "posts": 0,
       "limited": true
@@ -19,7 +19,7 @@
      {
       "keyword": "開團",
       "status": 200,
-      "posts": 18,
+      "posts": 23,
       "limited": false
      }
     ],
@@ -27,7 +27,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 9
+    "items": 6
    }
   },
   "search": {
@@ -56,13 +56,13 @@
     "items": 11
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-06T22:00:14.303Z"
+   "failedAt": "2026-12-07T03:42:08.049Z"
   },
   "pages": {
    "ok": true,
-   "count": 171,
-   "fresh": 171,
-   "updatedAt": "2026-12-06T22:00:14.303Z",
+   "count": 172,
+   "fresh": 172,
+   "updatedAt": "2026-12-07T03:42:08.049Z",
    "seconds": 6,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -78,10 +78,10 @@
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
-      "items": 36
+      "items": 37
      }
     ],
-    "items": 172
+    "items": 173
    }
   },
   "instagram": {
@@ -95,8 +95,8 @@
    "ok": true,
    "count": 6,
    "fresh": 3,
-   "updatedAt": "2026-12-06T22:00:14.303Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-07T03:42:08.049Z",
+   "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -113,9 +113,9 @@
   },
   "compare": {
    "ok": true,
-   "count": 201,
+   "count": 206,
    "fresh": 20,
-   "updatedAt": "2026-12-06T22:02:09.013Z",
+   "updatedAt": "2026-12-07T03:44:08.184Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
@@ -123,15 +123,15 @@
     "errors": {
      "momo": 1
     },
-    "pending": 15,
+    "pending": 12,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 162,
- "generatedAt": "2026-12-06T22:00:14.303Z",
+ "runs": 163,
+ "generatedAt": "2026-12-07T03:42:08.049Z",
  "files": [
   "threads.json",
   "search.json",
