@@ -2,18 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 110,
-   "fresh": 9,
-   "updatedAt": "2026-12-07T15:56:47.937Z",
-   "seconds": 5,
+   "count": 98,
+   "fresh": 2,
+   "updatedAt": "2026-12-08T05:17:41.051Z",
+   "seconds": 4,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團",
+      "keyword": "限時開團",
       "status": 200,
-      "posts": 16,
+      "posts": 3,
       "limited": false
      }
     ],
@@ -21,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 9
+    "items": 2
    }
   },
   "search": {
@@ -50,13 +50,13 @@
     "items": 11
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-07T15:56:47.937Z"
+   "failedAt": "2026-12-08T05:17:41.051Z"
   },
   "pages": {
    "ok": true,
-   "count": 174,
-   "fresh": 174,
-   "updatedAt": "2026-12-07T15:56:47.937Z",
+   "count": 171,
+   "fresh": 172,
+   "updatedAt": "2026-12-08T05:17:41.051Z",
    "seconds": 6,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -68,14 +68,14 @@
      },
      {
       "name": "主夫尼克團購",
-      "items": 114
+      "items": 113
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
-      "items": 37
+      "items": 36
      }
     ],
-    "items": 175
+    "items": 173
    }
   },
   "instagram": {
@@ -87,10 +87,10 @@
   },
   "rss": {
    "ok": true,
-   "count": 6,
+   "count": 7,
    "fresh": 3,
-   "updatedAt": "2026-12-07T15:56:47.937Z",
-   "seconds": 0,
+   "updatedAt": "2026-12-08T05:17:41.051Z",
+   "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -99,7 +99,7 @@
       "name": "七先生與艾小姐",
       "posts": 5,
       "items": 3,
-      "latest": "2026-12-04T13:24:53.000Z"
+      "latest": "2026-12-07T15:27:34.000Z"
      }
     ],
     "items": 3
@@ -107,25 +107,25 @@
   },
   "compare": {
    "ok": true,
-   "count": 206,
+   "count": 203,
    "fresh": 20,
-   "updatedAt": "2026-12-07T15:58:36.877Z",
+   "updatedAt": "2026-12-08T05:19:28.287Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 12,
+    "matched": 4,
     "errors": {
      "momo": 1
     },
-    "pending": 14,
+    "pending": 18,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 164,
- "generatedAt": "2026-12-07T15:56:47.937Z",
+ "runs": 165,
+ "generatedAt": "2026-12-08T05:17:41.051Z",
  "files": [
   "threads.json",
   "search.json",
