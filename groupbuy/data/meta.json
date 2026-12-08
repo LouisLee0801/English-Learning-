@@ -2,18 +2,24 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 98,
-   "fresh": 2,
-   "updatedAt": "2026-12-08T05:17:41.051Z",
-   "seconds": 4,
+   "count": 100,
+   "fresh": 11,
+   "updatedAt": "2026-12-08T18:54:49.552Z",
+   "seconds": 12,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "限時開團",
+      "keyword": "開團啦",
       "status": 200,
-      "posts": 3,
+      "posts": 0,
+      "limited": true
+     },
+     {
+      "keyword": "開團",
+      "status": 200,
+      "posts": 23,
       "limited": false
      }
     ],
@@ -21,7 +27,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 2
+    "items": 11
    }
   },
   "search": {
@@ -50,32 +56,32 @@
     "items": 11
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-08T05:17:41.051Z"
+   "failedAt": "2026-12-08T18:54:49.552Z"
   },
   "pages": {
    "ok": true,
-   "count": 171,
-   "fresh": 172,
-   "updatedAt": "2026-12-08T05:17:41.051Z",
-   "seconds": 6,
+   "count": 172,
+   "fresh": 175,
+   "updatedAt": "2026-12-08T18:54:49.552Z",
+   "seconds": 8,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
     "pages": [
      {
       "name": "餅皮媽團團Buy",
-      "items": 24
+      "items": 25
      },
      {
       "name": "主夫尼克團購",
-      "items": 113
+      "items": 115
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
       "items": 36
      }
     ],
-    "items": 173
+    "items": 176
    }
   },
   "instagram": {
@@ -87,9 +93,9 @@
   },
   "rss": {
    "ok": true,
-   "count": 7,
+   "count": 5,
    "fresh": 3,
-   "updatedAt": "2026-12-08T05:17:41.051Z",
+   "updatedAt": "2026-12-08T18:54:49.552Z",
    "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
@@ -109,23 +115,23 @@
    "ok": true,
    "count": 203,
    "fresh": 20,
-   "updatedAt": "2026-12-08T05:19:28.287Z",
+   "updatedAt": "2026-12-08T18:56:47.308Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 4,
+    "matched": 5,
     "errors": {
      "momo": 1
     },
-    "pending": 18,
+    "pending": 20,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 165,
- "generatedAt": "2026-12-08T05:17:41.051Z",
+ "runs": 166,
+ "generatedAt": "2026-12-08T18:54:49.552Z",
  "files": [
   "threads.json",
   "search.json",
