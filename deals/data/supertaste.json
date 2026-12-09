@@ -1751,32 +1751,6 @@
    "updatedAt": "2026-11-13T02:38:34.205Z"
   },
   {
-   "id": "supertaste:14549",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "萊爾富",
-   "category": "餐飲美食",
-   "title": "買一送一",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-11-11",
-   "endAt": "2026-12-08",
-   "url": "https://supertaste.tvbs.com.tw/offers/14549",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1d41ae1717176a5636f7579b6ad36.webp",
-   "updatedAt": "2026-11-14T02:27:52.815Z"
-  },
-  {
    "id": "supertaste:14552",
    "kind": "coupon",
    "source": "supertaste",
@@ -2061,32 +2035,6 @@
    "endAt": "2026-12-29",
    "url": "https://supertaste.tvbs.com.tw/offers/14565",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e7b6f204710eb217b50ca03aa875.jpg",
-   "updatedAt": "2026-11-17T04:30:04.185Z"
-  },
-  {
-   "id": "supertaste:14566",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "7-ELEVEN",
-   "category": "超商量販",
-   "title": "任選２件79折",
-   "code": null,
-   "reward": {
-    "type": "percent_off",
-    "value": 21,
-    "text": "79折"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-11-11",
-   "endAt": "2026-12-08",
-   "url": "https://supertaste.tvbs.com.tw/offers/14566",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e7b9c40f7012ad13eefa94ce15a0.jpg",
    "updatedAt": "2026-11-17T04:30:04.185Z"
   },
   {
@@ -3064,32 +3012,6 @@
    "updatedAt": "2026-12-04T11:04:26.993Z"
   },
   {
-   "id": "supertaste:14639",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "TWG Tea",
-   "category": "餐飲美食",
-   "title": "外帶茶飲買一送一",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-12-04",
-   "endAt": "2026-12-08",
-   "url": "https://supertaste.tvbs.com.tw/offers/14639",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a23f5263e2722eb2d353c5e8aca428.jpg",
-   "updatedAt": "2026-12-04T11:04:26.993Z"
-  },
-  {
    "id": "supertaste:14640",
    "kind": "coupon",
    "source": "supertaste",
@@ -3217,34 +3139,6 @@
    "endAt": "2026-12-17",
    "url": "https://supertaste.tvbs.com.tw/offers/14644",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2024/10/30/20241030153225-8ce9a548.jpg",
-   "updatedAt": "2026-12-08T07:44:15.542Z"
-  },
-  {
-   "id": "supertaste:14645",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "MSC榮耀號",
-   "category": "旅遊住宿",
-   "title": "每房現折１萬元",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "地點：網路店家",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [
-    "食尚獨家"
-   ],
-   "startAt": "2026-12-10",
-   "endAt": "2026-12-30",
-   "url": "https://supertaste.tvbs.com.tw/offers/14645",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a253a33c7b730dac6dee6f71b5d9a5.jpg",
    "updatedAt": "2026-12-08T07:44:15.542Z"
   },
   {
@@ -3376,6 +3270,136 @@
    "url": "https://supertaste.tvbs.com.tw/offers/14650",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a253eed7ed719a9c5c6d8e446c007b.jpg",
    "updatedAt": "2026-12-08T07:44:15.542Z"
+  },
+  {
+   "id": "supertaste:14651",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "漢堡王",
+   "category": "餐飲美食",
+   "title": "華堡套餐179元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-18",
+   "endAt": "2026-12-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14651",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a259015ff870eb9e384cba7ff94d8d.jpg",
+   "updatedAt": "2026-12-09T06:50:34.013Z"
+  },
+  {
+   "id": "supertaste:14652",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "頂呱呱",
+   "category": "餐飲美食",
+   "title": "呱呱包炸雞特價",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-09",
+   "endAt": "2026-12-09",
+   "url": "https://supertaste.tvbs.com.tw/offers/14652",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25919b2c1729cb967baeba1f31a0e.jpg",
+   "updatedAt": "2026-12-09T06:50:34.013Z"
+  },
+  {
+   "id": "supertaste:14653",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "德克士脆皮炸雞",
+   "category": "餐飲美食",
+   "title": "炸雞餐617元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2027-01-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14653",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2592fe85871239ebd0487da07162e.jpg",
+   "updatedAt": "2026-12-09T06:50:34.013Z"
+  },
+  {
+   "id": "supertaste:14654",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "德克士脆皮炸雞",
+   "category": "餐飲美食",
+   "title": "雙人餐448元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2027-01-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14654",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2592fe8ac7113b1458e487b396e9d.jpg",
+   "updatedAt": "2026-12-09T06:50:34.013Z"
+  },
+  {
+   "id": "supertaste:14655",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "德克士脆皮炸雞",
+   "category": "餐飲美食",
+   "title": "獨享餐248元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2027-01-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14655",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2592fe8d172e3bc417c9cfb3311e3.jpg",
+   "updatedAt": "2026-12-09T06:50:34.013Z"
   }
  ]
 }
