@@ -2407,6 +2407,35 @@
    "updatedAt": "2026-11-25T04:54:47.329Z"
   },
   {
+   "id": "supertaste:14589",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "大股熟成燒肉專門",
+   "category": "餐飲美食",
+   "title": "送和牛金磚牛排",
+   "code": null,
+   "reward": {
+    "type": "amount",
+    "value": 980,
+    "unit": "省",
+    "text": "現省980元"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [
+    "食尚獨家"
+   ],
+   "startAt": "2026-12-10",
+   "endAt": "2026-12-30",
+   "url": "https://supertaste.tvbs.com.tw/offers/14589",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a20d53a9ca71f28475f7325063f43b.jpg",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
    "id": "supertaste:14592",
    "kind": "coupon",
    "source": "supertaste",
@@ -3298,38 +3327,12 @@
    "updatedAt": "2026-12-09T06:50:34.013Z"
   },
   {
-   "id": "supertaste:14652",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "頂呱呱",
-   "category": "餐飲美食",
-   "title": "呱呱包炸雞特價",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-12-09",
-   "endAt": "2026-12-09",
-   "url": "https://supertaste.tvbs.com.tw/offers/14652",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25919b2c1729cb967baeba1f31a0e.jpg",
-   "updatedAt": "2026-12-09T06:50:34.013Z"
-  },
-  {
    "id": "supertaste:14653",
    "kind": "coupon",
    "source": "supertaste",
    "merchant": "德克士脆皮炸雞",
    "category": "餐飲美食",
-   "title": "炸雞餐617元",
+   "title": "分享餐617元",
    "code": null,
    "reward": {
     "type": "gift",
@@ -3346,8 +3349,8 @@
    "startAt": "2026-12-10",
    "endAt": "2027-01-20",
    "url": "https://supertaste.tvbs.com.tw/offers/14653",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2592fe85871239ebd0487da07162e.jpg",
-   "updatedAt": "2026-12-09T06:50:34.013Z"
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25ae262617006a63aace7abbd0395.jpg",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
   },
   {
    "id": "supertaste:14654",
@@ -3400,6 +3403,292 @@
    "url": "https://supertaste.tvbs.com.tw/offers/14655",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2592fe8d172e3bc417c9cfb3311e3.jpg",
    "updatedAt": "2026-12-09T06:50:34.013Z"
+  },
+  {
+   "id": "supertaste:14656",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "麥當勞",
+   "category": "餐飲美食",
+   "title": "10元薯條",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-09",
+   "endAt": "2027-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14656",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a2f1ced7357b980a04d4a39baa2.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14657",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "得正 OOLONG TEA PROJECT",
+   "category": "餐飲美食",
+   "title": "自取滿額省50元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-09",
+   "endAt": "2026-12-25",
+   "url": "https://supertaste.tvbs.com.tw/offers/14657",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a77e10b7382bde1776849bb3efd.jpg",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14658",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "清心福全",
+   "category": "餐飲美食",
+   "title": "送媽祖加持開運袋",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-12",
+   "endAt": "2026-12-19",
+   "url": "https://supertaste.tvbs.com.tw/offers/14658",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a7a916471a6b88e516dba056133.jpg?c=2072%2C355%2C3517%2C1439",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14659",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "八曜和茶",
+   "category": "餐飲美食",
+   "title": "挑戰整單０元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-11",
+   "endAt": "2026-12-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14659",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a835af570c98e0a02c1ac549875.jpg",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14660",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "19House炙燒牛排桃園中原店",
+   "category": "餐飲美食",
+   "title": "牛排99元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：桃園",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2026-12-12",
+   "url": "https://supertaste.tvbs.com.tw/offers/14660",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a259b35c0373b8a4e54b0741da3fcd.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14661",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "萬波島嶼紅茶",
+   "category": "餐飲美食",
+   "title": "草莓飲現折10元",
+   "code": null,
+   "reward": {
+    "type": "amount",
+    "value": 10,
+    "text": "折 $10"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-14",
+   "endAt": "2026-12-20",
+   "url": "https://supertaste.tvbs.com.tw/offers/14661",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25dd246ea7068aa036ffb2cc75b76.jpg",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14662",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "Pizza Hut必勝客",
+   "category": "餐飲美食",
+   "title": "比薩12元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2026-12-11",
+   "url": "https://supertaste.tvbs.com.tw/offers/14662",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25f27ad1e704ca96749997076ffd5.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14663",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "肯德基",
+   "category": "餐飲美食",
+   "title": "蛋撻12元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-10",
+   "endAt": "2026-12-11",
+   "url": "https://supertaste.tvbs.com.tw/offers/14663",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25f29473070978d7a396799796c7b.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14664",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "麥當勞",
+   "category": "餐飲美食",
+   "title": "買一送一",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-07",
+   "endAt": "2026-12-13",
+   "url": "https://supertaste.tvbs.com.tw/offers/14664",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25f2b69ae724bb5d421d08b70f98c.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14665",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "漢堡王",
+   "category": "餐飲美食",
+   "title": "買一送一",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-11-16",
+   "endAt": "2027-01-01",
+   "url": "https://supertaste.tvbs.com.tw/offers/14665",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25f3224e670239172c866fdbb3eaa.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
+  },
+  {
+   "id": "supertaste:14666",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "21風味館（21Plus）",
+   "category": "餐飲美食",
+   "title": "買一送一",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-07-24",
+   "endAt": "2026-12-30",
+   "url": "https://supertaste.tvbs.com.tw/offers/14666",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25f33e54c730f888f51d68a3166f9.webp",
+   "updatedAt": "2026-12-10T10:25:30.227Z"
   }
  ]
 }
