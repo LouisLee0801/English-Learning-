@@ -2,21 +2,19 @@
  "sources": {
   "line": {
    "ok": true,
-   "count": 1655,
-   "updatedAt": "2026-12-10T10:25:30.227Z",
-   "seconds": 69,
+   "count": 1650,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
+   "seconds": 59,
    "note": "LINE POINTS 回饋 %；加碼期間、折價券、賺點任務來自 LINE購物 官方 API",
    "version": 1
   },
   "eva": {
-   "ok": false,
-   "count": 341,
-   "updatedAt": "2026-12-09T06:50:34.013Z",
-   "seconds": 55,
+   "ok": true,
+   "count": 345,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
+   "seconds": 46,
    "note": "長榮 Mileage Mall台灣版；外幣計價依當日匯率換算成每 NT$100",
-   "version": 1,
-   "error": "不是台灣版頁面：「mall.brmile.com | 521: Web server is down」",
-   "failedAt": "2026-12-10T10:25:30.227Z"
+   "version": 1
   },
   "cathay": {
    "ok": false,
@@ -26,36 +24,36 @@
    "note": "國泰 Milesback台灣版；外幣計價依當日匯率換算成每 NT$100",
    "version": 1,
    "error": "不是台灣版頁面：「Access Denied」",
-   "failedAt": "2026-12-10T10:25:30.227Z"
+   "failedAt": "2026-12-11T11:35:11.217Z"
   },
   "burgerking": {
    "ok": true,
    "count": 27,
-   "updatedAt": "2026-12-10T10:25:30.227Z",
+   "updatedAt": "2026-12-11T11:35:11.217Z",
    "seconds": 23,
    "note": "漢堡王官網線上點餐優惠券（官網／App 價格）",
    "version": 1
   },
   "cosmed": {
    "ok": true,
-   "count": 12,
-   "updatedAt": "2026-12-10T10:25:30.227Z",
-   "seconds": 8,
+   "count": 13,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
+   "seconds": 4,
    "note": "康是美官網最新活動",
    "version": 1
   },
   "news": {
    "ok": true,
-   "count": 295,
-   "updatedAt": "2026-12-10T20:14:54.580Z",
-   "seconds": 12,
+   "count": 291,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
+   "seconds": 11,
    "note": "Google 新聞近 7 天優惠報導（依分類關鍵字搜尋）",
    "version": 1
   },
   "ptt": {
    "ok": true,
-   "count": 33,
-   "updatedAt": "2026-12-10T20:14:54.580Z",
+   "count": 43,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
    "seconds": 1,
    "note": "PTT Lifeismoney 板近 7 天情報（Atom 訂閱源，每 6 小時累積）",
    "version": 1
@@ -63,36 +61,36 @@
   "seven": {
    "ok": true,
    "count": 6,
-   "updatedAt": "2026-12-10T10:25:30.227Z",
-   "seconds": 3,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
+   "seconds": 5,
    "note": "7-ELEVEN 官網首頁看板、精品集點活動",
    "version": 2
   },
   "supertaste": {
    "ok": true,
-   "count": 138,
-   "updatedAt": "2026-12-10T10:25:30.227Z",
+   "count": 132,
+   "updatedAt": "2026-12-11T11:35:11.217Z",
    "seconds": 5,
    "note": "食尚玩家 App 優惠券（需在 App／官網領券）",
    "version": 1
   }
  },
- "generatedAt": "2026-12-10T20:14:54.580Z",
+ "generatedAt": "2026-12-11T11:35:11.217Z",
  "fx": {
-  "USD": 33.0306,
-  "HKD": 4.2182,
-  "SGD": 25.5519,
-  "AUD": 21.787,
-  "NZD": 17.9498,
-  "CAD": 23.1241,
+  "USD": 33.0743,
+  "HKD": 4.2198,
+  "SGD": 25.5434,
+  "AUD": 21.5722,
+  "NZD": 17.7563,
+  "CAD": 23.0579,
   "JPY": 0.2049,
-  "KRW": 0.025,
-  "CNY": 4.9432,
-  "THB": 0.9752,
-  "MYR": 7.9839,
-  "GBP": 43.0756,
-  "EUR": 35.935,
-  "CHF": 38.6354,
+  "KRW": 0.0249,
+  "CNY": 4.9456,
+  "THB": 0.9747,
+  "MYR": 7.972,
+  "GBP": 42.9406,
+  "EUR": 35.8115,
+  "CHF": 38.4586,
   "_src": "open.er-api.com"
  },
  "files": [
