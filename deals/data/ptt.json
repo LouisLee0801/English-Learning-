@@ -1426,7 +1426,7 @@
    "kind": "promo",
    "source": "ptt",
    "merchant": "台新",
-   "title": "台新點1點 16號會員日",
+   "title": "（額滿） 台新點1點 16號會員日",
    "reward": {
     "type": "gift",
     "value": null,
@@ -1449,7 +1449,7 @@
    "publishedAt": "2026-12-15T16:00:09.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797350409.A.906.html",
    "category": "金融支付",
-   "updatedAt": "2026-12-16T09:51:15.749Z"
+   "updatedAt": "2026-12-16T15:38:46.794Z"
   },
   {
    "id": "ptt:1797350451.A.C89",
@@ -1645,14 +1645,14 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 18"
+    "推 20"
    ],
    "startAt": "2026-12-16",
    "endAt": "2026-12-31",
    "publishedAt": "2026-12-16T04:42:06.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797396126.A.0DC.html",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-16T09:51:15.749Z"
+   "updatedAt": "2026-12-16T15:38:46.794Z"
   },
   {
    "id": "ptt:1797406472.A.F3D",
@@ -1675,7 +1675,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 21",
+    "推 29",
     "期限見原文"
    ],
    "startAt": null,
@@ -1683,7 +1683,96 @@
    "publishedAt": "2026-12-16T07:34:32.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797406472.A.F3D.html",
    "category": "交通出行",
-   "updatedAt": "2026-12-16T09:51:15.749Z"
+   "updatedAt": "2026-12-16T15:38:46.794Z"
+  },
+  {
+   "id": "ptt:1797415540.A.3F5",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "GoShare",
+   "title": "GoShare 騎乘金25",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "［一起金GO盃］",
+    "效期14天",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "推 19",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-16T10:05:40.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797415540.A.3F5.html",
+   "category": "交通出行",
+   "updatedAt": "2026-12-16T15:38:46.794Z"
+  },
+  {
+   "id": "ptt:1797419495.A.FB0",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "優惠情報",
+   "title": "高雄 仁春市場 熱炒",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "這樣總共190含湯",
+    "其他還有很多菜都很便宜",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "推 17",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-16T11:11:35.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797419495.A.FB0.html",
+   "category": "其他",
+   "updatedAt": "2026-12-16T15:38:46.794Z"
+  },
+  {
+   "id": "ptt:1797424320.A.45B",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "優惠情報",
+   "title": "福勝亭截圖優惠360元",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "【聖誕驚喜優惠預告！截圖開領，雙人套餐只要360元！ 】",
+    "叮叮噹～聖誕好康即將登場！",
+    "今年聖誕不只交換禮物，福勝亭直接加碼送定食！",
+    "3款超值組合，通通特惠360元！",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-16T12:32:00.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1797424320.A.45B.html",
+   "category": "其他",
+   "updatedAt": "2026-12-16T15:38:46.794Z"
   }
  ]
 }
