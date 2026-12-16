@@ -3361,6 +3361,113 @@
    "url": "https://supertaste.tvbs.com.tw/offers/14673",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a278995b9c7222803e0e3fc6bea01c.jpg",
    "updatedAt": "2026-12-15T16:02:35.304Z"
+  },
+  {
+   "id": "supertaste:14674",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "楊嘉明烘焙 X 北回木瓜牛奶 通化旗艦店",
+   "category": "餐飲美食",
+   "title": "送95元木瓜牛奶",
+   "code": null,
+   "reward": {
+    "type": "amount",
+    "value": 95,
+    "unit": "省",
+    "text": "現省95元"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台北",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [
+    "食尚獨家"
+   ],
+   "startAt": "2026-12-19",
+   "endAt": "2027-01-08",
+   "url": "https://supertaste.tvbs.com.tw/offers/14674",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a27d4f2c0673c4a58efba5b5687423.jpg",
+   "updatedAt": "2026-12-16T09:51:15.749Z"
+  },
+  {
+   "id": "supertaste:14675",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "老井極上燒肉",
+   "category": "旅遊住宿",
+   "title": "日本和牛５折",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-01",
+   "endAt": "2026-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14675",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a27db96d70710eb228b7c4a59fa67a.jpg",
+   "updatedAt": "2026-12-16T09:51:15.749Z"
+  },
+  {
+   "id": "supertaste:14676",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "春三朝午",
+   "category": "餐飲美食",
+   "title": "姓名對中送牛排",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台中・西屯區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-15",
+   "endAt": "2027-01-12",
+   "url": "https://supertaste.tvbs.com.tw/offers/14676",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a27ddbc5ce735ab8cc41cd5eeacc46.jpg",
+   "updatedAt": "2026-12-16T09:51:15.749Z"
+  },
+  {
+   "id": "supertaste:14677",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "Texas Roadhouse德州鮮切牛排",
+   "category": "餐飲美食",
+   "title": "肋眼牛排買一送一",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-31",
+   "endAt": "2026-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14677",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a27de0b5be725e94ecf8a502ec7f5c.jpg",
+   "updatedAt": "2026-12-16T09:51:15.749Z"
   }
  ]
 }
