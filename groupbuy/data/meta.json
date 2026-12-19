@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 112,
-   "fresh": 13,
-   "updatedAt": "2026-12-19T18:41:54.602Z",
-   "seconds": 14,
+   "count": 113,
+   "fresh": 9,
+   "updatedAt": "2026-12-19T23:15:53.688Z",
+   "seconds": 7,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團啦",
+      "keyword": "收單",
       "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
-      "keyword": "開團",
-      "status": 200,
-      "posts": 20,
+      "posts": 19,
       "limited": false
      }
     ],
@@ -27,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 13
+    "items": 9
    }
   },
   "search": {
@@ -56,14 +50,14 @@
     "items": 0
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-19T18:41:54.602Z"
+   "failedAt": "2026-12-19T23:15:53.688Z"
   },
   "pages": {
    "ok": true,
    "count": 164,
    "fresh": 169,
-   "updatedAt": "2026-12-19T18:41:54.602Z",
-   "seconds": 25,
+   "updatedAt": "2026-12-19T23:15:53.688Z",
+   "seconds": 26,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
@@ -95,7 +89,7 @@
    "ok": true,
    "count": 9,
    "fresh": 5,
-   "updatedAt": "2026-12-19T18:41:54.602Z",
+   "updatedAt": "2026-12-19T23:15:53.688Z",
    "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
@@ -114,20 +108,24 @@
   "compare": {
    "ok": true,
    "count": 217,
-   "fresh": 0,
-   "updatedAt": "2026-12-19T18:42:35.718Z",
+   "fresh": 20,
+   "updatedAt": "2026-12-19T23:18:07.093Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
-    "checked": 0,
-    "matched": 0,
-    "errors": {},
-    "pending": 0,
-    "blocked": {}
+    "checked": 20,
+    "matched": 10,
+    "errors": {
+     "momo": 1
+    },
+    "pending": 1,
+    "blocked": {
+     "momo": 403
+    }
    }
   }
  },
- "runs": 190,
- "generatedAt": "2026-12-19T18:41:54.602Z",
+ "runs": 191,
+ "generatedAt": "2026-12-19T23:15:53.688Z",
  "files": [
   "threads.json",
   "search.json",
