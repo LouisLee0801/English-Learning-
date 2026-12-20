@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 121,
-   "fresh": 14,
-   "updatedAt": "2026-12-20T18:41:30.296Z",
-   "seconds": 15,
+   "count": 123,
+   "fresh": 9,
+   "updatedAt": "2026-12-20T23:45:34.797Z",
+   "seconds": 5,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團啦",
+      "keyword": "收單",
       "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
-      "keyword": "開團",
-      "status": 200,
-      "posts": 20,
+      "posts": 18,
       "limited": false
      }
     ],
@@ -27,11 +21,11 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 14
+    "items": 9
    }
   },
   "search": {
-   "ok": true,
+   "ok": false,
    "count": 10,
    "fresh": 8,
    "updatedAt": "2026-12-20T18:41:30.296Z",
@@ -54,14 +48,16 @@
      }
     ],
     "items": 9
-   }
+   },
+   "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
+   "failedAt": "2026-12-20T23:45:34.797Z"
   },
   "pages": {
    "ok": true,
-   "count": 161,
+   "count": 163,
    "fresh": 169,
-   "updatedAt": "2026-12-20T18:41:30.296Z",
-   "seconds": 25,
+   "updatedAt": "2026-12-20T23:45:34.797Z",
+   "seconds": 24,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
@@ -93,8 +89,8 @@
    "ok": true,
    "count": 10,
    "fresh": 3,
-   "updatedAt": "2026-12-20T18:41:30.296Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-20T23:45:34.797Z",
+   "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -111,25 +107,25 @@
   },
   "compare": {
    "ok": true,
-   "count": 226,
+   "count": 229,
    "fresh": 20,
-   "updatedAt": "2026-12-20T18:43:58.399Z",
+   "updatedAt": "2026-12-20T23:47:44.646Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 7,
+    "matched": 4,
     "errors": {
      "momo": 1
     },
-    "pending": 9,
+    "pending": 7,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 194,
- "generatedAt": "2026-12-20T18:41:30.296Z",
+ "runs": 195,
+ "generatedAt": "2026-12-20T23:45:34.797Z",
  "files": [
   "threads.json",
   "search.json",
