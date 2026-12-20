@@ -407,33 +407,6 @@
    "updatedAt": "2026-12-20T00:59:09.132Z"
   },
   {
-   "id": "news:152tmuh",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "iPhone",
-   "title": "2027台灣燈會在苗栗！逛八大商圈集章抽iPhone、送機票",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "PChome Online 新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "publishedAt": "2026-12-18T11:29:08.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVThjV1ctM3g5eHRGUFg2SHpxbU5rcHpaTVJNZ3NPVjRwcVRHWXdJbzY4cVhqbjIzeWl4VzZFQURrVGphOEtrZW5VQnF6ZUloQlVKQkNmVXQ4cHQtOGt1LVZRM1BPeFBrVk1iU2lKY2V6TTVKUnFJM2YwSEFqSThpbWF4NmpZaDV1UUU2Vw?oc=5",
-   "category": "3C家電",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:15e37nm",
    "kind": "promo",
    "source": "news",
@@ -643,11 +616,11 @@
     "期限見原文"
    ],
    "startAt": null,
-   "endAt": "2026-12-27",
-   "publishedAt": "2026-12-20T05:11:22.000Z",
+   "endAt": "2026-12-26",
+   "publishedAt": "2026-12-19T08:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWpzV29oZ1AtTU8yQ3ZkcUVIY1VGYlJDb1hBdUlwNWxhRjFmdU9tUkwtWjAzdzlpdFNuZ0RrWlhqMk9yS3J3UFZzWVVwYkwzeEtwckdDQjEwdFdjaS1UclBzM1M5Ml9vWW1rTlhfaHJFSEtQYmtOUVV5a0VtZUdvX0JiSWR4aEE?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:16c8dxq",
@@ -785,6 +758,33 @@
    "updatedAt": "2026-12-15T16:02:35.304Z"
   },
   {
+   "id": "news:17trw04",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "冬至湯圓新品整理 桂冠開心果、蕈菇滷肉92元 超商買2送1、第2件5折",
+   "reward": {
+    "type": "percent_off",
+    "value": 50,
+    "text": "5折"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "品傳媒",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T04:13:34.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiVTJtNmROSnZHU2NodUlmbGZKMzhUMUIyRy1YZzZpSUd2cDVudnM5M2dNWV9BQlZLSWVuZ3A5aERsQk9SQXVoUGhSa3hxaXM?oc=5",
+   "category": "超商量販",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:18fn2t1",
    "kind": "promo",
    "source": "news",
@@ -866,6 +866,33 @@
    "updatedAt": "2026-12-19T10:20:01.792Z"
   },
   {
+   "id": "news:19d4jw",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "搶9折年菜別等！大員皇冠彩豐樓限時優惠",
+   "reward": {
+    "type": "percent_off",
+    "value": 10,
+    "text": "9折"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "PChome Online 新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-24",
+   "publishedAt": "2026-12-17T15:23:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjZCc2x5UG5wUTNJa21YeFE2TXlDY3hseTFDSjhNbzZKZXRhckRKTUk3T3htOElfd0FkOVVia21KbmY0NUN0RWNyT2s4TndSMlNCMXRwZmpHNl8zV01pdHE0YW5ETm56U2lYT3pnRmFaV2RFYXBiMDFmMG9aVjJaSmlxb1hLaHI1UEtfLQ?oc=5",
+   "category": "其他",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:19zdz7b",
    "kind": "promo",
    "source": "news",
@@ -886,11 +913,11 @@
     "期限見原文"
    ],
    "startAt": null,
-   "endAt": "2026-12-26",
-   "publishedAt": "2026-12-19T04:02:00.000Z",
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T04:02:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxONkFLNV9nM05zNDJ4cEwyV0x5WTh0bXItNXFqMl9oTkxWNlRiM05xbmpmRXVGUU5sTWdpanNfNjR5WVctd2RTcDRmd3AyelB3ZkhPci1FNXp4LS1QTUFaaGlxQ0g2Vy1pRkNHVnRYejl2WVpUWHFQajk1WWRJTzk0M3cxdU1Md3pNZXphVnJpc0dRcXZtRTZPWS05dWlhQTlzSDdOLUJJVlkzdnpWS3phSnBoeVBwVEFlRXhETTZsWVhZNlVjcV8yZmVjNFBpU0VkRXhUbjg3UFZvcDFHeURCenk3NkNYbVVlbHhzcWFDcEVBNlRCUWxOQjJjek5NU3RzUmxvb1htLVBTb0hrb19kb1BQUHVHVHBod2R5aUt1UTBHQzNaNEVGdjI1Mzc4OGl5YjZYVzdVT1Q0TF9iNEpnbUJqZ29EVWF0aENxb2MwRFdIYlVFVThuX0RuMFRqQQ?oc=5",
    "category": "百貨商場",
-   "updatedAt": "2026-12-19T15:36:42.013Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1a31faq",
@@ -1053,6 +1080,33 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTEYzMHlfMm53Tk5vbVRPcE4wY0cyVEhVMGlyUVBDdWRGbnN6aEl5dmtXYW1UanJDZnVzRlcwMkNNaWNhQ0R1RWFNUzNSeVJnY0QwSXlsV2pjR0RE?oc=5",
    "category": "旅遊住宿",
    "updatedAt": "2026-12-18T20:48:58.023Z"
+  },
+  {
+   "id": "news:1bjo998",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "SOGO",
+   "title": "新竹SOGO週年慶32.8億元達標 百萬人次來客、年末活動接力登場",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "蕃新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-22",
+   "publishedAt": "2026-12-15T05:26:25.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hTE5kS0lwemVpYjRQenlnWm5mMlhYYk85TmoxSTVVeDNwNm93RFZOdzQ0MUtUbHo1VndSN2p2aWZaS05Ia3BYbDB5RFI0NEpCQWc?oc=5",
+   "category": "百貨商場",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1bp2su7",
@@ -1298,6 +1352,33 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
+   "id": "news:1diju8u",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "ZARA",
+   "title": "突然下殺了！GU最低190元　ZARA秋冬折扣6折必須手刀",
+   "reward": {
+    "type": "percent_off",
+    "value": 40,
+    "text": "6折"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "三立新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-25",
+   "publishedAt": "2026-12-18T09:02:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LbUFSZlRHZmdHUDN5NVUyM25wa29JU3ViZXd6ZHVoLXB1ZWNkTlNQZGlaQ1ZCWk8ydFh2VHBONEpsaDZzTDVtcdIBTEFVX3lxTE91eXBCSVVjQTUtb3pidkVJRlpPWlFSVi15V0ZRLXZldFE3SUpzSS1mWmlOMmhFUlBmMlY4YXlyTmM2NFN5UWNwS013UEs?oc=5",
+   "category": "服飾配件",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1djtbjh",
    "kind": "promo",
    "source": "news",
@@ -1404,33 +1485,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByT2tPVUI3YXc3SUF3VjluRVFRTUhHRGpzamhmYUhnZWdic1dvRExwakE1dEFGbXdhVkxLQVJyVV9Hd1Jsc0F5YXEtd0FleHdRelhyUWU2TTY2TGtUZklYc0FtVk52b01tVndYdHdB?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-15T16:02:35.304Z"
-  },
-  {
-   "id": "news:1elsx29",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "達美樂",
-   "title": "達美樂Keychron「披薩指鍵陀螺」可按可旋轉！買一送一樂無邊披薩",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "買一送一"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "NOWnews今日新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-21",
-   "publishedAt": "2026-12-14T04:28:20.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LYTByOUxObzJnc1h5UU5CSUZoM2ZJaUpwcTdZVVFVTmNlcHNhMC1wSGsxWnhIaC1WcFV0UldUYjg4SnRZc2k5bmk5S3h0RW1jRVHSAVJBVV95cUxPS2EwcjlMTm8yZ3NYeVFOQklGaDNmSWlKcHE3WVVRVU5jZXBzYTAtcEhrMVp4SGgtVnBVdFJXVGI4OEp0WXNpOW5pOUt4dEVtY0VR?oc=5",
-   "category": "餐飲美食",
-   "updatedAt": "2026-12-14T10:00:20.370Z"
   },
   {
    "id": "news:1ev0nht",
@@ -1649,6 +1703,33 @@
    "updatedAt": "2026-12-18T10:48:21.086Z"
   },
   {
+   "id": "news:1gznb3g",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "北市百貨週年慶登場 美妝保養祭優惠掀人潮",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "台視全球資訊網",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T11:31:30.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nSzFBTGFhTUt2YkRDVEhESTFsV3RfWGNZSTh3czdpU1NhWXlJUk9yOE9IY2Q1QlNwb2ZRTzhfV0xqVXBIdG9ib0VrYVhtSE5aVzRXeHZrdmJVbndGdnhoVzA3cklvMG1TcWZWVkJua05odi1GSTV2WVdac0k?oc=5",
+   "category": "百貨商場",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1h2q5tq",
    "kind": "promo",
    "source": "news",
@@ -1773,7 +1854,7 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "UDN",
+    "udn",
     "期限見原文"
    ],
    "startAt": null,
@@ -1781,7 +1862,7 @@
    "publishedAt": "2026-12-16T09:54:07.000Z",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQ0hjcm9fM0g0bHhXOW1FeGEybk5OLXJoUVFPX1VmR2FSU05heWhST3BxZ2JheFM4dzlmWjJmTFkwZzVxcVowLWh3S3RBSVdLd2tR?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1hltg6c",
@@ -2081,6 +2162,33 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
+   "id": "news:1jz5vf0",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "星巴克",
+   "title": "限時1天！85℃大杯咖啡30元 星巴克買1送1活動倒數",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "買一送一"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "Yahoo新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-24",
+   "publishedAt": "2026-12-17T03:12:27.000Z",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ0xQMVpfdFhYUXVNMHFUclFzekhoU0xsMEtyWWVoc094WElFQ2ZKUFl5alJuVnRWZVB3Q1U4dTBVVVZTVnRmUWxtYk9wSllFV1VYVUQyUG9xZWgxLVRYckFjVlF4cTJFZjh0NkI1Z3R0TjJST2JGWWMyWUZXODZydzdkT1Z6VXBydHR5V2g1aWdDMWoxLTM4QWxLalVZdDFXR1Z1dTBJSEpGblUwLS1idFk5LUZhYjZLZl8tdl9VTUlpaWFOby1QdS05eFBLNDZUZXF6c0NQZ3NYbVJHeGJlVjFER00yQU80RE5PTThpQTEtMVp6R2hITW5aN25ZZFpwUFdWelppVDVHUDFaaXN3SnVsejk3RDNVWVQ1MzRZU01hMThPV2xJU2ROcU0?oc=5",
+   "category": "餐飲美食",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1k976s8",
    "kind": "promo",
    "source": "news",
@@ -2243,6 +2351,33 @@
    "updatedAt": "2026-12-19T15:36:42.013Z"
   },
   {
+   "id": "news:1lcr0nz",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "威秀",
+   "title": "威秀漲價荷包失血中 刷信用卡6折價超補血",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "卡優新聞網",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-26",
+   "publishedAt": "2026-12-18T20:44:06.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zd1hmak1GUWkzU00xRHBLblkwYk5IelBfMmtZa04tWkY5YXZwLUNzSXc0c0pueUxEeDNkYnZHSU1IMDN6ZllnZFpHWklFcXQyTjRDU0FIYm9SZw?oc=5",
+   "category": "娛樂影音",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1ld5581",
    "kind": "promo",
    "source": "news",
@@ -2297,6 +2432,33 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
+   "id": "news:1lo1jaw",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "PChome",
+   "title": "PChome 24h購物冬至湯圓搜尋量成長12倍！年末犒賞季天天免費抽P幣，創意湯圓、名店鍋物與隨行取暖飲優惠超吸睛",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "Niusnews妞新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-25",
+   "publishedAt": "2026-12-18T09:20:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QY2pZeEJfMEdhYzlvclVuYnR0eVFkQXVqbjB2UTk0Mi1NSFY5SE5KUGpESkc5VlNpelJuZkxsV1NiRVF4NVJSM3gzTQ?oc=5",
+   "category": "綜合電商",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1ly8bor",
    "kind": "promo",
    "source": "news",
@@ -2313,7 +2475,7 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "udn",
+    "UDN",
     "期限見原文"
    ],
    "startAt": null,
@@ -2321,7 +2483,7 @@
    "publishedAt": "2026-12-16T04:00:19.000Z",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJVmI0SWtNRFBJZ3d4dTV3SHJwS2hCejlZOVRZSTM1X25tbXo4SWNyUXZFNnk0UVhOeDltN0dfVnVTc3pWaWxOSWF3M3E2M3FKYTN2b1doWFUzWEV6?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1lzqc8z",
@@ -2463,7 +2625,7 @@
    "kind": "promo",
    "source": "news",
    "merchant": "優惠情報",
-   "title": "TPBL》聖誕變裝、買一送八優惠登場雲豹12月主場活動開跑- 體育新聞",
+   "title": "TPBL》聖誕變裝、買一送八優惠登場 雲豹12月主場活動開跑",
    "reward": {
     "type": "gift",
     "value": null,
@@ -2483,7 +2645,7 @@
    "publishedAt": "2026-12-14T08:55:11.000Z",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR3dnMFlBLVhvOGhnM0I5WXR4b3AzUnB2RVpyVV9zYm04bXduUnlMUXVuUC1vejN6MjV4OTM3LXVuWFVrYU4yeDdLb25uVlktSy1CdFcxWk5UQXkxdXBweHg3eUFuM3ZXa2ZGYXJVYjZkWGhUVGtDajJkLXJmWE1SYUUwMV9YeDA?oc=5",
    "category": "其他",
-   "updatedAt": "2026-12-19T10:20:01.792Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1n5ov2l",
@@ -2646,6 +2808,33 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LZDZoWGUxRVdJbmhpd29nRVpxMkhPSFZON2VIcE1lZnNzR1VOSE5yQ3l5T2F4X283SkM2N1M1eUdIZ21INEpOdUxUWnRLck9adlJodXVxNDJ0LUd5c1IwN284c29Pd08wcjNr?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-20T10:25:33.707Z"
+  },
+  {
+   "id": "news:1oiuj6k",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "7-11",
+   "title": "7-11 × GODIVA 獨家推出「開心果風味黑巧克力飲」 燒仙草買一送一等冬至飲品優惠",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "買一送一"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "上報Up Media",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T10:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rbDBGRlFvVlc4ZWxXc2pHMUl1VUFfbWdsQml6djViSUJQR3ZoZDhVS2hXTVFqT3B5ZFVYWGY5aWtTTlUydjFJTFJ1SVNnX1pXWjh5Q3c1Ykp3MUE?oc=5",
+   "category": "超商量販",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1olaqpf",
@@ -2972,33 +3161,6 @@
    "updatedAt": "2026-12-19T10:20:01.792Z"
   },
   {
-   "id": "news:1rtg40c",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "IKEA",
-   "title": "美食優惠︱IKEA 聖誕限定蘋果玉桂卷味新地$6＋熱紅酒$9＋節日餐單yuu會員逢周五85折優惠",
-   "reward": {
-    "type": "percent_off",
-    "value": 15,
-    "text": "85折"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "etnet 經濟通",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-23",
-   "publishedAt": "2026-12-16T08:04:57.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPODh4SXFfaVI2ZHFiRDUwNmw0SkpCdDBBTExVRGpINzUyU1NGVU8zMUp4TlBCcGQzTDdsLU1pX2V5RmxKUElwcjR3YV90RXotODlkYUZBanRnQV83M1c5R2FWYkZJSVpzTGpGbW1LVzBMa05sQklXd3BNbkVMSFhVZkRmMWp2NVVTUDVBbE1kdC1JWkhZcEc0cUJfYXF2aTZ3MXVHSVpLamZrbjNqTmRyQ2hDaFhGZGpzVEZoc1lLOFVnVU1QVlR1bTZRM3pCUUdKcVA2MEcwUHhVQlJBYjRrN014VXllM3o0ek4xRFo5V2FxaUR4OTZJRWk3dkg2VWFhODRZNmJXQXBtWVVNOGlkVTN4OUJBRkE0bnpSUkdid29iM2dJNFN3OEptWk1rMExJa1NXUndsLUVxdEFtUGFsd2ZmTWdCOUtGZ09Oc2pFTFBzcTRQc3VGVzl3NG1semotQ2tJS0V2V0pJT1c0MGVkaUh4azMzX1VCRVloTFRZbTRFU1AyandlT1NlMG13elZKWnYzRzdMLVAxUEM0RkNocDVVeXhmY2dGSHM1a0hUUnZLNlRaekZJYVRVbW5uTFpzTkJfNWs5bTZxZ2tyZkZPSHZsWUJUa2VTNVhuWXlaMnJDZWphSFlkbWZ5eFBIZlRFM2tqMHRMNHBEalZWTG1VTG9nTWtGWjVETVRaSlVn?oc=5",
-   "category": "居家生活",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:1rzul9z",
    "kind": "promo",
    "source": "news",
@@ -3159,6 +3321,33 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SSklNM3dfSGhQUm5ZQWtaUTVMWlRaTm43Vi1lM05YdWdLRnE0eUlfdUtuSWVWcmtvb0otdlEwSVp1a1pSUUEzNlhzVVZsQm15VUc1U0hqVQ?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-14T10:00:20.370Z"
+  },
+  {
+   "id": "news:1t6any2",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "iPhone",
+   "title": "燦坤雙11會員特典全館5折起 滿額天天抽萬元K幣、iPhone Duo帶回家",
+   "reward": {
+    "type": "percent_off",
+    "value": 50,
+    "text": "5折起"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "udnSTYLE",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T10:02:32.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaeEJlUE9EaGxYUFJJTHVUaEV2NDBLa0RGcHp6MmhCQlpFVkl3TjI5WS11UGVoZ3VJTmR1bENfR3FFeDd4ZXVpdUJvZ2JQYmEtX1VDTGdNTFdLNnB0cGljbjBR?oc=5",
+   "category": "3C家電",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1t8lrqg",
@@ -3485,6 +3674,33 @@
    "updatedAt": "2026-12-19T15:36:42.013Z"
   },
   {
+   "id": "news:1v4r51v",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "foodpanda",
+   "title": "foodpanda會員賺到了！免費送1年Agoda鑽石會籍　訂房最低75折",
+   "reward": {
+    "type": "percent_off",
+    "value": 25,
+    "text": "75折起"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "自由電子報3C科技",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-21",
+   "publishedAt": "2026-12-14T06:10:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TSUItRzgxd01LUVpJVHBXeE4tQjdFX0NscUplUG8tejY1QVJkLTg2aHhBQjZTbDFlYURZdVJEV1d4ZWdfcGVr0gFMQVVfeXFMTldCSU5WNFRlZV8tZkt6eHh1X1NVMEJ4M2lkeG5jMlJVc3pySTZ2SVZQaWFjODFvSUFlQW9kUXBBQXVFWEotU2o2ZXVvVw?oc=5",
+   "category": "外送",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:1vdwfgt",
    "kind": "promo",
    "source": "news",
@@ -3509,33 +3725,6 @@
    "publishedAt": "2026-12-15T08:06:38.000Z",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckxHdjFWaS1ub25KLW1kekxqTmZaNVAzOVZfdHJTT3h5NXE2a0h3blg3c3kxSWN5RmI0R1hFLWNxSnBiMXlmSkhmYWxWZW9ld0VHaEdPdXliclhCR3R2RXh1Wnlrbm5MUzBlMGFLcFg5Rm5LX3FmSTcyaUkxNFRtWTY1ZFNJdjZr?oc=5",
    "category": "其他",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
-   "id": "news:1vk3fd8",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "Nothing 聖誕限定優惠 V 代言耳機壓陣 送 MOOV 24bit 無損音樂禮遇",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "電腦廣場",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-21",
-   "publishedAt": "2026-12-14T05:00:53.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFBxZW9uM3Q4RGtWN29yaWV6VHVwRnUtS1lSaHNpY3FsYzE3bVRMMzZReGwxSkQ2T05NZTFXVEVFRkh1Y1N6c0NxWEhIazNPUXR1NW11a19FWEIyb0M4cEZCYUdOb1RlMDBEY3hiMWlreEozSkNNeFRhallRVWJrd1RHMXRFNHFRWHA4a2Jn?oc=5",
-   "category": "3C家電",
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
@@ -3582,7 +3771,7 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "UDN",
+    "udn",
     "期限見原文"
    ],
    "startAt": null,
@@ -3590,7 +3779,7 @@
    "publishedAt": "2026-12-17T02:12:47.000Z",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVkpnX2wxVW8wSWd5VDVZb0xWT3E0allzM2tIR0YtblV1emIxMVNpNEY1bXBqNjlaTlBxeWp6dGZrd1hkS2s3VmZNMG9SeW1zOWhB?oc=5",
    "category": "超商量販",
-   "updatedAt": "2026-12-19T10:20:01.792Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:1we2w6v",
@@ -3889,33 +4078,6 @@
    "updatedAt": "2026-12-19T10:20:01.792Z"
   },
   {
-   "id": "news:1yckkqp",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "星巴克",
-   "title": "「星巴克買1送1」12/21快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "買一送一"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "Cosmopolitan",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "publishedAt": "2026-12-18T02:06:14.000Z",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1VZSFFNZ2Z0MUhFTDhPbV9CMWJtQWVBT21MeFdnbFZ4YWNlSlFDelU2T3M1VW0xMGRwZ2JBWmRjM3BuMU95LVM1c0lSd0QtWGVsQ3REX3k4NjZSeVlKWlVJWFY1bE9ERkJlRUJjQ1RMbF9lR1NmajE0OEJjMmp3aUlZcXdfeVh2djRXaGhVenhhVkpp?oc=5",
-   "category": "餐飲美食",
-   "updatedAt": "2026-12-18T20:48:58.023Z"
-  },
-  {
    "id": "news:1ygkkr9",
    "kind": "promo",
    "source": "news",
@@ -4051,6 +4213,33 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
+   "id": "news:2yggjh",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "2027台北跨年餐廳推薦！11家美食優惠、營業時間一覽，免費送波士頓龍蝦",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "食尚玩家",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-26",
+   "publishedAt": "2026-12-19T13:24:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CVWVjcnZ3VGtYYkZNLUtSeHdFR2p1dnpRZmlQZy1tSi1rWUVnZkNyR1dIUExGQ1E4Z3VscHBMYXJTb2s5RDZCWHh2YWMzdkY5UlVYRQ?oc=5",
+   "category": "餐飲美食",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:2zypx",
    "kind": "promo",
    "source": "news",
@@ -4103,6 +4292,33 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LXzYtS21iR0pxTUk1Y1RKcWtPT29wNHd2ZFZzWHpyamxZRUs1eTB2QUprSGN3Q2pCQUtKXzZmSUlpc25zc1JhZU9oZEUtQQ?oc=5",
    "category": "超商量販",
    "updatedAt": "2026-12-19T10:20:01.792Z"
+  },
+  {
+   "id": "news:3xsosz",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "桃園中原文創「逃跑薑餅人」免費玩5天！聖誕電影放映10場，闖3關彩繪聖誕球每日限100份",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "maygoddejia.com.tw",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-25",
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZ2YzTmk3bzhUbjRKb0EwQnZybXhDQmh1N1JKM0g1cnNXWDNQdzVDRXNBTXB3MzhMdGJyeVhvS3FrQzhQaVNQTkx3MDBrWGhJWkFfdFVPZHNZOWI0Y0NvSE4xdlVHbzNmNGZualdfaGljVFVGQlF0a1BSQjlSUQ?oc=5",
+   "category": "娛樂影音",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:3z7r1z",
@@ -4159,6 +4375,33 @@
    "updatedAt": "2026-12-19T15:36:42.013Z"
   },
   {
+   "id": "news:4i6jrl",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "CoCo",
+   "title": "今天喝！星巴克、CoCo都可買1送1 大苑子抽1公斤草莓",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "買一送一"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "Yahoo新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-16T01:38:04.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZ2trYmt0X3IzN3pkOWpoM1Jhall2YTRUTEF5azVHbEZ1di1iSEhIVnpJbjRCLW5SSFRZeXZ0NmI0WUtvXzdZX2lfMkkzOGFWNEpSX3FGNFBKM3pvRXY4T1JEeGRHZDhiU19HNDRzQjdKSVYwdGo3TEl4WkJ6dVpyYzVUVW1GRnpEVk94TVc3b19faWg4YmpFM0otYnZIS253TEhZTGZJNkJMSkVCekdoODc3ZzBLUkpIUHBoZkhJS3ZsQW9YdWpPd3dGVXJoUE80TnFLSUFCcG01eGFTQ3QtdzA1RHlZUUt2ZlA0YlAzWm0yQmktcEJaZnllZldkSWFJTUJ2ZTZwTW9BQUlxdVNFbkxQNUNvQU9WVC1yOE9JWk1xSDJGMTV6dHlKQlRQNDc4NWN5Q0lHMUM?oc=5",
+   "category": "餐飲美食",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:4xzqga",
    "kind": "promo",
    "source": "news",
@@ -4210,6 +4453,33 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPODAwM1VEM0d0NXlGaEdFOVlrQ3RYeWxQcjltdTEyNjNwSmVpV2FyZmwtX29rZ0FNeUhCSEpUZEgzSXNRTWxjbnBacnBEeElaOHhvX19KUXB2RGpvektIMEdHTWRKb09oc1FnTU9GZlFkTnBXSl9OQ1VnVFZlOHE2aURDQnBKVFk?oc=5",
    "category": "金融支付",
    "updatedAt": "2026-12-20T10:25:33.707Z"
+  },
+  {
+   "id": "news:58y6zz",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "永康聖誕嘉年華登場 300組免費DIY、38家店家推優惠",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "PChome Online 新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-26",
+   "publishedAt": "2026-12-19T12:22:18.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjJJQkp1TjB3RXhXZHd1QWk0ZUlfM2pZR0I4bWdLU0tZVXhKRU43QkoteDJIU2lRSndPeFVSWEY2T0VTNzE5YVNYWElRWUtPSW14ZWh1R095NUc5amZZaUlyR3ZRaklmdGNqX0dSdHhicHM0V3NaYlREam9uRkRYT3B2ZmxIYWlMTDFuNA?oc=5",
+   "category": "其他",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:5ib55g",
@@ -4428,60 +4698,6 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:6ue2qi",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "姓名同音「聖誕節歡迎光臨」任一字　炙烤牛排免費吃",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "ETtoday旅遊雲",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-23",
-   "publishedAt": "2026-12-16T03:24:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WbFBBWTZBaVhvd0J6THRReTVJSkMxVmRKVWU1WDV3MjVlODRaYVJheUdsS3U0b3VTUXBzeU9DZjlkZVlySGI4WlFYS1pibHNfOTI4WG5Ddkc0UdIBT0FVX3lxTE9DN21ENHl2bjJ0Q3VwT2JmTTY4UDZqQ0dac3JJbzdQd0l2aW93a2xwNG12ZmtpZU1kY0EyR0FFczBFOUNHdkdxU1dZREozbE0?oc=5",
-   "category": "其他",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
-   "id": "news:6wpx7a",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "泡麵、卡布奇諾「買1送1」 超商連5天優惠一次看",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "買一送一"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "ETtoday新聞雲",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-23",
-   "publishedAt": "2026-12-15T22:30:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xMDdxQndYUFZxSmhnenNjaDRTVTBjNzlCTjJwdUZmTENJRW5SaFo1NEk4UGZxZnBtenZUNkZaVDBHeW1DUDdBRmFwVjdDMUNTdV9LV01aZmw5NE1CZmc?oc=5",
-   "category": "超商量販",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:71kul1",
    "kind": "promo",
    "source": "news",
@@ -4671,6 +4887,33 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
+   "id": "news:7we02n",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "歲末優惠！來這裡手機舊換新折5萬元 抽36萬元北歐極光之旅",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "Yahoo新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T07:17:21.000Z",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOa3JFRHpGVnJFWXhtZHBQOExtRVZ3Si1UVV9KT3RZLTI2eHlaZXdsZ3dneHlWYzBMOGFrdzREenVSVE41dERISkZ3dGdHVDZXSDJONG52ZlYyNE55eklyMXcxSlBaSkdOVnAtSndQQlNQSHRZNU5IRncxemkwTmd3bjJ5SU9PcjZZaDNabW9rZUUyZWI3c0gtSG9ZNEtCc3hsdDhyUnYzbzdNRThZeUJrcjZ6WHhNRnU1QVRYOEp5NnBtNmg3djlUT3JGMS1DR1J3X2RBNGxKejY1Ym1zTXJCN1F2ZWtSN1hPaVRMZ2dYR2ctX1pPeW5jcTdua2g5WXhmMWdCWEhiYWdDLWZwUndVd2xKRWFmUGRvckhLN1hXYTJVQk0xamY0QkhFWV9faXdLU09hN0w0TEtfay1ycEVoSnpPRGJxMEpaN2hfVl92aklfcVVnZmEzc3NveEYzOHotSm5DckhXaFNsTWVpWUhKLTY5Wlh0UjdTcVE?oc=5",
+   "category": "3C家電",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:83q27s",
    "kind": "promo",
    "source": "news",
@@ -4806,33 +5049,6 @@
    "updatedAt": "2026-12-14T21:39:03.024Z"
   },
   {
-   "id": "news:8m6gyv",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "冬至湯圓新品整理 桂冠開心果、蕈菇滷肉92元 超商買2送1、第2件5折",
-   "reward": {
-    "type": "percent_off",
-    "value": 50,
-    "text": "5折"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "蕃新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-27",
-   "publishedAt": "2026-12-20T04:13:34.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PQmlxVDMyY2tsMGlvNFdLc0U4U2pOX3RlSmY5XzAyY2RmWnJyQVBGRXdZS3ZCcVRpWFJEMGw1cUxWeTlVSGZFZmVlWGItV3NLdmc?oc=5",
-   "category": "超商量販",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:8vl8vg",
    "kind": "promo",
    "source": "news",
@@ -4858,33 +5074,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RQzN3c2k4VEpuN0RWMGtJcW0wT0xnQ2hwWDRiS0prR2VPbzhIUG9YSTRmMmpDeDE3dWwxMG1QNnZzaHZ0WUIyQk5jZzM?oc=5",
    "category": "旅遊住宿",
    "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
-   "id": "news:9js01",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "全台樂園「聖誕、元旦連假」優惠　壽星、未成年免費入園",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "ETtoday新聞雲",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "publishedAt": "2026-12-18T04:18:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FdFdaZmstaEVGMEpXTkdWTDZZNGlfV3U1WGVVMzVqcnZGRG5HUFdxV24yeWFPNnRQRENBa0gxUC1fTU5CVmxQU3NseEVzdW43M3FES3BOdk1QcHBONWfSAUtBVV95cUxOLW5TclhNcXk3UXlIMllWSWFUWC1ZX0lqeFVfQldkQzZPNGtLTVFDRUZzWmh1bmVjaDdvMWdKR3lodlcxYXJ0SEN5VWc?oc=5",
-   "category": "其他",
-   "updatedAt": "2026-12-18T10:48:21.086Z"
   },
   {
    "id": "news:a4oltb",
@@ -4992,33 +5181,6 @@
    "publishedAt": "2026-12-15T02:02:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iTWw2cjdJdDRWUUFMX1dwTnR6OXdJeGRHUnpyTm9yYkZrbURHbFgzbTFCMEpwREtsXzg4R2ZRWWZlY2E3b3I3SWpaWDRteWxyYjQ4VDAtVjUtMUpVYjNZOTBjS3dEQlZ4U2lfeEhoUW1iQzNpMWRtemtvMFp2UQ?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
-   "id": "news:akh0a3",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "全家",
-   "title": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元，霜淇淋優惠一次看！",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "Cosmopolitan",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2JLVS1lbmtzeDdZSHJBVlUxVHFKRlA4T1RxWWVleDlGYVlsX1ZwRlphQThxbGY3ejYwTHZfNFFZb3M4Yk5raV84UGtFZ2ZGaUVQQV80OHZndnJTdDBobi0zcDNtU2IzaWNqYi02bTRlTkpQd2VGZ2xkUGV1Z0RpNl9NQmNHNHV1R2RTSlhyNmFmZw?oc=5",
-   "category": "超商量販",
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
@@ -5308,7 +5470,7 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "udn",
+    "UDN",
     "期限見原文"
    ],
    "startAt": null,
@@ -5316,7 +5478,7 @@
    "publishedAt": "2026-12-16T06:55:15.000Z",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwN3RfREpTWS1KN1ZFVndXU250bUVIU1VuNlFVY0RFXzFYTW11d2xXWUlWWUFvWEhzdFk2a2JiOHNaNWxzeGRjM2kyd3lsREtFY0lhcHhLX2VpQk5N?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:dw1tfa",
@@ -5376,35 +5538,8 @@
    "id": "news:e4eglx",
    "kind": "promo",
    "source": "news",
-   "merchant": "頂呱呱",
-   "title": "吉豚屋「肉之日」肉量免費升級　頂呱呱「聖誕歡聚」限時優惠",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "三立新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-27",
-   "publishedAt": "2026-12-20T02:19:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45Und6ZC1SVjBNNGpDUXRQYXl1MS1rODgxWmt0RmpJaHh2Q3M4V1BKcW8wZFE3SDVwY0xFeEs1NWpCeDRESTZLdtIBTEFVX3lxTFBVWjVQSWpzdjZ4QWZzSloxVEh6TlNndWptaHFyelFJWTRYVmxHSG9PSmRWX3NXaUx2QS1ZblRmLU5neFFmWk5ETkpRZDk?oc=5",
-   "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
-   "id": "news:e6fkpz",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "星巴克",
-   "title": "限時1天！85℃大杯咖啡30元　星巴克買1送1活動倒數",
+   "merchant": "CoCo",
+   "title": "吉豚屋「肉之日」免費加肉！頂呱呱聖誕歡聚限時優惠　CoCo都可買一送一",
    "reward": {
     "type": "gift",
     "value": null,
@@ -5416,15 +5551,15 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "三立新聞",
+    "三立新聞網SETN.com",
     "期限見原文"
    ],
    "startAt": null,
-   "endAt": "2026-12-24",
-   "publishedAt": "2026-12-17T02:55:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aM3Itbm9leDhyVDVWdDhHN2ZiTDkxLUV2Q3JXcXJHQXExMTNpSmdQRGlQSmhvVFBDSzRCbC16dC1TSWFDUXBRUNIBTEFVX3lxTE5JdWxwQ2NJTFRremo4NFpxdFMyZ1NEcjRVeng4UmNYWEpCWkNtRTkwU3RLT2hScWZOS0NUQnFOeGo2YVJzM3pNUFFQcGU?oc=5",
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T04:51:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45Und6ZC1SVjBNNGpDUXRQYXl1MS1rODgxWmt0RmpJaHh2Q3M4V1BKcW8wZFE3SDVwY0xFeEs1NWpCeDRESTZLdtIBTEFVX3lxTFBVWjVQSWpzdjZ4QWZzSloxVEh6TlNndWptaHFyelFJWTRYVmxHSG9PSmRWX3NXaUx2QS1ZblRmLU5neFFmWk5ETkpRZDk?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:e6sl8e",
@@ -5776,6 +5911,33 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-14T10:00:20.370Z"
+  },
+  {
+   "id": "news:h4a101",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "臺南新市、歸仁全民運動中心聖誕送優惠 滿意度調查送禮、健身享8折",
+   "reward": {
+    "type": "percent_off",
+    "value": 20,
+    "text": "8折"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "PChome Online 新聞",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-16T08:56:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFNjWjVDM3A1eVdiRnNZUWRHUld3SzBLdXl2aWdGbGVURHFoSTFMNHhWd1dnUEgtNk42WlV2OFJmSVd4OHRfNG1iMV84RDlIX2JkYkh6U1Y3NENRWlcxbmFoLTdLQzNsY0p4UWlXb1d1cGVDdFdUX3NBbWc1T0QtemwwSmE4SVUzZG9Ocg?oc=5",
+   "category": "運動戶外",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:h812vx",
@@ -6183,6 +6345,33 @@
    "updatedAt": "2026-12-16T09:51:15.749Z"
   },
   {
+   "id": "news:m7ghg5",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "泡麵、卡布奇諾「買1送1」　超商連5天優惠一次看",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "買一送一"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "ETtoday新聞雲",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-23",
+   "publishedAt": "2026-12-15T22:30:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xMDdxQndYUFZxSmhnenNjaDRTVTBjNzlCTjJwdUZmTENJRW5SaFo1NEk4UGZxZnBtenZUNkZaVDBHeW1DUDdBRmFwVjdDMUNTdV9LV01aZmw5NE1CZmfSAUtBVV95cUxPbmN1X1lVZzlneTctOWN3WDI0Z1hpOGl4a1JZN1dTbEpOaTZxb3N4emM0Q2pPTTJubXVBdF9ET3dEZkdHNktydzZQZEE?oc=5",
+   "category": "超商量販",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
    "id": "news:mk7eo3",
    "kind": "promo",
    "source": "news",
@@ -6264,33 +6453,6 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:mudj99",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "八曜和茶台北首店今開幕！送環保袋 柚香覺醒307買一送一攻略 | 美食旅遊 | 生活",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "買一送一"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "NOWnews今日新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "publishedAt": "2026-12-17T21:23:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ad0p5LXRWd2VBYUpiQXRDOTFBT2xVSm52bmRIWDhlLTBLbEtZd2VYVzZpR1d4ZWk5bHpLb2d0V0FJTmQ1WkROb19oUTY?oc=5",
-   "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:n2lbi1",
    "kind": "promo",
    "source": "news",
@@ -6345,33 +6507,6 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:nmi2k1",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "SOGO",
-   "title": "新竹SOGO週年慶32.8億元達標 百萬人次來客、年末活動接力登場",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "PChome Online 新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-22",
-   "publishedAt": "2026-12-15T05:26:25.000Z",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWsyUV8yZ2R1S29xN1FPZ2ZEYi1iVkx5R0xmOTN1eHdxNzMxVFY5LXJQSU8xVUhXUmlqQmR3Y01LbE1sWjVjdHI1dThrVDJJQlk0VmNmeHhJbGNGRGx6ZjZDV1VnTlVCNUdYd3lzYXozcXRzU016N0MtWUNFc2ItQ1lQemdNdG1RdDBSblBR?oc=5",
-   "category": "百貨商場",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:obts9",
    "kind": "promo",
    "source": "news",
@@ -6399,15 +6534,15 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:oekmt8",
+   "id": "news:ohi88k",
    "kind": "promo",
    "source": "news",
-   "merchant": "優惠情報",
-   "title": "超商咖啡5元爽喝！限時加碼買1送1 手搖只要10元",
+   "merchant": "Yahoo",
+   "title": "Vespa 聖誕現金優惠限時登場 指定車型最高現省 NT$30,000 - Yahoo",
    "reward": {
     "type": "gift",
     "value": null,
-    "text": "買一送一"
+    "text": "優惠活動"
    },
    "minSpend": null,
    "code": null,
@@ -6415,15 +6550,15 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "中時新聞網",
+    "Yahoo - 汽機車",
     "期限見原文"
    ],
    "startAt": null,
-   "endAt": "2026-12-21",
-   "publishedAt": "2026-12-14T03:02:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQ3Q3V0IzX2kzdWpFbHNIUS01V3RIS1JRR1k1TVY3aFFZVHRDeXdoLU9JYXYtR2xSYUNZUXQ4N2c4TnRBTmZQZkdhR0xGUlZJcktIMnNoNlBLOUI4d3AxbnpRSTRMMU52Tm5HRWdR?oc=5",
-   "category": "餐飲美食",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
+   "endAt": "2026-12-25",
+   "publishedAt": "2026-12-18T09:26:53.000Z",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUHhYZHhpY1ZxdWhYSTBBV1RBWXI0LWUyRHpYdXgyVFh5NEFsNVI4TUpVN0MxNXR0b3FucFJaZDhWWHl5aVRLTlM1U011Qks2b3hhYkZZa21ZYWFrM0xyS0dfalJOV0ZsWGFlVjltSGRmRm5IcmNRbGZobC1LYllTbXdMNW13MmtkYWQ0VTUxcFJyaTV0SWxSUjdidGIxdFVxWFhpaE83YkFFcDVYVVhOSkhiOXZSdXl3Vko0MUhiUk1xUkhVTjhYV0JzeUg3X0ZLaXZNc0RFd2ZZaHFjVEJQN2RqeGUtMzlaanRYNmRkV1dRNjNKdnZyU3N1UmFhSkYyYU94OUxxOHhiaXEybG10MzRCX2hIYVpYU1J4cHJaLXpSQjBwcDIyWGVsb1NZcE41WWlJVWNxSkdNSTJ1a2c?oc=5",
+   "category": "綜合電商",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:onvwv1",
@@ -6641,33 +6776,6 @@
    "updatedAt": "2026-12-16T00:46:12.273Z"
   },
   {
-   "id": "news:rjwr7h",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "foodpanda",
-   "title": "foodpanda會員賺到了！免費送1年Agoda鑽石會籍　訂房最低75折",
-   "reward": {
-    "type": "percent_off",
-    "value": 25,
-    "text": "75折起"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "自由電子報3C科技",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-21",
-   "publishedAt": "2026-12-14T06:10:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XQklOVjRUZWVfLWZLenh4dV9TVTBCeDNpZHhuYzJSVXN6ckk2dklWUGlhYzgxb0lBZUFvZFFwQUF1RVhKLVNqNmV1b1fSAUxBVV95cUxOV0JJTlY0VGVlXy1mS3p4eHVfU1UwQngzaWR4bmMyUlVzenJJNnZJVlBpYWM4MW9JQWVBb2RRcEFBdUVYSi1TajZldW9X?oc=5",
-   "category": "外送",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:rsbs1r",
    "kind": "promo",
    "source": "news",
@@ -6776,33 +6884,6 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:shl14x",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "遠百",
-   "title": "桃園遠百週年慶10/22震撼開跑 滿額狂送抵用券、獨家400元搭車金回饋",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "視傳媒",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-24",
-   "publishedAt": "2026-12-17T14:14:26.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wX3NBM0lfeC0zRk5GNW10R1lMSUdSVUhFdF9qdF9UNjVUekNmcmZDWkN6ZTloQ1k4Wk1uRmJ6Y1lCdlVBWWFlOXNBRGc1NWVUNzRWU0lPY08wd0FSOS03NXVR?oc=5",
-   "category": "百貨商場",
-   "updatedAt": "2026-12-17T20:47:52.142Z"
-  },
-  {
    "id": "news:t7mfj",
    "kind": "promo",
    "source": "news",
@@ -6824,10 +6905,10 @@
    ],
    "startAt": null,
    "endAt": "2026-12-24",
-   "publishedAt": "2026-12-17T15:22:18.000Z",
+   "publishedAt": "2026-12-17T08:00:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY1M1TjdVdE5jZGx3TEZlWVFuYlVEeHh0anhkRDFKSnVNaG40V3pkZllWdnBJSVhpczJncmpuM2pSVThiWk0wWkg2LWpob1k2VFJUZG9HS0laY2I4U3dSZ0RoNDVLN3A5QjVldGNSVTJlWUxsVEpJck15aWFnMTR4aUxrbnZEWWtKWThXekNn?oc=5",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-17T20:47:52.142Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:tibmec",
@@ -6937,33 +7018,6 @@
    "updatedAt": "2026-12-20T10:25:33.707Z"
   },
   {
-   "id": "news:uqhc6v",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "優惠情報",
-   "title": "歲末優惠！來這裡手機舊換新折5萬元　抽36萬元北歐極光之旅",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "三立新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-27",
-   "publishedAt": "2026-12-20T07:04:00.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Sbnc4eUhHQlFDZHdxVjNWOUVzTVF6aDZ1UTNVQUZJSGJpdGlTMmU4b25LN3hNam1UVTdwR3lYSnA4R2hDUzctWNIBTEFVX3lxTE9Xc0EtQ3h3U09RdVhlRmFKTlItX0FXVjgyQlJtMkRqcmEyLXBVR3gxOThUUndqamFIMzhtUDBRdTJmRHZfaHRnbWxlZEM?oc=5",
-   "category": "3C家電",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
-  },
-  {
    "id": "news:us0ybw",
    "kind": "promo",
    "source": "news",
@@ -6989,6 +7043,60 @@
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsQ3ZuS1hMMWVuQVg5ZmVkQnVxOFlsNnZERFFQeVBFeTBqOElUd3FpcGI0V0JMU3N0bjNDTGZTdjYwel9iOGpj?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-20T10:25:33.707Z"
+  },
+  {
+   "id": "news:uwoy0",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "優惠情報",
+   "title": "桃園火鍋控等到了！雞湯大叔蔬菜吧吃到飽5店齊發，398元無限吃、市民卡再打88折|美食",
+   "reward": {
+    "type": "percent_off",
+    "value": 12,
+    "text": "88折"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "WalkerLand 窩客島",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T00:00:00.000Z",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sWWxpN25qR0hzczc1N2xMRTZQbmJSY2h0MUtPTHE4N0NRSTNhTG9TOHhnQ25JLU1ObzdyMUFESUtQN1V0YWNPMWxlWVpLRjBBQ0M1X2tPcnRnREplT0E?oc=5",
+   "category": "餐飲美食",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
+  },
+  {
+   "id": "news:uxbovn",
+   "kind": "promo",
+   "source": "news",
+   "merchant": "星巴克",
+   "title": "「星巴克買1送1」12/21快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "買一送一"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "新聞報導的優惠情報，活動條件以品牌公告為準"
+   ],
+   "tags": [
+    "Cosmopolitan",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-20T15:07:13.000Z",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDZBcjhDSXVpU0tIX0tHSVZtZUw0SkdiX1V4bnYzclJQcnJrNy1KR1FYTjRVNUpwVXZtc0l4XzVPZkZqTlJJV1dmMENOME5vSU1EbU1fbjJjZ2M4U1dJT2VpYmx6V3ZrMndqS2Q0ZFZiQ0ltQ2NvTk1zWEVMUl9SampIQlJVUHNYdEFzZHJUV2dNX3Rw?oc=5",
+   "category": "餐飲美食",
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:v276sj",
@@ -7304,7 +7412,7 @@
     "新聞報導的優惠情報，活動條件以品牌公告為準"
    ],
    "tags": [
-    "三立新聞",
+    "三立新聞網SETN.com",
     "期限見原文"
    ],
    "startAt": null,
@@ -7312,7 +7420,7 @@
    "publishedAt": "2026-12-16T07:25:00.000Z",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjei0tOGVqeXNla19SaEhXSS04NzRqUHJzYUZIamZEYk9CYXRGYm4zVWUwbklZUzNDMGVoWkNQVVRRZEdfNlJaRtIBTEFVX3lxTFAwSUVOS0g3SmFORVd2bUgzVnliV3EyWTRkdUI2dHR3NFFvd3NkTzl2c1RxNkhjZzRPdmFhQ1pLZUJoVmpzX0l5eXJlbHY?oc=5",
    "category": "超商量販",
-   "updatedAt": "2026-12-17T11:16:03.563Z"
+   "updatedAt": "2026-12-20T15:50:40.862Z"
   },
   {
    "id": "news:xrk8kf",
@@ -7528,33 +7636,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sbG5jUzgxZ2ZuRTN5M0U1c0tDUS1qcWZzMEgxc2RIY1d1anl6bndZaWloWW1WU21BTG9sRzNXTlF3OWlheElpUWV4VjY?oc=5",
    "category": "餐飲美食",
    "updatedAt": "2026-12-16T15:38:46.794Z"
-  },
-  {
-   "id": "news:zm0rp9",
-   "kind": "promo",
-   "source": "news",
-   "merchant": "威秀",
-   "title": "威秀漲價荷包失血中 刷信用卡6折價超補血",
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠活動"
-   },
-   "minSpend": null,
-   "code": null,
-   "conditions": [
-    "新聞報導的優惠情報，活動條件以品牌公告為準"
-   ],
-   "tags": [
-    "PChome Online 新聞",
-    "期限見原文"
-   ],
-   "startAt": null,
-   "endAt": "2026-12-26",
-   "publishedAt": "2026-12-18T20:44:06.000Z",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVExIQXRqUzlFUVhQSzFKU01EZ1NXdmhHYUNQMHM2Wmc0WHZWVm1Db0JvcnByWUZlOW9pSDlOR3FjOEpvSzRpQjZXNURuT0Q1cjh0cUxKZFlHMFliN09tZURnVVRReGhRUDlVbUhOdjdzUVhLTFF3dU9pSmFlRHNHQmNVOFVGZE9L?oc=5",
-   "category": "娛樂影音",
-   "updatedAt": "2026-12-20T10:25:33.707Z"
   }
  ]
 }
