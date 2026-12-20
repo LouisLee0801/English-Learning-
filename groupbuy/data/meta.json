@@ -3,17 +3,17 @@
   "threads": {
    "ok": true,
    "count": 113,
-   "fresh": 9,
-   "updatedAt": "2026-12-19T23:15:53.688Z",
+   "fresh": 11,
+   "updatedAt": "2026-12-20T05:28:06.697Z",
    "seconds": 7,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "收單",
+      "keyword": "開團",
       "status": 200,
-      "posts": 19,
+      "posts": 20,
       "limited": false
      }
     ],
@@ -21,42 +21,40 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 9
+    "items": 11
    }
   },
   "search": {
-   "ok": false,
-   "count": 1,
-   "fresh": 0,
-   "updatedAt": "2026-12-17T01:30:23.020Z",
+   "ok": true,
+   "count": 4,
+   "fresh": 3,
+   "updatedAt": "2026-12-20T05:28:06.697Z",
    "seconds": 13,
    "note": "DuckDuckGo 近一週索引：IG／FB／Threads 公開開團貼文（每次輪替 2 組關鍵字，累積 10 天）",
    "version": 1,
    "stats": {
     "queries": [
      {
-      "q": "site:instagram.com 開團 居家",
+      "q": "site:instagram.com 開團 結單",
       "status": 200,
       "results": 10,
       "posts": 10
      },
      {
-      "q": "site:instagram.com 開團 零食",
+      "q": "site:instagram.com 開團 寶寶",
       "status": 200,
-      "results": 7,
-      "posts": 7
+      "results": 10,
+      "posts": 10
      }
     ],
-    "items": 0
-   },
-   "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-19T23:15:53.688Z"
+    "items": 3
+   }
   },
   "pages": {
    "ok": true,
    "count": 164,
    "fresh": 169,
-   "updatedAt": "2026-12-19T23:15:53.688Z",
+   "updatedAt": "2026-12-20T05:28:06.697Z",
    "seconds": 26,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -87,10 +85,10 @@
   },
   "rss": {
    "ok": true,
-   "count": 9,
-   "fresh": 5,
-   "updatedAt": "2026-12-19T23:15:53.688Z",
-   "seconds": 0,
+   "count": 11,
+   "fresh": 3,
+   "updatedAt": "2026-12-20T05:28:06.697Z",
+   "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -98,34 +96,34 @@
      {
       "name": "七先生與艾小姐",
       "posts": 5,
-      "items": 5,
-      "latest": "2026-12-18T12:54:10.000Z"
+      "items": 3,
+      "latest": "2026-12-20T01:17:47.000Z"
      }
     ],
-    "items": 5
+    "items": 3
    }
   },
   "compare": {
    "ok": true,
-   "count": 217,
+   "count": 221,
    "fresh": 20,
-   "updatedAt": "2026-12-19T23:18:07.093Z",
+   "updatedAt": "2026-12-20T05:30:27.489Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 10,
+    "matched": 7,
     "errors": {
      "momo": 1
     },
-    "pending": 1,
+    "pending": 2,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 191,
- "generatedAt": "2026-12-19T23:15:53.688Z",
+ "runs": 192,
+ "generatedAt": "2026-12-20T05:28:06.697Z",
  "files": [
   "threads.json",
   "search.json",
