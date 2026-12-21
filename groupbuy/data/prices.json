@@ -1,10 +1,13 @@
 {
  "queries": {
   "MOODO浴巾.內衣.乾髮帽": {
-   "checkedAt": "2026-12-18T16:27:01.135Z",
+   "checkedAt": "2026-12-21T23:11:48.411Z",
    "offers": {
     "pchome": [],
     "yahoo": []
+   },
+   "errors": {
+    "momo": "HTTP 403"
    }
   },
   "波琳小姐蝴蝶酥": {
@@ -287,7 +290,7 @@
    }
   },
   "ELPHECO感應垃圾桶": {
-   "checkedAt": "2026-12-18T16:27:10.015Z",
+   "checkedAt": "2026-12-21T23:12:02.429Z",
    "offers": {
     "pchome": [
      {
@@ -297,15 +300,15 @@
       "score": 1
      },
      {
-      "name": "ELPHECO 防水感應垃圾桶 ELPH5712",
-      "price": 790,
-      "url": "https://24h.pchome.com.tw/prod/DEBAPW-A900G3NK1",
+      "name": "ELPHECO 雙開感應垃圾桶 ELPH2210",
+      "price": 699,
+      "url": "https://24h.pchome.com.tw/prod/DAAC1D-A900IV6K1",
       "score": 1
      },
      {
-      "name": "ELPHECO 雙開感應垃圾桶 ELPH2211",
-      "price": 899,
-      "url": "https://24h.pchome.com.tw/prod/DAAC1D-A900IV6K5",
+      "name": "ELPHECO 防水感應垃圾桶 ELPH5712",
+      "price": 790,
+      "url": "https://24h.pchome.com.tw/prod/DEBAPW-A900G3NK1",
       "score": 1
      }
     ],
@@ -457,7 +460,7 @@
    }
   },
   "PaPaBin廚餘機": {
-   "checkedAt": "2026-12-18T16:27:32.700Z",
+   "checkedAt": "2026-12-21T23:12:36.304Z",
    "offers": {
     "pchome": [
      {
@@ -541,7 +544,7 @@
    }
   },
   "Suzzi旅行收納": {
-   "checkedAt": "2026-12-18T16:27:14.633Z",
+   "checkedAt": "2026-12-21T23:12:07.298Z",
    "offers": {
     "pchome": [
      {
@@ -670,7 +673,7 @@
    }
   },
   "查理布朗貝果": {
-   "checkedAt": "2026-12-18T16:27:19.353Z",
+   "checkedAt": "2026-12-21T23:12:11.889Z",
    "offers": {
     "pchome": [],
     "yahoo": []
@@ -684,12 +687,12 @@
    }
   },
   "洗地機石頭F25 Ultra Steam Gen": {
-   "checkedAt": "2026-12-18T16:27:23.752Z",
+   "checkedAt": "2026-12-21T23:12:17.355Z",
    "offers": {
     "pchome": [
      {
       "name": "Roborock 石頭科技 臂蒸之帝 F25 Ultra Steam Gen2 2.5倍超能蒸氣x零感AI速刮臂洗地機",
-      "price": 17112,
+      "price": 17888,
       "url": "https://24h.pchome.com.tw/prod/DMAXB4-A900KCOOF",
       "score": 0.75
      },
@@ -704,7 +707,7 @@
    }
   },
   "津津膳食堂水餃": {
-   "checkedAt": "2026-12-18T16:27:28.002Z",
+   "checkedAt": "2026-12-21T23:12:22.605Z",
    "offers": {
     "pchome": [],
     "yahoo": []
@@ -957,12 +960,12 @@
    }
   },
   "雪坊優格.冰淇淋": {
-   "checkedAt": "2026-12-18T16:26:52.509Z",
+   "checkedAt": "2026-12-21T23:12:40.730Z",
    "offers": {
     "pchome": [
      {
       "name": "雪坊優格 14入獨享杯冰淇淋禮盒(口味：野莓*3百香蘋果*3藍莓*4原味*4)",
-      "price": 1680,
+      "price": 1890,
       "url": "https://24h.pchome.com.tw/prod/DBARI4-A900J3VV6",
       "score": 1
      }
@@ -1787,7 +1790,7 @@
    }
   },
   "M.v.Eisenberg韓國飛碟鍋": {
-   "checkedAt": "2026-12-18T20:45:45.513Z",
+   "checkedAt": "2026-12-21T23:12:27.047Z",
    "offers": {
     "pchome": [],
     "yahoo": []
@@ -1834,14 +1837,26 @@
    }
   },
   "ARTISAN冷暖循環扇": {
-   "checkedAt": "2026-12-18T16:27:05.306Z",
+   "checkedAt": "2026-12-21T23:11:58.014Z",
    "offers": {
     "pchome": [
      {
-      "name": "ARTISAN 清淨冷暖循環扇-靜謐灰 TF2000G 贈電動虹吸式咖啡機 246005",
-      "price": 6490,
-      "url": "https://24h.pchome.com.tw/prod/DMBM0Y-A900IHLYI",
-      "score": 1
+      "name": "ARTISAN 冷暖無葉循環扇-玄米白 BF2000",
+      "price": 4490,
+      "url": "https://24h.pchome.com.tw/prod/DMABB9-A900J0XMC",
+      "score": 0.8
+     },
+     {
+      "name": "ARTISAN 冷暖無葉循環扇-玄米白 BF2000+",
+      "price": 4990,
+      "url": "https://24h.pchome.com.tw/prod/DMABO4-A900JA0U7",
+      "score": 0.8
+     },
+     {
+      "name": "ARTISAN 冷暖無葉循環扇-玄米白 BF2000+空氣清淨機354787",
+      "price": 5490,
+      "url": "https://24h.pchome.com.tw/prod/DMABO4-A900JA0RK",
+      "score": 0.8
      }
     ],
     "yahoo": [
@@ -1852,15 +1867,15 @@
       "score": 1
      },
      {
-      "name": "ARTISAN x PRINCESS 冷暖循環扇+智能空氣清淨機 TF2000+354787 超值組",
-      "price": 7990,
-      "url": "https://tw.buy.yahoo.com/gdsale/超值組-ARTISAN冷暖循環扇-PRINCESS智能空氣清淨機-TF2000-354787-10755338.html",
-      "score": 1
-     },
-     {
       "name": "ARTISAN x PRINCESS 冷暖循環扇+無線兩用吸塵器 TF2000+339640 超值組",
       "price": 7990,
       "url": "https://tw.buy.yahoo.com/gdsale/超值組-ARTISAN冷暖循環扇-PRINCESS無線兩用吸塵器-TF2000-339640-10888599.html",
+      "score": 1
+     },
+     {
+      "name": "ARTISAN x PRINCESS 冷暖循環扇+智能空氣清淨機 TF2000+354787 超值組",
+      "price": 7990,
+      "url": "https://tw.buy.yahoo.com/gdsale/超值組-ARTISAN冷暖循環扇-PRINCESS智能空氣清淨機-TF2000-354787-10755338.html",
       "score": 1
      }
     ]
@@ -1975,7 +1990,7 @@
    }
   },
   "彌菓堅果": {
-   "checkedAt": "2026-12-18T20:45:50.269Z",
+   "checkedAt": "2026-12-21T23:12:31.543Z",
    "offers": {
     "pchome": [],
     "yahoo": []
@@ -2764,104 +2779,101 @@
    }
   },
   "超猛禾流童書": {
-   "checkedAt": "2026-12-18T16:27:37.524Z",
+   "checkedAt": "2026-12-21T23:12:45.327Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "Hetras X Kuromi酷洛米聯名居家擴香": {
-   "checkedAt": "2026-12-18T16:27:42.240Z",
+   "checkedAt": "2026-12-21T23:12:50.441Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "Sanrio house網路限定": {
-   "checkedAt": "2026-12-18T16:27:46.902Z",
+   "checkedAt": "2026-12-21T23:12:59.557Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "聖誕節想來場熱血羽球夜嗎": {
-   "checkedAt": "2026-12-18T16:27:51.688Z",
+   "checkedAt": "2026-12-21T23:13:04.160Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "Cofit高速燃脂計畫": {
-   "checkedAt": "2026-12-18T16:27:55.943Z",
+   "checkedAt": "2026-12-21T23:13:18.439Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "麗克特奶泡機": {
-   "checkedAt": "2026-12-18T20:45:40.414Z",
+   "checkedAt": "2026-12-21T23:11:53.580Z",
    "offers": {
     "pchome": [
      {
       "name": "recolte 麗克特 Hot Choco & Milk Foamer 熱可可奶泡機 RMT-3 奶油白",
-      "price": 2280,
+      "price": 2480,
       "url": "https://24h.pchome.com.tw/prod/DMAY3W-A900KJF6D",
       "score": 1
      }
     ],
     "yahoo": []
-   },
-   "errors": {
-    "momo": "HTTP 403"
    }
   },
   "敲碗的 我先努力生出2款了": {
-   "checkedAt": "2026-12-18T20:45:54.746Z",
+   "checkedAt": "2026-12-21T23:12:55.131Z",
    "offers": {
     "pchome": [],
     "yahoo": []
    }
   },
   "鑰匙圈 吊飾": {
-   "checkedAt": "2026-12-18T20:45:59.182Z",
+   "checkedAt": "2026-12-21T23:13:08.788Z",
    "offers": {
     "pchome": [
      {
-      "name": "蠟筆小新 蠟筆小新壓克力鑰匙圈-阿呆 小白 小新吊飾",
-      "price": 180,
-      "url": "https://24h.pchome.com.tw/prod/DGBJPX-B900IZQ04",
+      "name": "索樂生活 Solar Life 匹克球矽膠繩吊飾.匹克球吊飾 公仔矽膠繩 運動吊飾 禮物送禮 鑰匙圈包包掛飾",
+      "price": 89,
+      "url": "https://24h.pchome.com.tw/prod/DXAFFK-A900K8YUM",
       "score": 1
      },
      {
-      "name": "kurumapop 伸縮扣鑰匙圈(2入)鑰匙扣環 易拉扣吊飾扣環 鋼絲伸縮扣 登山扣鑰匙圈",
-      "price": 249,
-      "url": "https://24h.pchome.com.tw/prod/DQBK3Q-A900K02O0",
+      "name": "索樂生活 Solar Life 匹克球拍造型掛飾套組.匹克球吊飾 公仔矽膠繩 運動吊飾 禮物送禮 鑰匙圈包包掛飾",
+      "price": 139,
+      "url": "https://24h.pchome.com.tw/prod/DXAFFK-A900K8Z5G",
       "score": 1
      },
      {
-      "name": "PHILIPPI 德國 My Letter字母鑰匙圈(I) / 吊飾 鎖匙圈",
-      "price": 279,
-      "url": "https://24h.pchome.com.tw/prod/DIBMZA-A900BRLA7",
+      "name": "上手家居 鑰匙圈吊飾硬幣刀(瑞士刀/工具刀/小刀/螺絲刀/螺絲起子/吊飾/野外求生/拆信刀)",
+      "price": 170,
+      "url": "https://24h.pchome.com.tw/prod/DXAUHX-A900H2M9X",
       "score": 1
      }
     ],
     "yahoo": [
      {
-      "name": "asdfkitty*SNOOPY史努比甜甜圈流沙鑰匙圈/吊飾/掛飾-日本正版商品",
-      "price": 165,
-      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0122263943053",
-      "score": 1
-     },
-     {
-      "name": "Peanuts史努比模型板風壓克力吊飾 Norns Original Design Snoopy Olaf 鑰匙圈掛飾",
-      "price": 190,
-      "url": "https://tw.buy.yahoo.com/gdsale/Peanuts史努比模型板風壓克力吊飾-Norns-Original-Design-Snoopy-O-12213008.html",
+      "name": "MoonDy 箱包掛扣 鉤扣 吊飾 合金鑰匙圈 隨身 腰扣 彈簧扣 登山扣 金屬掛勾 彈簧",
+      "price": 50,
+      "url": "https://tw.buy.yahoo.com/gdsale/MoonDy-箱包掛扣-鉤扣-吊飾-合金鑰匙圈-隨-12248241.html",
       "score": 1
      },
      {
       "name": "迪士尼模型板風壓克力吊飾 Norns Original Design 玩具總動員  三眼怪 米奇 鑰匙圈包包掛飾",
       "price": 190,
       "url": "https://tw.buy.yahoo.com/gdsale/迪士尼模型板風壓克力吊飾-Norns-Original-Design-玩具總動員-三眼怪-米奇-鑰匙-12203290.html",
+      "score": 1
+     },
+     {
+      "name": "三眼怪美味食物扭蛋 三眼怪扭蛋 扭蛋 公仔 吊飾 鑰匙圈 玩具 三眼怪 迪士尼 日本扭蛋 日本進口",
+      "price": 195,
+      "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0420238301924",
       "score": 1
      }
     ]
@@ -3295,7 +3307,14 @@
     "pchome": [],
     "yahoo": []
    }
+  },
+  "邊邊來台灣的照片做成支架": {
+   "checkedAt": "2026-12-21T23:13:13.890Z",
+   "offers": {
+    "pchome": [],
+    "yahoo": []
+   }
   }
  },
- "updatedAt": "2026-12-21T15:58:25.363Z"
+ "updatedAt": "2026-12-21T23:13:18.461Z"
 }
