@@ -314,6 +314,32 @@
    "updatedAt": "2026-10-28T01:23:57.100Z"
   },
   {
+   "id": "supertaste:13740",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "台中金典酒店",
+   "category": "餐飲美食",
+   "title": "４人同行１人免費",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台中・西區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-24",
+   "endAt": "2027-01-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/13740",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/legacy/img/program/upload/2026/05/14/20260514122827-7c5294c5.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
    "id": "supertaste:13798",
    "kind": "coupon",
    "source": "supertaste",
@@ -3656,32 +3682,6 @@
    "updatedAt": "2026-12-23T02:22:04.302Z"
   },
   {
-   "id": "supertaste:14702",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "85度C",
-   "category": "餐飲美食",
-   "title": "第２杯30元",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-12-24",
-   "endAt": "2026-12-24",
-   "url": "https://supertaste.tvbs.com.tw/offers/14702",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a29c88cb3f7db2a621777a76524fca.webp",
-   "updatedAt": "2026-12-23T02:22:04.302Z"
-  },
-  {
    "id": "supertaste:14703",
    "kind": "coupon",
    "source": "supertaste",
@@ -3809,32 +3809,6 @@
    "endAt": "2027-01-03",
    "url": "https://supertaste.tvbs.com.tw/offers/14707",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a27d70b676e99be2e49a96d271a4.webp",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
-  },
-  {
-   "id": "supertaste:14708",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "COMEBUY",
-   "category": "餐飲美食",
-   "title": "第２杯半價",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-12-22",
-   "endAt": "2026-12-24",
-   "url": "https://supertaste.tvbs.com.tw/offers/14708",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a283297576358b7eb84ead9ccd74.jpg",
    "updatedAt": "2026-12-24T02:39:48.270Z"
   },
   {
@@ -3998,32 +3972,6 @@
    "updatedAt": "2026-12-24T02:39:48.270Z"
   },
   {
-   "id": "supertaste:14715",
-   "kind": "coupon",
-   "source": "supertaste",
-   "merchant": "發發",
-   "category": "餐飲美食",
-   "title": "第２杯５折",
-   "code": null,
-   "reward": {
-    "type": "gift",
-    "value": null,
-    "text": "優惠"
-   },
-   "minSpend": null,
-   "conditions": [
-    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
-    "全台連鎖門市",
-    "每位會員每種券限領一次，數量有限"
-   ],
-   "tags": [],
-   "startAt": "2026-12-22",
-   "endAt": "2026-12-24",
-   "url": "https://supertaste.tvbs.com.tw/offers/14715",
-   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a2a54e6c7b43a61d718d3b3a2c97.jpg?c=301%2C402%2C884%2C839",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
-  },
-  {
    "id": "supertaste:14716",
    "kind": "coupon",
    "source": "supertaste",
@@ -4100,6 +4048,240 @@
    "url": "https://supertaste.tvbs.com.tw/offers/14718",
    "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a2ae2f757f70a768d90513f58393.jpg",
    "updatedAt": "2026-12-24T02:39:48.270Z"
+  },
+  {
+   "id": "supertaste:14719",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "台北老爺大酒店",
+   "category": "餐飲美食",
+   "title": "最高可省996元",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台北・中山區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-01",
+   "endAt": "2027-03-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14719",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a71bf5dc78d4a68897416f4f4cf9.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14720",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "義大皇家酒店",
+   "category": "餐飲美食",
+   "title": "720元吃到飽",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：高雄・大樹區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-02",
+   "endAt": "2027-12-30",
+   "url": "https://supertaste.tvbs.com.tw/offers/14720",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a71e6c5f7c14bd3814b223f3a04e.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14721",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "嘉義福容voco酒店",
+   "category": "餐飲美食",
+   "title": "65歲以上８折",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：嘉義・西區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-02",
+   "endAt": "2027-12-30",
+   "url": "https://supertaste.tvbs.com.tw/offers/14721",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a725f4187435b88fad393d2c1116.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14722",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "JR東日本大飯店台北",
+   "category": "餐飲美食",
+   "title": "４人同行壽星免費",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台北・中山區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-02",
+   "endAt": "2027-03-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14722",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a7284b6c7487932400887936c6bc.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14723",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "煙波大飯店花蓮館",
+   "category": "餐飲美食",
+   "title": "壽星399元起",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：花蓮・花蓮市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-01",
+   "endAt": "2027-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14723",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a72baa99700c98c3641c74cc88c8.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14724",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "台北花園大酒店",
+   "category": "餐飲美食",
+   "title": "第２位55折",
+   "code": null,
+   "reward": {
+    "type": "percent_off",
+    "value": 45,
+    "text": "55折"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台北・中正區",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2027-01-01",
+   "endAt": "2027-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14724",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a72f322179c699b9c9e2224bd5d2.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14725",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "樂天小香港 大巨蛋店",
+   "category": "餐飲美食",
+   "title": "688元起吃到飽",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：台北",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-07",
+   "endAt": "2027-01-29",
+   "url": "https://supertaste.tvbs.com.tw/offers/14725",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a7b09d937ee1978c91cd4e7ff179.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14726",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "蘊泉庄",
+   "category": "餐飲美食",
+   "title": "549元起吃到飽",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "地點：新北",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-11-01",
+   "endAt": "2026-12-31",
+   "url": "https://supertaste.tvbs.com.tw/offers/14726",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a7a8e5ed77beb8d2db7c8c4ccf08.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
+  },
+  {
+   "id": "supertaste:14727",
+   "kind": "coupon",
+   "source": "supertaste",
+   "merchant": "點點心Signature",
+   "category": "餐飲美食",
+   "title": "消費滿額送優惠券",
+   "code": null,
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠"
+   },
+   "minSpend": null,
+   "conditions": [
+    "需在「食尚玩家」App 或官網登入領券，再到店家兌換",
+    "全台連鎖門市",
+    "每位會員每種券限領一次，數量有限"
+   ],
+   "tags": [],
+   "startAt": "2026-12-25",
+   "endAt": "2026-12-27",
+   "url": "https://supertaste.tvbs.com.tw/offers/14727",
+   "logo": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a2a7aa08007958a14cb739b6ff0a2c.jpg",
+   "updatedAt": "2026-12-25T02:35:41.606Z"
   }
  ]
 }
