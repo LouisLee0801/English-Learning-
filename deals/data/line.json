@@ -1397,7 +1397,7 @@
    "merchant": "匯聚家電旗艦館",
    "merchantId": "4536547",
    "category": "3C家電",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 1,
@@ -1405,10 +1405,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -1419,7 +1419,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/4536547",
    "logo": "https://buy-obs.line-scdn.net/0hxdpx8OIuJ0tNATTeG9VYHB5VKysyLzxJJD84MzpaeHgwMiFFIxIYZRRkEXk1agMdCjgUJTheCXgbbgAVGhUDLQlkDiAyVDYZDgIxdRd0GjscRBhBIQJpaw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:4536549",
@@ -1712,7 +1712,7 @@
    "source": "line",
    "merchant": "康是美網購eShop",
    "merchantId": "4536567",
-   "category": "超商量販",
+   "category": "綜合電商",
    "title": "LINE POINTS 0.5% 回饋",
    "reward": {
     "type": "percent",
@@ -1736,7 +1736,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/4536567",
    "logo": "https://buy-obs.line-scdn.net/0hsA9GSJyVLG4EPgUMrvZTOSRqIA57EDdsbQAzFn9mJzApCmM9O1lkCCE-clwuB2swOVtjCyE2cQ4sB2owfVkxDSFsJld-",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:4536568",
@@ -4608,19 +4608,13 @@
    "merchant": "神腦生活",
    "merchantId": "4747428",
    "category": "3C家電",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 1% 回饋",
    "reward": {
     "type": "percent",
     "value": 1,
     "text": "1%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 2,
-    "text": "2%",
-    "startAt": "2026-12-21",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "神腦不只賣手機，平板、電腦、相機、數位家電、配件等各項商品，讓你一次購足！售後服務、商品維修安心有保障。提供最新優惠、3C報導、開箱評測等豐富資訊。"
@@ -4630,7 +4624,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/4747428",
    "logo": "https://buy-obs.line-scdn.net/0hohMbq-yjMEdwGxtOeipPEFBPPCcPNStFGSUvPwtDOxkBfytCGD58T1Ada3FYKH5_ESMpf1UTOnJbKX4YCXwvcQUYOnNa",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:4747429",
@@ -5000,21 +4994,14 @@
    "merchant": "CHARLES & KEITH",
    "merchantId": "4747507",
    "category": "服飾配件",
-   "title": "LINE POINTS 5% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 5,
-    "text": "5%",
-    "startAt": "2026-12-24",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
-    "單一商品最高回饋 120 點",
     "點數發放：出貨日30天後",
     "CHARLES & KEITH 為風格鮮明的國際時尚品牌。品牌承諾提供新穎前衛的設計及卓越的服務給全球時尚女性。時髦、簡約的設計單品兼具創新及實用性，包含女鞋、女包、墨鏡、小皮件、飾品等。",
     "注意事項：需透過 LINE 購物前往並在同一瀏覽器於 12 小時內結帳才享有回饋，點數將於廠商出貨後 30天前後發送。若於商家App下單，不符合LINE購物導購資格。"
@@ -5024,7 +5011,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/4747507",
    "logo": "https://buy-obs.line-scdn.net/0hIRilF9KXFn1UFQXrCU1pKglBGh0rOw1_PSsJBSNOSQgFbgNjFhohGA5jKE0pUAxuOBEyUBBzCQsGfToqCRU5RyRwSQQRJyVtFHEyQQ5jNAYpQwNtEy8DEw1l",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:4747510",
@@ -5059,7 +5046,7 @@
    "merchant": "KKday (體驗與票券) - LINE旅遊",
    "merchantId": "4747522",
    "category": "旅遊住宿",
-   "title": "LINE POINTS 8% 回饋",
+   "title": "LINE POINTS 4% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -5067,13 +5054,13 @@
    },
    "boost": {
     "type": "percent",
-    "value": 8,
-    "text": "8%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 4,
+    "text": "4%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
-    "單一商品最高回饋 250 點",
+    "單一商品最高回饋 200 點",
     "點數發放：出貨日30天後",
     "找票券、當地體驗、行程？都可以在KKday輕鬆找到，輕鬆預訂。",
     "透過LINE旅遊至KKday消費，筆筆訂單享LINE POINTS回饋。"
@@ -5083,7 +5070,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/4747522",
    "logo": "https://buy-obs.line-scdn.net/0hZWdDq-YsBXhZPS5xXHx6L3lpCRgmEx56MAMaACJlDiYoWR59MRhJcHk7Xk5wDkFAOAUcQHw1WEFzCUAqIFoaTiw-DElz",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:4747526",
@@ -5464,8 +5451,8 @@
     "type": "percent",
     "value": 10,
     "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
     "單一商品最高回饋 1000 點",
@@ -5476,7 +5463,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880044220676",
    "logo": "https://buy-obs.line-scdn.net/0h9xBZn3UlZld_I3gFJV4ZACJ3ajcADX1VFh15Lwh4OSIuWHRZEEZ8cwpFYTo5SHxHPB1CejtFeSEtS0oAIiNJbQ9GOS4CZnRBEyxKazJFMWYCdXNHOBlzOSZT",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880044225097",
@@ -5485,15 +5472,21 @@
    "merchant": "Klook (體驗與票券) - LINE旅遊",
    "merchantId": "880044225097",
    "category": "旅遊住宿",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 7.5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 7.5,
+    "text": "7.5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
+   },
    "conditions": [
-    "單一商品最高回饋 100 點",
+    "單一商品最高回饋 200 點",
     "點數發放：出貨日30天後",
     "探索熱門旅遊推薦景點，帶你走訪當地最熱門的景點勝地，預訂全球超過300個以上的目的地行程。 KLOOK客路提供你最優惠價格的景點門票、一日遊行程與當地交通方式。"
    ],
@@ -5502,7 +5495,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880044225097",
    "logo": "https://buy-obs.line-scdn.net/0hNdyj-3sCEUtEEwUx_UNuHGNHHSs7PQpJLS0OMz9LGhVpJFMaeHVcK2kbSXtoJFIYfXdYLWkQR3thIVdYeSJaJTRDGH0",
-   "updatedAt": "2026-12-20T00:59:09.132Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880044230935",
@@ -5620,7 +5613,7 @@
    "merchant": "myBRA",
    "merchantId": "880044337681",
    "category": "服飾配件",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -5628,10 +5621,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-28"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -5650,7 +5643,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880044337681",
    "logo": "https://buy-obs.line-scdn.net/0hn5gL7jyKMRpaNS6lOzxOTQdhPXolGyoYMwsuYi1ubm8IcwoEGQwaOgBpa3ALcxZINQsVNx5TLmwIXR1NBzUeICpQbmMnBhVNNSU8NCxQDyslYAYKHQ8kdANF",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880044435725",
@@ -5774,19 +5767,13 @@
    "merchant": "Qmomo",
    "merchantId": "880044545227",
    "category": "服飾配件",
-   "title": "LINE POINTS 12% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 12,
-    "text": "12%",
-    "startAt": "2026-12-22",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "Qmomo為您打造「最完美胸型」",
@@ -5802,7 +5789,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880044545227",
    "logo": "https://buy-obs.line-scdn.net/0h_Mbaqap6AGJfGBPIiwZ_NQ1MDAIgNhtgNiYfGihDXlMMXkNrMBgsQy9uVhAiXhFoMTVPRChtNg4nXUduGCErDAZ-IQwaczA3MCIZAQVhPhQOWix1Ahs_",
-   "updatedAt": "2026-12-22T03:20:39.433Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880044545232",
@@ -6290,19 +6277,13 @@
    "merchant": "北歐櫥窗",
    "merchantId": "880045017687",
    "category": "居家生活",
-   "title": "LINE POINTS 5% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 5,
-    "text": "5%",
-    "startAt": "2026-12-21",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "單一商品最高回饋 10000 點",
     "點數發放：出貨日30天後",
@@ -6313,7 +6294,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045017687",
    "logo": "https://buy-obs.line-scdn.net/0hvNvMf9UYKWFLNACR2w9WNmxgJQE0GjJjIgo2GTBsIj9mA281cVRmAWozc1liB2k1dFFuB2Zgc1RvA2xydgAzBTwxcwM",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045071866",
@@ -6596,7 +6577,7 @@
    "merchant": "葡萄王購健康",
    "merchantId": "880045305057",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -6604,10 +6585,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-24",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -6619,7 +6600,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045305057",
    "logo": "https://buy-obs.line-scdn.net/0h2J41PdKhbWUJSER_NuMSMikcYQV2ZnZnYHZyHXIQZjskfyswNCsjBypLM1Esfyo1MS4kAixAZ1IheCoycC9wUCRMOwF2",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045338062",
@@ -6782,7 +6763,7 @@
    "merchant": "Anden Hud",
    "merchantId": "880045421100",
    "category": "服飾配件",
-   "title": "LINE POINTS 18% 回饋",
+   "title": "LINE POINTS 20% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -6790,13 +6771,13 @@
    },
    "boost": {
     "type": "percent",
-    "value": 18,
-    "text": "18%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 20,
+    "text": "20%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
-    "單一商品最高回饋 5 點",
+    "單一商品最高回饋 6 點",
     "點數發放：出貨日35天後",
     "台灣男女內褲領導品牌，百萬網友推薦，每三秒賣一件！堅持100%台灣製造，年度熱銷百萬件，還有好穿兼具品味的平價服飾，男女士居家衣著、長短褲、襪子。從今天開始享受MIT的好品質。",
     "※需注意：若有取消訂單、整單退貨、部分商品退貨，該訂單皆不符合贈點資格。"
@@ -6806,7 +6787,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045421100",
    "logo": "https://buy-obs.line-scdn.net/0hTebUKnXRC0pfLCLrWzZ0HX94ByogAhBINhIUMiR0ABRyG00bakpBLXkkVX57HEUZZ0xFLHokAX1yG0oYJksRLXkuVHgn",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045421130",
@@ -7010,19 +6991,13 @@
    "merchant": "NARS台灣官方網站",
    "merchantId": "880045441039",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 4% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 4,
-    "text": "4%",
-    "startAt": "2026-12-22",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "來自美國紐約的專業彩妝品牌NARS，於 2008年4月進入台灣，集法、美、日三國精隨混血而成，目前隸屬於資生堂集團旗下。NARS為最受彩妝大師好評的美妝聖品、更是國際明星和名模展現風采的秘密武器且深受其愛用。"
@@ -7032,7 +7007,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045441039",
    "logo": "https://buy-obs.line-scdn.net/0hDwrd3j-aG1hPHQ1ulu9kD29JFzgwMwBaJiMEIDRFEAZiKlwKe31QOmMURW1nJF0HdX9WP2oVEW1rLVUKNnoBNz9KFmBm",
-   "updatedAt": "2026-12-22T03:20:39.433Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045455514",
@@ -7091,14 +7066,21 @@
    "merchant": "Trip.com (住宿) - LINE旅遊",
    "merchantId": "880045456637",
    "category": "旅遊住宿",
-   "title": "LINE POINTS 3% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 3,
     "text": "3%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
+   },
    "conditions": [
+    "單一商品最高回饋 1000 點",
     "點數發放：出貨日30天後",
     "Trip.com提供120萬家飯店，5000多個城市航班可供選擇，超值價格輕鬆搞定旅程。"
    ],
@@ -7107,7 +7089,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045456637",
    "logo": "https://buy-obs.line-scdn.net/0hB_4MlhF4HXAJNDS1mdpiJylgERB2GgZyYAoCCHJsFi4kA1sjMFpREC88Q0MiBVghMlFSFCw8QBItBFsvcFMAQ3hmRhAs",
-   "updatedAt": "2026-12-20T00:59:09.132Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045456647",
@@ -7450,15 +7432,21 @@
    "merchant": "BIOTHERM 碧兒泉官網",
    "merchantId": "880045878135",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 6% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 6,
+    "text": "6%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-31"
+   },
    "conditions": [
-    "單一商品最高回饋 50 點",
+    "單一商品最高回饋 100 點",
     "點數發放：出貨日30天後",
     "需透過 LINE 購物前往並於同一瀏覽器 24 小時內完成結帳才享有回饋，點數將於廠商出貨後 30 天後發送。"
    ],
@@ -7467,7 +7455,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045878135",
    "logo": "https://buy-obs.line-scdn.net/0hzon9yJZlJUBTQDNY1ABaF3QUKSAsbj5COn46OCgYLh5-d2IfZyBqJnJIfHJ2dmMXbSJrJn5DfXl8dWpTbnM5dSVAenY",
-   "updatedAt": "2026-12-15T16:02:35.304Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045918064",
@@ -7630,11 +7618,11 @@
    "merchant": "蝦皮商城",
    "merchantId": "880045975297",
    "category": "綜合電商",
-   "title": "LINE POINTS 最高 32% 回饋",
+   "title": "LINE POINTS 最高 20% 回饋",
    "reward": {
     "type": "percent",
-    "value": 32,
-    "text": "32%"
+    "value": 20,
+    "text": "20%"
    },
    "boost": null,
    "conditions": [
@@ -7657,7 +7645,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880045975297",
    "logo": "https://buy-obs.line-scdn.net/0hJMm6EgbrFWJQTwOfZwtqNXAbGQIvYQ5gOXEKGisXHjx9eFE1aipbBHBJS1t8e1ozbiheAnVHSFp1eVI9KSgPUXJIS1N_",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880045975306",
@@ -8188,20 +8176,14 @@
    "source": "line",
    "merchant": "寶雅線上買",
    "merchantId": "880046380236",
-   "category": "綜合電商",
-   "title": "LINE POINTS 3% 回饋",
+   "category": "超商量販",
+   "title": "LINE POINTS 0.5% 回饋",
    "reward": {
     "type": "percent",
     "value": 0.5,
     "text": "0.5%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 3,
-    "text": "3%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "需透過 LINE 購物前往並在同一瀏覽器於 24 小時內結帳才享有回饋，點數將於廠商出貨後 30 天前後發送。"
@@ -8211,7 +8193,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880046380236",
    "logo": "https://buy-obs.line-scdn.net/0hdoComEnuO0B-Fidj__dEFy1CNyABOCBCFygkOAlNZDUvJQRePAkLeAlKJzYBfQtSOS8ILgtJFXMoeRweKQIfJjpzEjItUAtMPSx9JDNdBnMvUwxKEhV1YA",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880046441385",
@@ -8220,13 +8202,19 @@
    "merchant": "QUEEN SHOP",
    "merchantId": "880046441385",
    "category": "服飾配件",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 10% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 10,
+    "text": "10%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
+   },
    "conditions": [
     "點數發放：出貨日50天後"
    ],
@@ -8235,7 +8223,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880046441385",
    "logo": "https://buy-obs.line-scdn.net/0hF6rnFlPtGRlPFw46e_lmTmhDFXkwOQIbJikGYTRPEkdiIFxPenZWf2wRQi1lJl5HdHZTf2IUQSFmIVoKciVffm0WFyE",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880046450891",
@@ -9544,7 +9532,7 @@
    "merchant": "Mamas & Papas 英國第一育兒品牌",
    "merchantId": "880047257813",
    "category": "親子寵物",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -9552,10 +9540,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-28"
    },
    "conditions": [
     "點數發放：出貨日30天後"
@@ -9565,7 +9553,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880047257813",
    "logo": "https://buy-obs.line-scdn.net/0hTy3aIZf1C1YOGBhZXAd0AV1MBzZxNhBUZyYULnlDVGd2TS9EYBsRdHtTLWRcTkxcSSE4OHtHJWVYdywIWQwvMEp9Ij5wKxYFYCUzanlTKWNIYzxcYhtFdg",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880047274600",
@@ -10251,19 +10239,13 @@
    "merchant": "Guerlain法國嬌蘭官網",
    "merchantId": "880047728022",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 8% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 8,
-    "text": "8%",
-    "startAt": "2026-12-18",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "自1828年以來不斷探索、創新，無論是香氛、保養和彩妝，法國嬌蘭展現大膽創意，以專業知識創造功效卓越的產品，完美體現美麗文化。"
@@ -10273,7 +10255,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880047728022",
    "logo": "https://buy-obs.line-scdn.net/0hO8I3h1ppEBd0SgUn4fBvQFEeHHcLZAsVHXQPbw8SG0lZfVBGTyVbcVZOTiFYf19CTS9WcQRCTiFQP1dAQC4MJgQf",
-   "updatedAt": "2026-12-18T01:30:17.758Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880047770842",
@@ -11026,7 +11008,7 @@
    "merchant": "Poly Lulu",
    "merchantId": "880048222773",
    "category": "服飾配件",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -11034,10 +11016,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
    },
    "conditions": [
     "點數發放：出貨日60天後",
@@ -11053,7 +11035,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048222773",
    "logo": "https://buy-obs.line-scdn.net/0hHVbqNnwWF3lfCAL_sFFoLn9cGxkgJgx7NjYIASRQHCdyP1YrZWteFn4NSUpzOlkvYGdRGX1aTh52OFEuJm5YHy4JQB4m",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048274947",
@@ -11203,7 +11185,7 @@
    "merchant": "judy喬蒂",
    "merchantId": "880048346830",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -11211,10 +11193,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -11227,7 +11209,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048346830",
    "logo": "https://buy-obs.line-scdn.net/0hIm62s93UFkILSwMMPvxpFSwfGiJ0ZQ1AYnUJOnATHRwmfFYWMChdLC1KT3EmfFERMyhYJCYfTncufFhRNyxeICocHXM",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048371836",
@@ -12068,7 +12050,7 @@
    "merchant": "益富-用營養支持你",
    "merchantId": "880048504809",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -12076,10 +12058,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -12099,7 +12081,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048504809",
    "logo": "https://buy-obs.line-scdn.net/0hhTrdiAeqN3tPHSTta_JILBJJOxswMyx5JiMoAzhGaA4ecSlvIyc5QThoPA4yWxNvISMTVgt7KA0ddRssEh0YQT94aAIKLwMtJh0uGThGCUowSABrCCciFRZt",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048536368",
@@ -12913,19 +12895,13 @@
    "merchant": "Trip.com (機票) - LINE旅遊",
    "merchantId": "880048631559",
    "category": "旅遊住宿",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 0.5% 回饋",
    "reward": {
     "type": "percent",
     "value": 0.5,
     "text": "0.5%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 2,
-    "text": "2%",
-    "startAt": "2026-12-24",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "Trip.com提供120萬家飯店，5000多個城市航班可供選擇，超值價格輕鬆搞定旅程。"
@@ -12935,7 +12911,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048631559",
    "logo": "https://buy-obs.line-scdn.net/0hwBZTsu-GKG1nLT19BcFXOkd5JA0YAzNvDhM3FRx1IzNKGmgyXU1nDUQtdl9NGW86XElvA0EuIlxPGWY-HktmWEAlcQ0Z",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048631569",
@@ -13406,14 +13382,21 @@
    "merchant": "Samsonite 官方網站",
    "merchantId": "880048889729",
    "category": "居家生活",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
+   },
    "conditions": [
+    "單一商品最高回饋 300 點",
     "點數發放：出貨日30天後"
    ],
    "tags": [],
@@ -13421,7 +13404,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048889729",
    "logo": "https://buy-obs.line-scdn.net/0h2kiB2vDEbURUO393zDISE3RvYSQrFXZGPQVyPC9jZhp5DCMQa1onK3Y4MHV-AiwSYFwmJnI4Z3R5DCoVLV0iKnBoYXEt",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048889733",
@@ -13430,14 +13413,21 @@
    "merchant": "American Tourister 官方網站",
    "merchantId": "880048889733",
    "category": "居家生活",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
+   },
    "conditions": [
+    "單一商品最高回饋 300 點",
     "點數發放：出貨日30天後"
    ],
    "tags": [],
@@ -13445,7 +13435,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048889733",
    "logo": "https://buy-obs.line-scdn.net/0hZRv8lTBSBX1LQRe1J696KhYVCR00bx5_In8aBTwaWggZLj1zH2w9XTsoOBU2LT12J0UhUA8nGgsZKSkqFkEqRzskWgQOFzlxC0IfQD4aOwYYFDJtDHsQExIx",
-   "updatedAt": "2026-12-24T02:39:48.270Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880048890059",
@@ -14023,13 +14013,19 @@
    "merchant": "必勝客Pizza Hut",
    "merchantId": "880048986442",
    "category": "餐飲美食",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
+   },
    "conditions": [
     "點數發放：出貨日30天後",
     "歡迎至必勝客官網兌換優惠http://www.pizzahut.com.tw，於右上角選單選取「優惠券兌換」中「輸入活動代碼」，於五碼優惠專區輸入兌換代號訂購：16430、16431、16432、16184、16185、16186",
@@ -14046,7 +14042,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880048986442",
    "logo": "https://buy-obs.line-scdn.net/0hJU-XAp_-FXoQIQkTfxxqLU11GRpvDw54eR8KAmd6Sg9BTVZ1R0QlWWVYNBVVdDl3UiUxV1RHCgxCSTktTSE6QGBESgNtEypnU0UlHGB9CUpBdwBqVxsAFElR",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880049046862",
@@ -14887,7 +14883,7 @@
    "merchant": "卜蜂食品",
    "merchantId": "880049216511",
    "category": "綜合電商",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -14895,10 +14891,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -14910,7 +14906,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880049216511",
    "logo": "https://buy-obs.line-scdn.net/0hD-PaPs6eGwJtGAg7yM1kVT9MF2ISNgAABCYEehpDRWkSXicfAiUzZR1tMnMSdAoIAzVUJBptLW4VXVwOKiEwbDR-Pnc_dCMMOTUzPzRTF3Q8WjcVMBsk",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880049216559",
@@ -15979,7 +15975,7 @@
    "merchant": "PMC百醫生技",
    "merchantId": "880049346316",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -15987,10 +15983,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-18",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後"
@@ -16000,7 +15996,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880049346316",
    "logo": "https://buy-obs.line-scdn.net/0htWUpLMR-K3hoCThesSdULzVdJxgXJzB6ATc0AB9SdA05XzpnBzNkVRhWAgo6YhRlPw0PVSxvNA46YQcvNQkEQhhsdAEtZQQuKwo5Rx5SFQMtXz5oLzM-FjF5",
-   "updatedAt": "2026-12-18T01:30:17.758Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880049379855",
@@ -16502,19 +16498,13 @@
    "merchant": "DHC官方直營",
    "merchantId": "880049488428",
    "category": "綜合電商",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-23",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後",
     "需透過 LINE 購物前往並在同一瀏覽器於 24 小時內結帳才享有回饋，點數將於廠商出貨後 30 天前後發送。若於商家App下單，不符合LINE購物導購資格。"
@@ -16524,7 +16514,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880049488428",
    "logo": "https://buy-obs.line-scdn.net/0h6MTadS2naWJpGHnu_aoWNTRMZQIWNnJgACZ2Gh5DNhc4d1VoPRhSADJ-PxQsK3h8BRxNTy1-dhQ7cEU1NBhGWBl9NhsvTit_PjVdQh5TVxkUY15yLiJ8DDBo",
-   "updatedAt": "2026-12-23T02:22:04.302Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880049489715",
@@ -16976,7 +16966,7 @@
    "merchant": "adidas 官方網站",
    "merchantId": "880049575092",
    "category": "服飾配件",
-   "title": "LINE POINTS 15% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -16984,13 +16974,13 @@
    },
    "boost": {
     "type": "percent",
-    "value": 15,
-    "text": "15%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
-    "單一商品最高回饋 300 點",
+    "單一商品最高回饋 100 點",
     "點數發放：出貨日30天後",
     "我們專注於一切與運動、流行時尚、以及生活風格相關的事物，提供您專業運動跑鞋、訓練鞋、籃球鞋、各種機能運動服飾；也帶給您代表時尚潮流、街頭經典的adidas Originals原創單品。官方購物網將全系列的運動與Originals商品一次呈現給您，搭配不定期舉辦的優惠活動，加上滿1,500免運與七天鑑賞期服務，讓您能輕鬆入手世界頂級的運動與時尚單品，和我們一起變得更好。",
     "無點數回饋商品: Prada聯名系列、Yeezy系列、網路獨家專區、品牌聯名專區及特殊指定商品，恕不參與LINE購物點數回饋活動。"
@@ -17000,7 +16990,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880049575092",
    "logo": "https://buy-obs.line-scdn.net/0h0NMlxIMZb2FwFXz_M0oQNiNBYwEPO3RjGStwGQdOMFMOfkwzMApYTwVga1IPeV9vNyxcDwVKQVImekg_JwFLBzRwRgoPek9pGSxLRilgVVQ2blhrHBYhQQ",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880049582827",
@@ -19506,19 +19496,13 @@
    "merchant": "妍霓絲",
    "merchantId": "880050006931",
    "category": "綜合電商",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後"
    ],
@@ -19527,7 +19511,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050006931",
    "logo": "https://buy-obs.line-scdn.net/0h9-2yJJ63ZgIPAHaEVFsZVVJUamJwLn0AZj55enhbOXdeMllWWAB_LVRmU3dyM11XWARCL0tmeXRdaEpVUgBJOH9lOXtJVmQUTQ9eJUJmejNJVnMSSDpzbFZw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050016197",
@@ -21016,8 +21000,8 @@
     "type": "percent",
     "value": 10,
     "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-26"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -21028,7 +21012,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050150803",
    "logo": "https://buy-obs.line-scdn.net/0hcxeasiVIPFdYGC04ohFDAAtMMDcnNidVMSYjLy9DY2ceKz5AGgh7ehVDES8LTRgAHyEPOS1HEmQOdxsJDwwYMRx9FTogTSIADCJ6dwJtHTgJXQtdNBtydw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050150895",
@@ -22074,7 +22058,7 @@
    "merchant": "唯有機",
    "merchantId": "880050455121",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -22082,10 +22066,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-28"
    },
    "conditions": [
     "點數發放：出貨日50天後"
@@ -22095,7 +22079,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050455121",
    "logo": "https://buy-obs.line-scdn.net/0hBhvy0IR4HUdLAAz3wCdiEBhUESc0LgZFIj4CPzxbQj42MwNRJxBafgVpMC01Mz1UDDkuKT5fM3QdbzoZHBQ5IQ9lNCgNM1pTCzpaYAZLIDYNeypNJwNTZw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050461448",
@@ -22305,14 +22289,21 @@
    "merchant": "Nike Asia Pacific",
    "merchantId": "880050528438",
    "category": "綜合電商",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 12% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 12,
+    "text": "12%",
+    "startAt": "2026-12-26",
+    "endAt": "2027-01-01"
+   },
    "conditions": [
+    "單一商品最高回饋 500 點",
     "點數發放：出貨日90天後"
    ],
    "tags": [],
@@ -22320,7 +22311,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050528438",
    "logo": "https://buy-obs.line-scdn.net/0hjqOSsSCQNV5yKivsGGpKCSF-OT4NBC5cGxQqJgVxaiYPGTNWMSkvfAd2CG8NfBFDNRMGMAd1G20kRRIAJT4RODZPHC80fHNAJRcGOytfCCUjbwJUHil7fg",
-   "updatedAt": "2026-12-01T10:56:10.394Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050541744",
@@ -22392,7 +22383,7 @@
    "merchant": "佳格健康GO-桂格官方直營",
    "merchantId": "880050564786",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 5% 回饋",
+   "title": "LINE POINTS 3% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -22400,10 +22391,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 5,
-    "text": "5%",
-    "startAt": "2026-12-23",
-    "endAt": "2026-12-25"
+    "value": 3,
+    "text": "3%",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "單一商品最高回饋 100 點",
@@ -22415,7 +22406,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050564786",
    "logo": "https://buy-obs.line-scdn.net/0hi1Q5M6z4Nh5sTCeErDdJST8YOn4TYi0cBXIpZhsXaS4pNxVNA3YRexwqEGY-IHBLK3UFcBkTGC06IxFAO1gSeCgpH3ETGQYNL08sPzU5F2oqNwEUAE94Pg",
-   "updatedAt": "2026-12-23T02:22:04.302Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050565919",
@@ -22448,7 +22439,7 @@
    "merchant": "醫神方Easonpharm",
    "merchantId": "880050576725",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -22456,10 +22447,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後"
@@ -22469,7 +22460,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050576725",
    "logo": "https://buy-obs.line-scdn.net/0hZCkDjrf-BWxWPRstyIR6OwtpCQwpEx5uPwMaFCFmWhkHawQ5OAQhSSFmJ10uaws5AQMhQRJbGhoEVSk7Cz0qViZYWhUreCJ8FC4cDiFbUl0pexB8EQcQAg9N",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050576752",
@@ -22663,8 +22654,8 @@
     "type": "percent",
     "value": 10,
     "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -22675,7 +22666,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050629824",
    "logo": "https://buy-obs.line-scdn.net/0h4hd2-vGha0dZS3UFIWMUEAofZycmZXBFMHV0Py4QNHcLJEdTN2ZHZyk-b3UhHnFWHnJYKSwURXQPJEwZDl9PIR0uQikIeChONVtTZSwAVncfMFxNNUglZw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050644514",
@@ -22710,7 +22701,7 @@
    "merchant": "石之王",
    "merchantId": "880050644532",
    "category": "其他",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -22718,10 +22709,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -22732,7 +22723,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050644532",
    "logo": "https://buy-obs.line-scdn.net/0hmxuzaRUkMldIAyxuJXtNABtXPjc3LSlVIT0tLz9YbSwZMAkBCBMdeAZ2NS8bWgpYDzoBOT1cHGQebBUJHxcWMQxmGzk1RTcBJz4gdwZIDGQZRgVdJAB8dw",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050655517",
@@ -22966,19 +22957,13 @@
    "merchant": "蝦皮直營_生活超市_最快當日到",
    "merchantId": "880050678110",
    "category": "綜合電商",
-   "title": "LINE POINTS 6% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 6,
-    "text": "6%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "單一商品最高回饋 100 點",
     "點數發放：出貨日30天後",
@@ -23000,7 +22985,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050678110",
    "logo": "https://buy-obs.line-scdn.net/0hEfg4XdG-GklaTQTyV9JlHgcZFiklYwFLM3MFMS0WRTwLJjpCNncxaQEoHTAkCw8dGUk-ZB4rBT8IJTYeB001cyooRTAnGw8bNigMLhcRFjIcCC1ZHXcPJwM9",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050681138",
@@ -25792,7 +25777,7 @@
    "merchant": "SAWAA官方網站",
    "merchantId": "880050795931",
    "category": "綜合電商",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -25800,10 +25785,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後"
@@ -25813,7 +25798,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050795931",
    "logo": "https://buy-obs.line-scdn.net/0h36OHceIpbBlyMXLYwHcTTiFlYHkNH3cbGw9zYQVqM2EjeEgKMgxbOQREUigKZyMONQhfdwduQiokXktHJSVIfzZURWgjSnYOJlRAJSlEViojdFsTHjIiOQ",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050799668",
@@ -27020,21 +27005,14 @@
    "merchant": "hearth",
    "merchantId": "880050858748",
    "category": "藥妝美妝",
-   "title": "LINE POINTS 8% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 8,
-    "text": "8%",
-    "startAt": "2026-12-21",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
-    "單一商品最高回饋 200 點",
     "點數發放：出貨日30天後"
    ],
    "tags": [],
@@ -27042,7 +27020,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050858748",
    "logo": "https://buy-obs.line-scdn.net/0hBGDQxm1aHWh5KAPpc_BiPyR8EQgGBgZqEBYCEA5zQh0rGz15LRUiRyArO1gHUyk_LQY5RT1OAh4rQDE_JCgyUglNQhEEfgd6EBU1SDR3P1kEbgh4PhIIBiBY",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050860355",
@@ -28763,7 +28741,7 @@
    "merchant": "翔仔居家",
    "merchantId": "880050882275",
    "category": "居家生活",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -28771,10 +28749,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27"
    },
    "conditions": [
     "點數發放：出貨日50天後"
@@ -28784,7 +28762,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050882275",
    "logo": "https://buy-obs.line-scdn.net/0hUNFSjy_dCmF7KhUhiJB1Nih-BgEEBBFjEhQVGQxxVVAFbDJxFSk2QTVDPxMqYzk0PBM5Dw51JFItRS0_LD4uBz9PIxEqRTZuFAc2QSJfKwoqbz1rFylEQQ",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050896895",
@@ -30236,14 +30214,21 @@
    "merchant": "國家地理服飾｜官方旗艦店",
    "merchantId": "880050968300",
    "category": "服飾配件",
-   "title": "LINE POINTS 2% 回饋",
+   "title": "LINE POINTS 10% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": null,
+   "boost": {
+    "type": "percent",
+    "value": 10,
+    "text": "10%",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-28"
+   },
    "conditions": [
+    "單一商品最高回饋 300 點",
     "點數發放：出貨日30天後",
     "以經典黃框LOGO融入生活與自然的服飾品牌；自然風景SLOGAN T恤、城市風格上衣、戶外探索背包配件以及防風雨GORE-TEX機能款。時尚簡約的設計成為每日穿搭靈感！結合探索世界的核心價值，將永續環保的價值融入產品中，兼具永續探險精神並引領潮流時尚。跟著國家地理服飾一起踏上旅程展開更多探索！"
    ],
@@ -30252,7 +30237,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880050968300",
    "logo": "https://buy-obs.line-scdn.net/0hThCNK07DC0d-NxQPlEd0EC1jBycBGRBFFwkUPwlsVHYvBTgSPig0IidOJigDBTNWOQ44KQtoJXQoWCwZKSMvITpSIjcsfjxaEiQ3fAh8KXM4TDxNEjRFZw",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880050968459",
@@ -32446,7 +32431,7 @@
    "merchant": "UD LAB｜療癒的力量， 來自每一個生活小細節",
    "merchantId": "880051043363",
    "category": "其他",
-   "title": "LINE POINTS 10% 回饋",
+   "title": "LINE POINTS 5% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
@@ -32454,10 +32439,10 @@
    },
    "boost": {
     "type": "percent",
-    "value": 10,
-    "text": "10%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
+    "value": 5,
+    "text": "5%",
+    "startAt": "2026-12-01",
+    "endAt": "2026-12-31"
    },
    "conditions": [
     "點數發放：出貨日30天後",
@@ -32469,7 +32454,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880051043363",
    "logo": "https://buy-obs.line-scdn.net/0hHJOYUYgiF2VyIAiBe6BoMi90GwUNDgxnGx4IHQV7SBAjSwZ7HQ0_WAdJNhE0TDd2HQ4zSDZGCBMgSDsyLyA4XwJFSBwPTyB7JSANRQdZNR40EwJ6NRoCCytQ",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880051046871",
@@ -34024,19 +34009,13 @@
    "merchant": "XEXYMIX Taiwan",
    "merchantId": "880051109326",
    "category": "服飾配件",
-   "title": "LINE POINTS 5% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 5,
-    "text": "5%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後"
    ],
@@ -34045,7 +34024,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880051109326",
    "logo": "https://buy-obs.line-scdn.net/0hOiAu4xW3EEZ8DAwD64xvESFYHCYDIgtEFTIPPgtXTzMuPjBKPx8KYwtpNS0CWh5UKwg0azhqDzAuZDwRIQw_fAxpTz8CSSdZPyEvJAp6HHctZydWOzYFKCV8",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880051109606",
@@ -36042,7 +36021,7 @@
    "source": "line",
    "merchant": "永信藥品HAC",
    "merchantId": "880051318220",
-   "category": "生活服務",
+   "category": "其他",
    "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
@@ -36072,7 +36051,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880051318220",
    "logo": "https://buy-obs.line-scdn.net/0hd9ZtmibNOxZnDSfDJ0VEQTRZN3YYIyAUDjMkbhBWZG42S3kGJzctKxd7IGU2dgtBIDQIeBJSFSUxYhxIMBkfcCNoEmM2dgMIJ2g1NSlGGmQ2SAwcCw51Ng",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880051318265",
@@ -39806,19 +39785,13 @@
    "merchant": "NBA Store線上店",
    "merchantId": "880051544840",
    "category": "運動戶外",
-   "title": "LINE POINTS 12% 回饋",
+   "title": "LINE POINTS 2% 回饋",
    "reward": {
     "type": "percent",
     "value": 2,
     "text": "2%"
    },
-   "boost": {
-    "type": "percent",
-    "value": 12,
-    "text": "12%",
-    "startAt": "2026-12-25",
-    "endAt": "2026-12-25"
-   },
+   "boost": null,
    "conditions": [
     "點數發放：出貨日30天後"
    ],
@@ -39827,7 +39800,7 @@
    "endAt": null,
    "url": "https://buy.line.me/u/partner/880051544840",
    "logo": "https://buy-obs.line-scdn.net/0hop82e-yEMF8FSyzGRSVPCFgfPD96ZStdbHUvJ3IQbypUHT4IUi4Df0sXJ2xWHhBQRWUUckEtLylXIxwIWEsfZXUubyZ7HT5LaXYUf1w-OCRXHSVPQnElMVw7",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:880051554407",
@@ -40504,7 +40477,7 @@
    "source": "line",
    "merchant": "永信藥品HAC",
    "merchantId": "880051318220",
-   "category": "生活服務",
+   "category": "其他",
    "title": "永信藥品：12月首購滿額贈100點",
    "reward": {
     "type": "amount",
@@ -40524,7 +40497,7 @@
    "endAt": "2026-12-31",
    "url": "https://buy.line.me/u/partner/880051318220",
    "logo": "https://buy-obs.line-scdn.net/0hd9ZtmibNOxZnDSfDJ0VEQTRZN3YYIyAUDjMkbhBWZG42S3kGJzctKxd7IGU2dgtBIDQIeBJSFSUxYhxIMBkfcCNoEmM2dgMIJ2g1NSlGGmQ2SAwcCw51Ng",
-   "updatedAt": "2026-12-21T01:16:54.070Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:mission:11912",
@@ -40896,7 +40869,7 @@
    "source": "line",
    "merchant": "康是美網購eShop",
    "merchantId": "4536567",
-   "category": "超商量販",
+   "category": "綜合電商",
    "title": "康是美網購eShop：12月首購滿額贈100點",
    "reward": {
     "type": "amount",
@@ -40916,7 +40889,7 @@
    "endAt": "2026-12-31",
    "url": "https://buy.line.me/u/partner/4536567",
    "logo": "https://buy-obs.line-scdn.net/0hsA9GSJyVLG4EPgUMrvZTOSRqIA57EDdsbQAzFn9mJzApCmM9O1lkCCE-clwuB2swOVtjCyE2cQ4sB2owfVkxDSFsJld-",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:mission:11929",
@@ -41580,7 +41553,7 @@
    "source": "line",
    "merchant": "寶雅線上買",
    "merchantId": "880046380236",
-   "category": "綜合電商",
+   "category": "超商量販",
    "title": "寶雅線上買：12月首購滿額贈50點",
    "reward": {
     "type": "amount",
@@ -41600,7 +41573,7 @@
    "endAt": "2026-12-31",
    "url": "https://buy.line.me/u/partner/880046380236",
    "logo": "https://buy-obs.line-scdn.net/0hdoComEnuO0B-Fidj__dEFy1CNyABOCBCFygkOAlNZDUvJQRePAkLeAlKJzYBfQtSOS8ILgtJFXMoeRweKQIfJjpzEjItUAtMPSx9JDNdBnMvUwxKEhV1YA",
-   "updatedAt": "2026-12-25T02:35:41.606Z"
+   "updatedAt": "2026-12-26T02:21:23.167Z"
   },
   {
    "id": "line:mission:12234",
@@ -41682,31 +41655,6 @@
    "url": "https://buy.line.me/u/partner/880045632687",
    "logo": "https://buy-obs.line-scdn.net/0hmHng4ZDsMmdTHiQK-f9NMHNKPgcsMCllOiAtHyhGOTl-KXUxbXh9AHQfbFF-K3Iza3h8AnYWOFN3KXE1KnkoBHFMOAd5",
    "updatedAt": "2026-12-01T10:56:10.394Z"
-  },
-  {
-   "id": "line:mission:12248",
-   "kind": "promo",
-   "source": "line",
-   "merchant": "IPSA",
-   "merchantId": "880049968058",
-   "category": "綜合電商",
-   "title": "IPSA：12月滿額贈15％",
-   "reward": {
-    "type": "percent",
-    "value": 15,
-    "text": "15%"
-   },
-   "minSpend": 3000,
-   "conditions": [
-    "滿$3000贈15%(上限500點)",
-    "預計 2027-02-09 前發放點數"
-   ],
-   "tags": [],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "url": "https://buy.line.me/u/partner/880049968058",
-   "logo": "https://buy-obs.line-scdn.net/0hNwA31OafEVh8SgGoDdduDy8eHTgDZApaFXQOIAsRTmguHw9TEFUtZiYvN2oEJgQPO3MiNgkVP2sqJTYGK141PjgvODUtJgtWE1k5fAkBMGg6MSZSEElfeA",
-   "updatedAt": "2026-12-20T00:59:09.132Z"
   },
   {
    "id": "line:mission:12256",
@@ -41815,32 +41763,6 @@
    "url": "https://buy.line.me/u/partner/880050681138",
    "logo": "https://buy-obs.line-scdn.net/0hkCGE4CyPNGx6PCqQguJLOydoOAwFEi9uEwIrFA1naxkrUwRlLTwPDyBKY10EUBdyLTgQQT5aKxooVBg7JzwbVgpZaxUHaQB4ODwmVCA-Fl0HVwN8PQYhAiNM",
    "updatedAt": "2026-12-14T10:00:20.370Z"
-  },
-  {
-   "id": "line:mission:12269",
-   "kind": "promo",
-   "source": "line",
-   "merchant": "Lancome蘭蔻官網",
-   "merchantId": "4747361",
-   "category": "藥妝美妝",
-   "title": "Lancome：12月滿額贈100點",
-   "reward": {
-    "type": "amount",
-    "value": 100,
-    "unit": "點",
-    "text": "送 100 點"
-   },
-   "minSpend": 3500,
-   "conditions": [
-    "滿$3500贈100點",
-    "預計 2027-02-09 前發放點數"
-   ],
-   "tags": [],
-   "startAt": null,
-   "endAt": "2026-12-25",
-   "url": "https://buy.line.me/u/partner/4747361",
-   "logo": "https://buy-obs.line-scdn.net/0h2fgq0pvtbUlaCH-tXtsSHnpcYSklJnZLMzZyMSFQZhd3PyMYZG8qLHsIM3BzOCkWZ24nKn9dO3lxPy8fI24ifCgKMn91",
-   "updatedAt": "2026-12-15T16:02:35.304Z"
   },
   {
    "id": "line:mission:12270",
