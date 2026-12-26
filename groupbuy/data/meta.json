@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 77,
-   "fresh": 9,
-   "updatedAt": "2026-12-26T17:47:09.636Z",
-   "seconds": 12,
+   "count": 79,
+   "fresh": 12,
+   "updatedAt": "2026-12-26T22:14:41.655Z",
+   "seconds": 6,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團啦",
+      "keyword": "收單",
       "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
-      "keyword": "開團",
-      "status": 200,
-      "posts": 19,
+      "posts": 20,
       "limited": false
      }
     ],
@@ -27,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 9
+    "items": 12
    }
   },
   "search": {
@@ -56,13 +50,13 @@
     "items": 9
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-26T17:47:09.636Z"
+   "failedAt": "2026-12-26T22:14:41.655Z"
   },
   "pages": {
    "ok": true,
-   "count": 177,
+   "count": 178,
    "fresh": 180,
-   "updatedAt": "2026-12-26T17:47:09.636Z",
+   "updatedAt": "2026-12-26T22:14:41.655Z",
    "seconds": 25,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -95,8 +89,8 @@
    "ok": true,
    "count": 14,
    "fresh": 2,
-   "updatedAt": "2026-12-26T17:47:09.636Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-26T22:14:41.655Z",
+   "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -113,25 +107,25 @@
   },
   "compare": {
    "ok": true,
-   "count": 253,
+   "count": 254,
    "fresh": 20,
-   "updatedAt": "2026-12-26T17:49:25.660Z",
+   "updatedAt": "2026-12-26T22:16:51.027Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 9,
+    "matched": 10,
     "errors": {
      "momo": 1
     },
-    "pending": 0,
+    "pending": 1,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 214,
- "generatedAt": "2026-12-26T17:47:09.636Z",
+ "runs": 215,
+ "generatedAt": "2026-12-26T22:14:41.655Z",
  "files": [
   "threads.json",
   "search.json",
