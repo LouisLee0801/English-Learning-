@@ -1395,7 +1395,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 20",
+    "推 21",
     "期限見原文"
    ],
    "startAt": null,
@@ -1403,7 +1403,7 @@
    "publishedAt": "2026-12-25T05:30:20.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798176620.A.40D.html",
    "category": "金融支付",
-   "updatedAt": "2026-12-25T21:36:37.818Z"
+   "updatedAt": "2026-12-26T11:16:40.506Z"
   },
   {
    "id": "ptt:1798187690.A.D46",
@@ -1425,7 +1425,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 25",
+    "推 33",
     "期限見原文"
    ],
    "startAt": null,
@@ -1433,7 +1433,7 @@
    "publishedAt": "2026-12-25T08:34:50.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798187690.A.D46.html",
    "category": "交通出行",
-   "updatedAt": "2026-12-25T21:36:37.818Z"
+   "updatedAt": "2026-12-26T11:16:40.506Z"
   },
   {
    "id": "ptt:1798196340.A.E82",
@@ -1516,7 +1516,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 15",
+    "推 21",
     "期限見原文"
    ],
    "startAt": null,
@@ -1524,7 +1524,90 @@
    "publishedAt": "2026-12-25T15:26:23.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798212383.A.2D0.html",
    "category": "其他",
-   "updatedAt": "2026-12-26T02:21:23.167Z"
+   "updatedAt": "2026-12-26T11:16:40.506Z"
+  },
+  {
+   "id": "ptt:1798252575.A.871",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "全家",
+   "title": "全家APP 領200折20券~12/27",
+   "reward": {
+    "type": "amount",
+    "value": 20,
+    "text": "折 $20"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "全家app首頁 -> 全家優惠趣 -> 寒流警報優惠趣",
+    "領200折20券 期限12/27",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [],
+   "startAt": null,
+   "endAt": "2026-12-27",
+   "publishedAt": "2026-12-26T02:36:15.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798252575.A.871.html",
+   "category": "超商量販",
+   "updatedAt": "2026-12-26T11:16:40.506Z"
+  },
+  {
+   "id": "ptt:1798258637.A.0D2",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "優惠情報",
+   "title": "LINE 禮物",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "在禮物裡 可以抽獎",
+    "抽到補品不過要寫個人資料",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2027-01-02",
+   "publishedAt": "2026-12-26T04:17:17.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798258637.A.0D2.html",
+   "category": "其他",
+   "updatedAt": "2026-12-26T11:16:40.506Z"
+  },
+  {
+   "id": "ptt:1798277421.A.8F8",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "中油",
+   "title": "12/28-1/3汽、柴油價格維持不調整",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "Q: 文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "A: No",
+    "台灣中油公司今(26)日宣布，自下週一(28日)凌晨零時起至明(116)年1月3日晚上12時止",
+    "，汽、柴油價格維持不調整，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [],
+   "startAt": "2026-12-28",
+   "endAt": "2027-01-03",
+   "publishedAt": "2026-12-26T09:30:21.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798277421.A.8F8.html",
+   "category": "交通出行",
+   "updatedAt": "2026-12-26T11:16:40.506Z"
   }
  ]
 }
