@@ -2,24 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 72,
-   "fresh": 11,
-   "updatedAt": "2026-12-27T17:02:50.301Z",
-   "seconds": 11,
+   "count": 73,
+   "fresh": 12,
+   "updatedAt": "2026-12-27T22:33:33.750Z",
+   "seconds": 7,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團啦",
+      "keyword": "收單",
       "status": 200,
-      "posts": 0,
-      "limited": true
-     },
-     {
-      "keyword": "開團",
-      "status": 200,
-      "posts": 19,
+      "posts": 20,
       "limited": false
      }
     ],
@@ -27,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 11
+    "items": 12
    }
   },
   "search": {
@@ -56,13 +50,13 @@
     "items": 9
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-27T17:02:50.301Z"
+   "failedAt": "2026-12-27T22:33:33.750Z"
   },
   "pages": {
    "ok": true,
-   "count": 175,
+   "count": 177,
    "fresh": 180,
-   "updatedAt": "2026-12-27T17:02:50.301Z",
+   "updatedAt": "2026-12-27T22:33:33.750Z",
    "seconds": 25,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
@@ -93,10 +87,10 @@
   },
   "rss": {
    "ok": true,
-   "count": 13,
-   "fresh": 2,
-   "updatedAt": "2026-12-27T17:02:50.301Z",
-   "seconds": 0,
+   "count": 15,
+   "fresh": 4,
+   "updatedAt": "2026-12-27T22:33:33.750Z",
+   "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -104,22 +98,22 @@
      {
       "name": "七先生與艾小姐",
       "posts": 5,
-      "items": 2,
-      "latest": "2026-12-26T13:51:38.000Z"
+      "items": 4,
+      "latest": "2026-12-27T11:18:35.000Z"
      }
     ],
-    "items": 2
+    "items": 4
    }
   },
   "compare": {
    "ok": true,
-   "count": 249,
-   "fresh": 1,
-   "updatedAt": "2026-12-27T17:03:35.360Z",
+   "count": 250,
+   "fresh": 20,
+   "updatedAt": "2026-12-27T22:35:40.426Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
-    "checked": 1,
-    "matched": 0,
+    "checked": 20,
+    "matched": 5,
     "errors": {
      "momo": 1
     },
@@ -130,8 +124,8 @@
    }
   }
  },
- "runs": 218,
- "generatedAt": "2026-12-27T17:02:50.301Z",
+ "runs": 219,
+ "generatedAt": "2026-12-27T22:33:33.750Z",
  "files": [
   "threads.json",
   "search.json",
