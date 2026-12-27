@@ -2,18 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 79,
-   "fresh": 9,
-   "updatedAt": "2026-12-27T01:45:55.664Z",
-   "seconds": 6,
+   "count": 80,
+   "fresh": 13,
+   "updatedAt": "2026-12-27T09:09:30.393Z",
+   "seconds": 8,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團",
+      "keyword": "限時開團",
       "status": 200,
-      "posts": 19,
+      "posts": 23,
       "limited": false
      }
     ],
@@ -21,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 9
+    "items": 13
    }
   },
   "search": {
@@ -49,15 +49,15 @@
     ],
     "items": 9
    },
-   "error": "apiRequestContext.get: Timeout 30000ms exceeded.",
-   "failedAt": "2026-12-27T01:45:55.664Z"
+   "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
+   "failedAt": "2026-12-27T09:09:30.393Z"
   },
   "pages": {
    "ok": true,
    "count": 178,
    "fresh": 180,
-   "updatedAt": "2026-12-27T01:45:55.664Z",
-   "seconds": 26,
+   "updatedAt": "2026-12-27T09:09:30.393Z",
+   "seconds": 24,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
@@ -89,8 +89,8 @@
    "ok": true,
    "count": 14,
    "fresh": 2,
-   "updatedAt": "2026-12-27T01:45:55.664Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-27T09:09:30.393Z",
+   "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -107,13 +107,13 @@
   },
   "compare": {
    "ok": true,
-   "count": 255,
-   "fresh": 16,
-   "updatedAt": "2026-12-27T01:49:33.018Z",
+   "count": 252,
+   "fresh": 15,
+   "updatedAt": "2026-12-27T09:11:19.746Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
-    "checked": 16,
-    "matched": 6,
+    "checked": 15,
+    "matched": 1,
     "errors": {
      "momo": 1
     },
@@ -124,8 +124,8 @@
    }
   }
  },
- "runs": 216,
- "generatedAt": "2026-12-27T01:45:55.664Z",
+ "runs": 217,
+ "generatedAt": "2026-12-27T09:09:30.393Z",
  "files": [
   "threads.json",
   "search.json",
