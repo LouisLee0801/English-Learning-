@@ -2,16 +2,16 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 74,
-   "fresh": 11,
-   "updatedAt": "2026-12-28T07:11:44.120Z",
-   "seconds": 6,
+   "count": 71,
+   "fresh": 16,
+   "updatedAt": "2026-12-28T19:18:31.183Z",
+   "seconds": 9,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "開團",
+      "keyword": "限時開團",
       "status": 200,
       "posts": 19,
       "limited": false
@@ -21,7 +21,7 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 11
+    "items": 16
    }
   },
   "search": {
@@ -50,14 +50,14 @@
     "items": 9
    },
    "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
-   "failedAt": "2026-12-28T07:11:44.120Z"
+   "failedAt": "2026-12-28T19:18:31.183Z"
   },
   "pages": {
    "ok": true,
    "count": 174,
    "fresh": 176,
-   "updatedAt": "2026-12-28T07:11:44.120Z",
-   "seconds": 27,
+   "updatedAt": "2026-12-28T19:18:31.183Z",
+   "seconds": 26,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
@@ -87,9 +87,9 @@
   },
   "rss": {
    "ok": true,
-   "count": 15,
+   "count": 14,
    "fresh": 4,
-   "updatedAt": "2026-12-28T07:11:44.120Z",
+   "updatedAt": "2026-12-28T19:18:31.183Z",
    "seconds": 1,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
@@ -107,13 +107,13 @@
   },
   "compare": {
    "ok": true,
-   "count": 238,
+   "count": 239,
    "fresh": 20,
-   "updatedAt": "2026-12-28T07:13:56.463Z",
+   "updatedAt": "2026-12-28T19:20:42.330Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 10,
+    "matched": 1,
     "errors": {
      "momo": 1
     },
@@ -124,8 +124,8 @@
    }
   }
  },
- "runs": 220,
- "generatedAt": "2026-12-28T07:11:44.120Z",
+ "runs": 221,
+ "generatedAt": "2026-12-28T19:18:31.183Z",
  "files": [
   "threads.json",
   "search.json",
