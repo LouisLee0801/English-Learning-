@@ -1476,7 +1476,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 18",
+    "推 25",
     "期限見原文"
    ],
    "startAt": null,
@@ -1484,7 +1484,7 @@
    "publishedAt": "2026-12-28T13:39:29.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798465169.A.4DA.html",
    "category": "餐飲美食",
-   "updatedAt": "2026-12-29T04:13:44.240Z"
+   "updatedAt": "2026-12-29T13:05:02.264Z"
   },
   {
    "id": "ptt:1798475527.A.61B",
@@ -1507,14 +1507,14 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 14"
+    "推 26"
    ],
    "startAt": "2026-12-29",
    "endAt": "2027-01-31",
    "publishedAt": "2026-12-28T16:32:07.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798475527.A.61B.html",
    "category": "娛樂影音",
-   "updatedAt": "2026-12-29T04:13:44.240Z"
+   "updatedAt": "2026-12-29T13:05:02.264Z"
   },
   {
    "id": "ptt:1798478256.A.EBE",
@@ -1537,14 +1537,14 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 43"
+    "推 60"
    ],
    "startAt": "2026-12-29",
    "endAt": "2026-12-31",
    "publishedAt": "2026-12-28T17:17:36.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
    "category": "其他",
-   "updatedAt": "2026-12-29T04:13:44.240Z"
+   "updatedAt": "2026-12-29T13:05:02.264Z"
   },
   {
    "id": "ptt:1798509974.A.8B3",
@@ -1566,7 +1566,7 @@
     "PTT 省錢板網友情報，完整條件請點「前往」看原文"
    ],
    "tags": [
-    "推 30",
+    "推 79",
     "期限見原文"
    ],
    "startAt": null,
@@ -1574,7 +1574,68 @@
    "publishedAt": "2026-12-29T02:06:14.000Z",
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798509974.A.8B3.html",
    "category": "綜合電商",
-   "updatedAt": "2026-12-29T04:13:44.240Z"
+   "updatedAt": "2026-12-29T13:05:02.264Z"
+  },
+  {
+   "id": "ptt:1798534397.A.2A5",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "優惠情報",
+   "title": "涮乃葉 （涮之華）台北國泰建北店開",
+   "reward": {
+    "type": "gift",
+    "value": null,
+    "text": "優惠活動"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "A: 沒有",
+    "活動網頁",
+    "插播快訊",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2027-01-05",
+   "publishedAt": "2026-12-29T08:53:17.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798534397.A.2A5.html",
+   "category": "其他",
+   "updatedAt": "2026-12-29T13:05:02.264Z"
+  },
+  {
+   "id": "ptt:1798540613.A.29A",
+   "kind": "promo",
+   "source": "ptt",
+   "merchant": "淘寶",
+   "title": "淘寶部分家具免運費",
+   "reward": {
+    "type": "shipping",
+    "value": null,
+    "text": "免運"
+   },
+   "minSpend": null,
+   "code": null,
+   "conditions": [
+    "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "A:無報酬",
+    "這次換淘寶搞家具免運了",
+    "淘寶直郵是海快",
+    "PTT 省錢板網友情報，完整條件請點「前往」看原文"
+   ],
+   "tags": [
+    "推 10",
+    "期限見原文"
+   ],
+   "startAt": null,
+   "endAt": "2027-01-05",
+   "publishedAt": "2026-12-29T10:36:53.000Z",
+   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1798540613.A.29A.html",
+   "category": "綜合電商",
+   "updatedAt": "2026-12-29T13:05:02.264Z"
   }
  ]
 }
