@@ -2,18 +2,18 @@
  "sources": {
   "threads": {
    "ok": true,
-   "count": 74,
-   "fresh": 10,
-   "updatedAt": "2026-12-29T12:55:04.585Z",
-   "seconds": 6,
+   "count": 70,
+   "fresh": 13,
+   "updatedAt": "2026-12-29T21:26:05.730Z",
+   "seconds": 7,
    "note": "Threads 公開搜尋（每次輪替 1 個關鍵字，累積 10 天）＋追蹤帳號",
    "version": 1,
    "stats": {
     "search": [
      {
-      "keyword": "收單",
+      "keyword": "開團",
       "status": 200,
-      "posts": 20,
+      "posts": 18,
       "limited": false
      }
     ],
@@ -21,11 +21,11 @@
      "accounts": 0,
      "posts": 0
     },
-    "items": 10
+    "items": 13
    }
   },
   "search": {
-   "ok": true,
+   "ok": false,
    "count": 10,
    "fresh": 3,
    "updatedAt": "2026-12-29T12:55:04.585Z",
@@ -48,14 +48,16 @@
      }
     ],
     "items": 4
-   }
+   },
+   "error": "DuckDuckGo 擋下所有查詢（202），保留舊資料",
+   "failedAt": "2026-12-29T21:26:05.730Z"
   },
   "pages": {
    "ok": true,
-   "count": 180,
-   "fresh": 180,
-   "updatedAt": "2026-12-29T12:55:04.585Z",
-   "seconds": 27,
+   "count": 179,
+   "fresh": 179,
+   "updatedAt": "2026-12-29T21:26:05.730Z",
+   "seconds": 25,
    "note": "團媽網站／開團日曆（watchlist.json 的 pages，每次整頁重抓）",
    "version": 1,
    "stats": {
@@ -70,10 +72,10 @@
      },
      {
       "name": "倩兒☓魯蛋 Adrianne Life",
-      "items": 34
+      "items": 33
      }
     ],
-    "items": 180
+    "items": 179
    }
   },
   "instagram": {
@@ -85,10 +87,10 @@
   },
   "rss": {
    "ok": true,
-   "count": 24,
+   "count": 23,
    "fresh": 13,
-   "updatedAt": "2026-12-29T12:55:04.585Z",
-   "seconds": 1,
+   "updatedAt": "2026-12-29T21:26:05.730Z",
+   "seconds": 0,
    "note": "FB 粉專（RSS.app／FetchRSS 免費 feed，每天更新、結果累積）",
    "version": 1,
    "stats": {
@@ -105,25 +107,25 @@
   },
   "compare": {
    "ok": true,
-   "count": 245,
+   "count": 247,
    "fresh": 20,
-   "updatedAt": "2026-12-29T12:57:30.695Z",
+   "updatedAt": "2026-12-29T21:28:16.408Z",
    "note": "比價（PChome、momo、Yahoo購物中心；每次比 20 個商品，3 天更新一次）",
    "stats": {
     "checked": 20,
-    "matched": 9,
+    "matched": 10,
     "errors": {
      "momo": 1
     },
-    "pending": 9,
+    "pending": 7,
     "blocked": {
      "momo": 403
     }
    }
   }
  },
- "runs": 223,
- "generatedAt": "2026-12-29T12:55:04.585Z",
+ "runs": 224,
+ "generatedAt": "2026-12-29T21:26:05.730Z",
  "files": [
   "threads.json",
   "search.json",
